@@ -5,13 +5,16 @@ import {
 } from "lucide-react";
 import { SpecIconBadge } from "@/components/spec-icon";
 import { makes, models, vehicles, makeById, vehiclesOfModel, vehicleName, vehiclePath, vehicleStatus } from "@/data/cars";
-import { specDefs } from "@/lib/specs";
+import { specsByTargetPriority, specLabel, specHubAnchor, targetHubLinks } from "@/lib/specs";
 import { guides } from "@/data/guides";
 import { Finder, SearchBox } from "@/components/finder";
 import { HeroAnim, Reveal } from "@/components/interactive";
 import { CarImage, SectionHeading, StatusBadge } from "@/components/ui";
 
 export const metadata: Metadata = {
+  title: { absolute: "CarSpec Library — Oil Type, Tire Size & Pressure by Car" },
+  description:
+    "Oil type and capacity, tire size and pressure, wiper blade size, battery group size and lug nut torque specs for your exact year, make and model — sourced from owner manuals.",
   alternates: { canonical: "/" },
 };
 
@@ -38,9 +41,9 @@ export default function HomePage() {
                   Find your car&apos;s exact maintenance specs
                 </h1>
                 <p data-hero className="mt-4 max-w-xl text-lg leading-relaxed text-muted">
-                  Oil capacity, tire size, wiper size, battery group and more for your exact
-                  year, make and model — every number with its source and the date it was
-                  last checked.
+                  Oil type and capacity, tire size and pressure, wiper blade size, battery
+                  group size and more for your exact year, make and model — every number with
+                  its source and the date it was last checked.
                 </p>
                 <div data-hero className="mt-7 rounded-lg border border-line bg-white p-4 shadow-[0_10px_30px_rgba(20,32,43,0.07)] sm:p-5">
                   <Finder />
@@ -57,7 +60,7 @@ export default function HomePage() {
                     <p className="text-sm font-semibold uppercase tracking-wide text-muted">Direct answer</p>
                     <StatusBadge status="verified" />
                   </div>
-                  <p className="mt-2 font-bold text-ink">2019 Toyota Camry Oil Capacity</p>
+                  <p className="mt-2 font-bold text-ink">2019 Toyota Camry Oil Type &amp; Capacity</p>
                   <p className="tnum mt-4 text-[32px] font-extrabold leading-tight tracking-tight text-ink">
                     2.5L: 4.8 qt <span className="text-xl font-bold text-muted">of 0W-16</span>
                   </p>
@@ -77,6 +80,32 @@ export default function HomePage() {
             </div>
           </HeroAnim>
         </div>
+      </section>
+
+      {/* TARGET hubs: the charts/guides owners search for most */}
+      <section className="mx-auto max-w-[1200px] px-4 pt-14 sm:px-6">
+        <Reveal>
+          <SectionHeading
+            title="Most-looked-up charts & guides"
+            sub="Battery and wiper sizes, torque figures and tire numbers — the lookups owners make before buying parts."
+          />
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {targetHubLinks.map((link) => (
+              <Link
+                key={link.href}
+                data-stagger
+                href={link.href}
+                className="card-hover group rounded-md border border-line bg-white px-5 py-4 hover:border-primary/50"
+              >
+                <span className="flex items-center justify-between gap-3 font-bold text-ink group-hover:text-primary">
+                  {link.anchor}
+                  <ArrowRight size={18} aria-hidden className="shrink-0 text-muted transition group-hover:translate-x-1 group-hover:text-primary" />
+                </span>
+                <span className="mt-1 block text-sm leading-relaxed text-muted">{link.blurb}</span>
+              </Link>
+            ))}
+          </div>
+        </Reveal>
       </section>
 
       {/* Popular models */}
@@ -123,10 +152,10 @@ export default function HomePage() {
           <Reveal>
             <SectionHeading
               title="Browse by spec"
-              sub="Know what you need but not where it lives? Start from the spec and find your car."
+              sub="Oil type, tire size and pressure first. Know what you need but not where it lives? Start from the spec and find your car."
             />
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {specDefs.map((spec) => {
+              {specsByTargetPriority().map((spec) => {
                 return (
                   <Link
                     key={spec.slug}
@@ -136,8 +165,8 @@ export default function HomePage() {
                   >
                     <SpecIconBadge slug={spec.slug} />
                     <span>
-                      <span className="block font-bold text-ink group-hover:text-primary">{spec.titleName}</span>
-                      <span className="block text-sm text-muted">By car, with sources</span>
+                      <span className="block font-bold text-ink group-hover:text-primary">{specLabel(spec.slug)}</span>
+                      <span className="block text-sm capitalize text-muted">{specHubAnchor(spec.slug)}</span>
                     </span>
                   </Link>
                 );

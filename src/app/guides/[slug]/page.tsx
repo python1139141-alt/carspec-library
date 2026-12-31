@@ -106,6 +106,35 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             {section.paragraphs.map((para, i) => (
               <p key={i} className="mt-4 leading-[1.75] text-ink/90">{para}</p>
             ))}
+            {section.table && (
+              <div className="mt-6 overflow-x-auto rounded-lg border border-line">
+                <table className="w-full min-w-[560px] text-left text-[15px]">
+                  <caption className="bg-surface px-4 py-3 text-left text-sm font-semibold text-muted">
+                    {section.table.caption}
+                  </caption>
+                  <thead>
+                    <tr className="border-t border-line bg-surface/60">
+                      {section.table.headers.map((h) => (
+                        <th key={h} scope="col" className="px-4 py-3 font-bold text-ink">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row, ri) => (
+                      <tr key={ri} className="border-t border-line">
+                        {row.map((cell, ci) =>
+                          ci === 0 ? (
+                            <th key={ci} scope="row" className="tnum px-4 py-3 font-semibold text-ink">{cell}</th>
+                          ) : (
+                            <td key={ci} className="tnum px-4 py-3 text-ink/90">{cell}</td>
+                          ),
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </section>
         ))}
         <section className="mt-12 rounded-lg border border-line bg-surface p-6">

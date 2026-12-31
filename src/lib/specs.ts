@@ -383,3 +383,299 @@ export function allVehicles(): Vehicle[] { return vehicles; }
 export function modelName(model: Model): string {
   return `${makeById(model.makeId)!.name} ${model.name}`;
 }
+
+/* ------------------------------------------------------------------ */
+/* TARGET-keyword SEO helpers (Semrush research 2026-12-31).           */
+/* TARGET = vol >= 390 & KD < 30: "[model] oil type", "[model] tire   */
+/* size", "[model] tire pressure", lug nut torque specs, battery      */
+/* group size chart, wiper blade size chart, how to read tire size.   */
+/* Titles/H1s are built around those phrases; answer values are only  */
+/* ever taken from verified records — unverified means no value.      */
+/* ------------------------------------------------------------------ */
+
+/** Spec order by search demand: TARGET phrases first. */
+export const targetSpecOrder: SpecSlug[] = [
+  "oil-capacity", "tire-size", "wiper-size", "battery-size",
+  "lug-nut-torque", "coolant", "bulb-type", "filters",
+];
+
+export function specsByTargetPriority(): SpecDef[] {
+  return targetSpecOrder
+    .map((slug) => specBySlug(slug))
+    .filter((s): s is SpecDef => Boolean(s));
+}
+
+/** TARGET phrasing per spec, title case for headings/labels. */
+export function specLabel(slug: SpecSlug): string {
+  switch (slug) {
+    case "oil-capacity": return "Oil Type & Capacity";
+    case "tire-size": return "Tire Size & Pressure";
+    case "wiper-size": return "Wiper Blade Size";
+    case "battery-size": return "Battery Size";
+    case "bulb-type": return "Headlight Bulb Type";
+    case "filters": return "Air & Cabin Filters";
+    case "coolant": return "Coolant Type";
+    case "lug-nut-torque": return "Lug Nut Torque Specs";
+  }
+}
+
+/** TARGET phrasing per spec, lowercase for sentences/anchors. */
+export function specPhrase(slug: SpecSlug): string {
+  return specLabel(slug).toLowerCase();
+}
+
+/** Anchor text for linking UP from a spec page to its hub. */
+export function specHubAnchor(slug: SpecSlug): string {
+  switch (slug) {
+    case "oil-capacity": return "oil type & capacity by car";
+    case "tire-size": return "tire size & pressure by car";
+    case "wiper-size": return "wiper blade size chart";
+    case "battery-size": return "battery group size chart";
+    case "bulb-type": return "headlight bulb type by car";
+    case "filters": return "air & cabin filter part numbers by car";
+    case "coolant": return "coolant type by car";
+    case "lug-nut-torque": return "lug nut torque specs by car";
+  }
+}
+
+/** Prominent TARGET hub/guide links (homepage). Anchors are the exact
+ *  TARGET phrases from the Semrush research. */
+export const targetHubLinks: { href: string; anchor: string; blurb: string }[] = [
+  { href: "/specs/battery-size/", anchor: "Battery group size chart", blurb: "Group size for every car in the library, by year and engine." },
+  { href: "/specs/wiper-size/", anchor: "Wiper blade size chart", blurb: "Driver and passenger blade lengths, so you buy the right pair first time." },
+  { href: "/specs/lug-nut-torque/", anchor: "Lug nut torque specs", blurb: "Wheel nut torque in ft-lb for each model, from the manual." },
+  { href: "/guides/how-to-read-your-tire-size/", anchor: "How to read your tire size", blurb: "What 215/55R17 actually means, number by number." },
+  { href: "/specs/tire-size/", anchor: "Tire size by car", blurb: "Factory tire sizes and pressures by year, trim and engine." },
+  { href: "/specs/oil-capacity/", anchor: "Oil type & capacity by car", blurb: "The right grade and how many quarts, per engine." },
+];
+
+/** True for EVs with no engine oil (Tesla Model Y in this library). */
+export function isElectricNoOil(veh: Vehicle): boolean {
+  return veh.engines.every((e) =>
+    /not applicable|no engine oil/i.test(e.specs.oilType.value),
+  );
+}
+
+/** Internal-link text for a vehicle's spec page, TARGET phrasing. */
+export function specLinkText(veh: Vehicle, slug: SpecSlug): string {
+  const name = vehicleName(veh);
+  if (slug === "oil-capacity" && isElectricNoOil(veh)) {
+    return `${name}: no engine oil (electric)`;
+  }
+  return `${name} ${specPhrase(slug)}`;
+}
+
+const verified = (r: SpecRecord) => r.status === "verified";
+const shortEngine = (e: Engine) =>
+  e.name
+    .replace(/\s*\(.*\)\s*/, "")
+    .replace(/\s+(4-cylinder|gas|I4)\b/g, "")
+    .trim();
+
+/** Short verified answer snippet for one engine, or null. Only values
+ *  present in the verified record text are ever returned. */
+function engineSnippet(engine: Engine, slug: SpecSlug): string | null {
+  const s = engine.specs;
+  switch (slug) {
+    case "oil-capacity": {
+      const grade = verified(s.oilType) ? s.oilType.value.match(/\b(\dW-\d{2})\b/)?.[1] : undefined;
+      const qtValues = verified(s.oilCapacityWithFilter)
+        ? [...new Set(
+            [...s.oilCapacityWithFilter.value.matchAll(/(\d+(?:\.\d+)?(?:-\d+\/\d+)?)\s*(?:US\s*)?qt\b/gi)]
+              .map((m) => m[1]),
+          )]
+        : [];
+      // FWD/AWD-style split capacities: grade only, full split on the page.
+      const qt = qtValues.length === 1 ? qtValues[0] : undefined;
+      if (grade && qt) return `${grade}, ${qt} qt`;
+      if (grade) return grade;
+      if (qt) return `${qt} qt`;
+      return null;
+    }
+    case "tire-size": {
+      const sizes = verified(s.tireSizes)
+        ? [...new Set([...s.tireSizes.value.matchAll(/(?:LT|P)?(\d{3}\/\d{2}R\d{2})\b/g)].map((m) => m[1]))]
+        : [];
+      // Pressure range across trims, spare excluded.
+      const psi = verified(s.tirePressure)
+        ? [...new Set(
+            [...s.tirePressure.value.replace(/spare[^·;]*/gi, "").matchAll(/(\d+)\s*psi/gi)]
+              .map((m) => Number(m[1])),
+          )].sort((a, b) => a - b)
+        : [];
+      const pressure = psi.length === 0 ? null
+        : psi.length === 1 ? `${psi[0]} PSI`
+        : `${psi[0]}–${psi[psi.length - 1]} PSI`;
+      const size = sizes.length === 0 ? null
+        : sizes.length === 1 ? sizes[0]
+        : `${sizes[0]} by trim`;
+      if (size && pressure) return `${size}, ${pressure}`;
+      return size ?? pressure;
+    }
+    case "wiper-size": {
+      const d = verified(s.wiperDriver) ? s.wiperDriver.value.match(/^([\d.]+)\s*in\b/)?.[1] : undefined;
+      const p = verified(s.wiperPassenger) ? s.wiperPassenger.value.match(/^([\d.]+)\s*in\b/)?.[1] : undefined;
+      if (d && p) return `${d}-in driver, ${p}-in passenger`;
+      if (d) return `${d}-in driver`;
+      return null;
+    }
+    case "battery-size": {
+      if (!verified(s.batteryGroup)) return null;
+      const v = s.batteryGroup.value;
+      const group = v.match(/Group\s+([0-9]{2}[A-Z]?|H[0-9])\b/i)?.[1];
+      if (group) return `Group ${group.toUpperCase()}`;
+      const ln = v.match(/\b(LN\d)\b/)?.[1];
+      if (ln) return `${ln} case`;
+      if (/12V/.test(v) && /15\.5V/.test(v)) return "12V / 15.5V low-voltage";
+      const h = v.match(/\b(H[4-8])\b/)?.[1];
+      if (h) return `Group ${h}`;
+      return null;
+    }
+    case "bulb-type": {
+      if (!verified(s.bulbLowBeam)) return null;
+      const v = s.bulbLowBeam.value;
+      const code = v.match(/\b(H\d{1,2}|900\d|HB\d|D\dS)\b/)?.[1];
+      const led = /\bLED\b/.test(v);
+      if (code && led) return `${code} or LED low beam by trim`;
+      if (code) return `${code} low beam`;
+      if (led) return /sealed|integrated|no replaceable/i.test(v)
+        ? "LED low beam (sealed unit)"
+        : "LED low beam";
+      return null;
+    }
+    case "filters": {
+      if (!verified(s.airFilter)) return null;
+      const part = s.airFilter.value.match(/\b([A-Z0-9]{3,}-[A-Z0-9-]{3,}|[A-Z]{1,3}-?\d{4,})\b/)?.[1];
+      return part ? `${part} air filter` : null;
+    }
+    case "coolant": {
+      if (!verified(s.coolantType)) return null;
+      const v = s.coolantType.value;
+      if (/honda/i.test(v) && /type\s*2/i.test(v)) return "Honda Type 2";
+      if (/toyota super long life/i.test(v)) return "Toyota Super Long Life";
+      if (/dex-cool/i.test(v)) return "DEX-COOL";
+      if (/motorcraft yellow/i.test(v)) return "Motorcraft Yellow";
+      if (/motorcraft orange/i.test(v)) return "Motorcraft Orange";
+      if (/mopar/i.test(v)) return "Mopar OAT (10-year)";
+      if (/nissan long life/i.test(v)) return "Nissan Long Life (blue)";
+      if (/battery coolant/i.test(v)) return "Battery coolant (lifetime)";
+      return null;
+    }
+    case "lug-nut-torque": {
+      if (!verified(s.lugTorque)) return null;
+      const values = [...new Set(
+        [...s.lugTorque.value.matchAll(/(\d+)\s*(?:ft-lb|lb-ft|lbf-ft|ft-lbf|ft·lbf|lbf·ft)/gi)]
+          .map((m) => Number(m[1])),
+      )].sort((a, b) => a - b);
+      if (values.length === 0) return null;
+      return values.length === 1
+        ? `${values[0]} ft-lb`
+        : `${values[0]}–${values[values.length - 1]} ft-lb by wheel`;
+    }
+  }
+}
+
+/** Distinct verified snippets across engines (nulls dropped). */
+function distinctSnippets(veh: Vehicle, slug: SpecSlug): (string | null)[] {
+  return veh.engines.map((e) => engineSnippet(e, slug));
+}
+
+function shortSource(record: SpecRecord, makeName: string): string {
+  const src = record.source;
+  if (/owner'?s? manual/i.test(src)) return `the ${makeName} owner's manual`;
+  if (/catalog|fitment/i.test(src)) return `the ${makeName} parts catalog`;
+  if (/newsroom/i.test(src)) return `the ${makeName} Newsroom`;
+  if (/technical specifications/i.test(src)) return `${makeName} technical specifications`;
+  const head = src.split(/[:,(]/)[0].trim();
+  return head.length > 40 ? `${head.slice(0, 40).trim()}…` : head;
+}
+
+export interface SpecSeo {
+  title: string;
+  h1: string;
+  description: string;
+  hubAnchor: string;
+}
+
+/**
+ * Title / H1 / meta description for a spec page, built around the
+ * TARGET phrase for that spec. Single shared verified answer goes in
+ * the title for CTR; differing per-engine answers keep the title clean
+ * and are spelled out in the description instead.
+ */
+export function specSeo(veh: Vehicle, slug: SpecSlug): SpecSeo {
+  const model = modelById(veh.modelId)!;
+  const make = makeById(model.makeId)!;
+  const name = vehicleName(veh);
+  const label = specLabel(slug);
+  const phrase = specPhrase(slug);
+  const source = specSource(veh, slug);
+  const trust = source.status === "verified"
+    ? `Checked ${source.lastChecked} against ${shortSource(source, make.name)}.`
+    : "We show the gap instead of guessing.";
+
+  // Tesla Model Y: no fake oil keyword focus. Honest title that points
+  // at the TARGET specs an EV owner actually looks up.
+  if (slug === "oil-capacity" && isElectricNoOil(veh)) {
+    return {
+      title: `${name}: No Engine Oil — See Tire Size & Battery`,
+      h1: `${name} has no engine oil`,
+      description:
+        `The ${name} is electric — no engine oil to change. ` +
+        `See its tire size & pressure, battery and torque specs instead. ${trust}`,
+      hubAnchor: specHubAnchor(slug),
+    };
+  }
+
+  const snippets = distinctSnippets(veh, slug);
+  const unique = [...new Set(snippets.filter((x): x is string => Boolean(x)))];
+  const shared = unique.length === 1 && snippets.every(Boolean) ? unique[0] : null;
+
+  const base = slug === "battery-size" && shared?.startsWith("Group ")
+    ? `${name} Battery Size (${shared})`
+    : `${name} ${label}`;
+  let title = base;
+  if (shared && !(slug === "battery-size" && shared.startsWith("Group "))) {
+    const candidate = `${base}: ${shared}`;
+    // Keep titles reasonably short; drop the "by trim" qualifier first,
+    // then the value itself, rather than publishing a truncated title.
+    if (candidate.length <= 72) title = candidate;
+    else if (shared.includes(" by trim, ") && `${base}: ${shared.split(", ")[0]}`.length <= 72) {
+      title = `${base}: ${shared.split(", ")[0]}`;
+    } else if (candidate.replace(" by trim", "").length <= 72) {
+      title = candidate.replace(" by trim", "");
+    }
+  }
+
+  // Answer-first description with the TARGET phrase used naturally.
+  let answer: string;
+  if (unique.length === 0) {
+    answer = specStatus(veh, slug) === "verified"
+      ? `${name} ${phrase} by engine and trim — verified figures and sources on the page.`
+      : `${name} ${phrase}: not verified yet. Check your owner's manual for the figure for your exact trim.`;
+  } else if (shared) {
+    answer = slug === "battery-size" && shared.startsWith("Group ")
+      ? `The ${name} takes a ${shared} battery. Match the group size and terminal layout first.`
+      : `${name} ${phrase}: ${shared}.`;
+  } else {
+    const entries = veh.engines
+      .map((e, i) => (snippets[i] ? `${shortEngine(e)}: ${snippets[i]}` : null))
+      .filter((x): x is string => Boolean(x));
+    const head = `${name} ${phrase} by engine — `;
+    const included: string[] = [];
+    for (const entry of entries) {
+      const restAfter = entries.length - included.length - 1;
+      const suffix = restAfter > 0 ? `; +${restAfter} more engine${restAfter === 1 ? "" : "s"} on the page` : "";
+      const trial = `${head}${[...included, entry].join("; ")}${suffix}. ${trust}`;
+      if (included.length > 0 && trial.length > 168) break;
+      included.push(entry);
+    }
+    const rest = entries.length - included.length;
+    answer = rest > 0
+      ? `${head}${included.join("; ")}; +${rest} more engine${rest === 1 ? "" : "s"} on the page.`
+      : `${head}${included.join("; ")}.`;
+  }
+  const description = `${answer} ${trust}`;
+
+  return { title, h1: base, description, hubAnchor: specHubAnchor(slug) };
+}

@@ -20,7 +20,7 @@ export interface Guide {
   image: string;
   imageAlt: string;
   imageCredit: GuideImageCredit;
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: { heading: string; paragraphs: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[];
   faq: { question: string; answer: string }[];
   /** Internal links into real spec pages and spec hubs on this site. */
   links: { label: string; href: string }[];
@@ -32,62 +32,97 @@ export const guides: Guide[] = [
   {
     slug: "how-to-read-your-tire-size",
     title: "How to Read Your Tire Size",
-    seoTitle: "How to Read Your Tire Size: 215/55R17 Explained",
-    description: "What 215/55R17 actually means, piece by piece, where to find your size on the car, and why the door jamb sticker beats the sidewall for pressure.",
-    minutes: 4, updated: "2026-12-31",
-    intro: "A tire size like 215/55R17 is a short code: 215 is the width in millimetres, 55 is the sidewall height as a percentage of that width, R means radial, and 17 is the wheel diameter in inches. You can read it off the sidewall of any tire, and the same size is printed on the sticker inside the driver's door jamb.",
+    seoTitle: "How to Read Tire Size: 215/55R17 Numbers Explained",
+    description: "How to read tire size numbers like 215/55R17 piece by piece, load index and speed rating included, plus where to find your size on the car.",
+    minutes: 6, updated: "2026-12-31",
+    intro: "To read a tire size like 215/55R17, split it into four parts: 215 is the width in millimetres, 55 is the sidewall height as a percentage of that width, R means radial construction, and 17 is the wheel diameter in inches. The numbers after it, such as 94V, are the load index and speed rating. You can read all of it off the tire sidewall, and the correct size for your car is also printed on the sticker inside the driver's door jamb.",
     image: "/images/guides/how-to-read-your-tire-size.jpg",
     imageAlt: "Close-up of a car front tire and alloy wheel with the size markings visible on the sidewall",
     imageCredit: { author: "Tbatb", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Close-up_of_Front_tire_of_a_Volkswagen_car.jpg" },
     sections: [
       {
-        heading: "The code, piece by piece",
+        heading: "How to read tire size numbers, piece by piece",
         paragraphs: [
-          "Take 215/55R17, a size fitted to many midsize sedans. The first number, 215, is the width of the tire in millimetres. The second, 55, is the sidewall height as a percentage of that width — so the sidewall is about 118 mm tall. The letter R means radial construction, which is what almost every car tire is. The last number, 17, is the wheel diameter in inches.",
-          "You will sometimes see extra markings after that: a load index number and a speed rating letter, such as 94V. Those describe how much weight the tire can carry and the speed it is rated for. When replacing tires, match or exceed both.",
-          "Our own library shows how much this varies on one car. A 2019 Toyota Camry was sold with 205/65R16, 215/55R17, 235/45R18 or 235/40R19 depending on trim and wheel, all listed in the owner's manual. Same car, four correct sizes — which is why the trim and wheel matter, not just the model name.",
+          "Take 215/55R17, a size fitted to many midsize sedans. The first number, 215, is the width of the tire in millimetres, measured across the tread. The second number, 55, is the aspect ratio: the sidewall height as a percentage of the width. On this tire the sidewall is 55 percent of 215 mm, about 118 mm tall. A lower second number means a shorter, stiffer sidewall; a higher one means a taller, softer sidewall.",
+          "The letter R means radial construction, which is how almost every car tire is built today. The last number, 17, is the diameter of the wheel the tire fits, in inches. Notice the mix of units: width in millimetres, sidewall as a percentage, wheel in inches. That is simply how the code grew up, and it is why the numbers look odd until someone splits them apart.",
+          "Some sizes carry a letter before the width. P means passenger car, LT means light truck, and T means a temporary spare, as in the T155/70D17 spare listed for a 2019 Toyota Camry. An LT tire is built stronger for load than a P tire of the same numbers, so the letter is part of the size, not decoration.",
         ],
       },
       {
-        heading: "Where to find your size",
+        heading: "Load index and speed rating: the 94V after the size",
         paragraphs: [
-          "The size is moulded into the sidewall of every tire, usually in large raised letters. It is also printed on the sticker inside the driver's door jamb, together with the correct pressures. If the two disagree, a previous owner changed wheels or tire size — the sidewall tells you what is fitted now, the sticker tells you what the car was designed for.",
-          "Check all four tires. Mixed sizes front and rear are normal on some sports cars, but on a family car they usually mean someone replaced two tires with whatever was on the shelf.",
+          "After the size you will usually see a number and a letter together, such as 94V. The number is the load index, a code for the most weight one tire can carry at its rated pressure. Index 94 means 670 kg (1,477 lb) per tire, 95 means 690 kg, and 91 means 615 kg. Truck sizes run higher: the 102 on a 225/65R17 RAV4 tire means 850 kg per tire.",
+          "The letter is the speed rating, the highest speed the tire is rated to carry that load at. H means 210 km/h (130 mph), V means 240 km/h (149 mph), W means 270 km/h (168 mph) and Y means 300 km/h (186 mph). It is a capability rating from testing, not a speed anyone should aim for on the road.",
+          "When you replace tires, match or exceed both figures from the door jamb sticker. A tire that is the right size but a lower load index is the wrong tire, even if it fits the wheel and looks identical.",
         ],
       },
       {
-        heading: "Size is not pressure",
+        heading: "Where to find your tire size",
         paragraphs: [
-          "The most common mistake is inflating to the maximum pressure printed on the tire sidewall. That number is the tire's limit, not your car's setting. Your car's pressure is on the door jamb sticker, measured cold, and it is often 32–35 PSI even when the tire allows 44 or 51.",
-          "Under-inflation wears the shoulders of the tread and builds heat; over-inflation wears the centre and makes the car skittish over bumps. A cheap gauge and a monthly check prevent both.",
+          "The size is moulded into the sidewall of every tire, usually in large raised letters near the wheel rim. It is also printed on the sticker inside the driver's door jamb, together with the correct cold pressures and the spare size. The owner's manual lists every size the maker offered for your model.",
+          "If the sidewall and the sticker disagree, a previous owner changed wheels or tire size. The sidewall tells you what is fitted now; the sticker tells you what the car was designed for. That difference is worth knowing before you order replacements.",
+          "Check all four tires, not just one. Mixed sizes front and rear are normal on some sports cars, but on a family car they usually mean someone replaced two tires with whatever was on the shelf.",
         ],
       },
       {
-        heading: "Changing size",
+        heading: "Common tire sizes on cars in this library",
         paragraphs: [
-          "Sticking to the sizes the maker offered for your model keeps the speedometer, gearing and clearances correct. Going wider or taller than that is a modification, not a replacement, and it needs checking for rubbing at full lock and over bumps. A good tire shop will do that check before selling you anything.",
+          "One model rarely has one size. A 2019 Toyota Camry was sold on 205/65R16, 215/55R17, 235/45R18 or 235/40R19 depending on trim, and a 2019 Honda Civic on 215/55R16, 215/50R17 or 235/40R18. A 2021 Toyota Corolla runs from 195/65R15 on the base car to 225/40R18 on the sporty trims. Bigger wheel, shorter sidewall, nearly the same overall diameter: that is the pattern in the chart below.",
+          "The overall diameter column is simple arithmetic from the code itself: wheel diameter in millimetres plus two sidewalls. It is there so you can see why a 19 inch Camry tire is not actually taller than the 16 inch one.",
+        ],
+        table: {
+          caption: "Common car tire sizes from this library, with overall diameter worked out from the size code. The last column compares each diameter with 205/65R16.",
+          headers: ["Tire size", "Width", "Sidewall height", "Overall diameter", "Diameter vs 205/65R16"],
+          rows: [
+              ["205/65R16", "205 mm (8.1 in)", "133 mm", "673 mm (26.5 in)", "+0.0%"],
+              ["215/55R17", "215 mm (8.5 in)", "118 mm", "668 mm (26.3 in)", "-0.7%"],
+              ["235/45R18", "235 mm (9.3 in)", "106 mm", "669 mm (26.3 in)", "-0.6%"],
+              ["235/40R19", "235 mm (9.3 in)", "94 mm", "671 mm (26.4 in)", "-0.3%"],
+              ["195/65R15", "195 mm (7.7 in)", "127 mm", "634 mm (25.0 in)", "-5.7%"],
+              ["205/55R16", "205 mm (8.1 in)", "113 mm", "632 mm (24.9 in)", "-6.1%"],
+              ["215/50R17", "215 mm (8.5 in)", "108 mm", "647 mm (25.5 in)", "-3.9%"],
+              ["235/40R18", "235 mm (9.3 in)", "94 mm", "645 mm (25.4 in)", "-4.1%"]
+          ],
+        },
+      },
+      {
+        heading: "Tire size is not tire pressure",
+        paragraphs: [
+          "The most common mistake is inflating to the maximum pressure printed on the tire sidewall. That number is the tire's limit, not your car's setting. Your car's pressure is on the door jamb sticker, measured cold, and it is often 32 to 35 PSI even when the tire allows 44 or 51.",
+          "Under-inflation wears the shoulders of the tread and builds heat. Over-inflation wears the centre and makes the car skittish over bumps. A cheap gauge and a monthly check prevent both, and our tire pressure guide explains the door jamb versus sidewall numbers in full.",
+        ],
+      },
+      {
+        heading: "Changing to a different tire size",
+        paragraphs: [
+          "Sticking to the sizes the maker offered for your model keeps the speedometer, gearing, clearances and driver-assistance systems correct. That is why the Camry's four factory sizes all land within about one percent of the same overall diameter, as the chart above shows.",
+          "Going wider or taller than the factory list is a modification, not a replacement. It needs checking for rubbing at full steering lock and over bumps, for load index, and for how far the diameter moves the speedometer. A good tire shop will do those checks before selling you anything, and our tire size comparison chart shows what actually changes between common sizes.",
         ],
       },
     ],
     faq: [
       { question: "What does the R in 215/55R17 mean?", answer: "R stands for radial construction, the way the tire's internal cords are laid. Almost every modern car tire is a radial, so the letter rarely changes your buying decision." },
-      { question: "Can I fit a different tire size than the door sticker shows?", answer: "Only a size the maker offered for your model, or one a tire shop has checked for clearance, load index and overall diameter. A taller or wider tire changes speedometer reading and can rub at full steering lock." },
-      { question: "What do 94V after the size mean?", answer: "94 is the load index, the weight each tire can carry, and V is the speed rating. Match or exceed both numbers when you replace tires." },
-      { question: "Why does my car have two different sizes listed?", answer: "Makers fit different wheels to different trims. A 2019 Camry, for example, came on 16, 17, 18 or 19 inch wheels depending on trim, each with its own tire size." },
+      { question: "What do the numbers 215/55R17 mean?", answer: "215 is the width in millimetres, 55 is the sidewall height as a percentage of the width (about 118 mm here), R means radial, and 17 is the wheel diameter in inches." },
+      { question: "What do 94V after the tire size mean?", answer: "94 is the load index, meaning 670 kg (1,477 lb) per tire, and V is the speed rating, 240 km/h (149 mph). Match or exceed both when you replace tires." },
+      { question: "Where is my tire size written on the car?", answer: "On the sidewall of every tire, and on the sticker inside the driver's door jamb with the correct pressures. If they disagree, someone changed the wheels or size before you." },
+      { question: "Can I fit a different tire size than the door sticker shows?", answer: "Only a size the maker offered for your model, or one a tire shop has checked for clearance, load index and overall diameter. A taller or wider tire changes the speedometer reading and can rub at full steering lock." },
+      { question: "Why does my car have several tire sizes listed?", answer: "Makers fit different wheels to different trims. A 2019 Camry came on 16, 17, 18 or 19 inch wheels depending on trim, each with its own size but nearly the same overall diameter." },
     ],
     links: [
-      { label: "Tire size hub: every model in the library", href: "/specs/tire-size/" },
+      { label: "Tire size chart by car: every model in the library", href: "/specs/tire-size/" },
       { label: "2019 Toyota Camry tire size and pressure", href: "/toyota/camry/2019/tire-size/" },
       { label: "2019 Honda Civic tire size and pressure", href: "/honda/civic/2019/tire-size/" },
+      { label: "2021 Toyota Corolla tire size and pressure", href: "/toyota/corolla/2021/tire-size/" },
+      { label: "2019 Toyota RAV4 tire size and pressure", href: "/toyota/rav4/2019/tire-size/" },
       { label: "2021 Ford F-150 tire sizes", href: "/ford/f-150/2021/tire-size/" },
     ],
-    relatedGuides: ["tire-pressure-door-jamb-vs-sidewall", "lug-nut-torque-explained"],
+    relatedGuides: ["tire-size-comparison-chart", "tire-pressure-door-jamb-vs-sidewall", "lug-nut-torque-explained"],
   },
   {
     slug: "what-oil-viscosity-numbers-mean",
-    title: "What Oil Viscosity Numbers Mean",
-    seoTitle: "Oil Viscosity Explained: 0W-16 vs 0W-20 vs 5W-30",
-    description: "0W-16, 0W-20 or 5W-30: what the numbers on the oil bottle describe, why newer engines use thinner oil, and why thicker is not automatically safer.",
+    title: "What Does 0W-20 Mean? Oil Viscosity Numbers Explained",
+    seoTitle: "What Does 0W-20 Mean? 0W-16 vs 0W-20 vs 5W-30",
+    description: "What 0W-20 means on the oil bottle, how 0W-16 vs 0W-20 differ once warm, and why the grade in your manual beats thicker-is-safer guesswork.",
     minutes: 4, updated: "2026-12-31",
     intro: "In a grade like 0W-20, the first number is how the oil flows when cold (W stands for winter) and the second is how thick it stays at full operating temperature. Lower is thinner in both cases. The right grade is the one in your owner's manual, not the thickest bottle on the shelf.",
     image: "/images/guides/what-oil-viscosity-numbers-mean.jpg",
@@ -117,6 +152,13 @@ export const guides: Guide[] = [
         ],
       },
       {
+        heading: "0W-16 vs 0W-20: can you swap them?",
+        paragraphs: [
+          "These two grades are close cousins, not twins. Both flow like a 0W oil on a cold start, but 0W-16 stays thinner at full temperature. Engines specified for 0W-16, like the 2019 Camry 2.5L, were tested and fuel-economy rated on that thinner oil.",
+          "Toyota's own manuals for those engines allow 0W-20 only as a temporary stand-in if 0W-16 is unavailable, with a return to 0W-16 at the next change. Going the other way, putting 0W-16 in an engine specified for 0W-20, is not something manuals bless. When in doubt, the filler cap and the manual agree with each other; follow them.",
+        ],
+      },
+      {
         heading: "The practical rule",
         paragraphs: [
           "Use the viscosity and quantity for your exact engine, change the filter with the oil, and confirm the level on the dipstick after a short run. That covers nearly everything that matters; brand loyalty covers the rest.",
@@ -139,9 +181,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "how-to-find-your-battery-group-size",
-    title: "How to Find Your Battery Group Size",
-    seoTitle: "How to Find Your Battery Group Size (24F, 47, 94R)",
-    description: "Where your battery group size is printed, what Group 47, 94R and H6 actually describe, and the two mistakes that make a new battery not fit your car.",
+    title: "Battery Group Size Chart: How to Find Your Size",
+    seoTitle: "Battery Group Size Chart: 24F, 47, 48, 94R Explained",
+    description: "Battery group size chart for common cars, where the group is printed on your battery, and what Group 47, 94R and H6 actually describe.",
     minutes: 3, updated: "2026-12-31",
     intro: "Your battery group size, such as Group 47 or Group 94R, is printed in large type on the label on top of the battery, next to the cold-cranking-amp figure. It describes the battery's physical size and terminal layout, so it is the number that decides whether a replacement fits your tray and your cables reach.",
     image: "/images/guides/how-to-find-your-battery-group-size.jpg",
@@ -164,6 +206,26 @@ export const guides: Guide[] = [
         ],
       },
       {
+        heading: "Battery group size chart for cars in this library",
+        paragraphs: [
+          "The chart below covers the group sizes that actually appear across the models in this library, with the European H-code for the same case where one exists. It is a starting point for shopping, not a substitute for the label on your battery, because makers change fitments by year and option.",
+          "For the full picture, the battery size hub lists every model with its group, and each group has its own page showing every car here that uses it. If you want the physical case measurements behind these numbers, see the battery group dimensions guide.",
+        ],
+        table: {
+          caption: "Common battery group sizes in this library and the H-code for the same case.",
+          headers: ["Group size", "Same case as", "Seen in this library on"],
+          rows: [
+            ["Group 24F", "—", "Toyota Tacoma"],
+            ["Group 35", "—", "Toyota Corolla (early years)"],
+            ["Group 47", "H5 / LN2", "Honda CR-V, Toyota hybrids (auxiliary)"],
+            ["Group 48", "H6 / LN3", "Ford F-150, Chevrolet Equinox"],
+            ["Group 49", "H8", "Chevrolet Silverado, Ford F-150 (option)"],
+            ["Group 51 / 51R", "—", "Honda Civic"],
+            ["Group 94R", "H7", "Ford F-150, Chevrolet Silverado, Ram 1500"],
+          ],
+        },
+      },
+      {
         heading: "Matching more than size",
         paragraphs: [
           "Choose a CCA rating at least equal to the original, especially in cold climates. If the car has stop-start, fit the AGM or EFB type specified — a standard flooded battery in that job typically fails in a year or two and can confuse the charging system.",
@@ -178,18 +240,20 @@ export const guides: Guide[] = [
       { question: "Where is the battery on a hybrid?", answer: "It varies. On a 2019 RAV4 hybrid the 12V battery sits in the cargo compartment with a jump terminal under the bonnet. Check the manual before you start pulling covers off." },
     ],
     links: [
-      { label: "Battery size hub: every model in the library", href: "/specs/battery-size/" },
+      { label: "Battery group size chart by car: every model", href: "/specs/battery-size/" },
+      { label: "Cars that use a Group 94R battery", href: "/battery-size/group-94r/" },
+      { label: "Cars that use a Group 48 battery", href: "/battery-size/group-48/" },
       { label: "2021 Ford F-150 battery size", href: "/ford/f-150/2021/battery-size/" },
       { label: "2019 Toyota RAV4 battery size", href: "/toyota/rav4/2019/battery-size/" },
       { label: "2019 Toyota Camry battery size", href: "/toyota/camry/2019/battery-size/" },
     ],
-    relatedGuides: ["hybrid-car-oil-differences", "when-to-change-cabin-and-air-filters"],
+    relatedGuides: ["battery-group-dimensions", "hybrid-car-oil-differences", "when-to-change-cabin-and-air-filters"],
   },
   {
     slug: "wiper-blade-size-mistakes",
-    title: "Wiper Blade Sizing Mistakes to Avoid",
-    seoTitle: "Wiper Blade Sizes: Mistakes That Leave Streaks",
-    description: "Driver and passenger blades are rarely the same length. How to get both sizes right, and the fitting mistakes that cause streaks and chatter.",
+    title: "Wiper Blade Size Chart: Find Your Sizes by Car",
+    seoTitle: "Wiper Blade Size Chart & Finder: Driver + Passenger",
+    description: "Wiper blade size chart for common cars: driver, passenger and rear lengths, how to find yours, and the fitting mistakes that leave streaks.",
     minutes: 4, updated: "2026-12-31",
     intro: "Most cars use two different wiper lengths, a long blade on the driver's side and a shorter one on the passenger side, so buying a matching pair is the first mistake. A 2019 Toyota Camry takes 26 inches on the driver side and 20 on the passenger side; fit two 26s and the passenger blade will hit the trim or lift off the glass.",
     image: "/images/guides/wiper-blade-size-mistakes.jpg",
@@ -209,6 +273,24 @@ export const guides: Guide[] = [
           "The owner's manual lists them, the parts counter lookup lists them, and you can measure the old blade tip to tip with a tape. Measure the rubber-and-frame length, not just the rubber insert.",
           "If a previous owner fitted the wrong size, measuring copies their mistake. Cross-check against the manual or a lookup for your exact year and model before you buy.",
         ],
+      },
+      {
+        heading: "Wiper blade size chart for common cars",
+        paragraphs: [
+          "These are real fitments from the manuals behind this library. Notice how rarely the two front blades match, and how the rear blade, where there is one, is much shorter than either front blade.",
+          "To find your own sizes, start from the wiper size hub, which lists every model here, or use the reverse lookup there: pick a driver blade length and see every car in the library that uses it. Then confirm against your manual before buying, because a mid-generation change can move a size by an inch.",
+        ],
+        table: {
+          caption: "Wiper blade sizes from this library, in inches.",
+          headers: ["Car", "Driver side", "Passenger side", "Rear"],
+          rows: [
+            ["2019 Toyota Camry", "26 in", "20 in", "None (sedan)"],
+            ["2019 Toyota RAV4", "26 in", "16 in", "12 in"],
+            ["2020 Chevrolet Equinox", "24 in", "18 in", "12 in"],
+            ["2021 Chevrolet Silverado", "21.7 in", "21.7 in", "None (truck)"],
+            ["2021 Ford F-150", "Same both sides", "Same both sides", "None (truck)"],
+          ],
+        },
       },
       {
         heading: "Longer is not better",
@@ -233,7 +315,8 @@ export const guides: Guide[] = [
       { question: "Why do new blades still streak?", answer: "Dirty glass is the common cause, followed by a bent arm or a blade that is not fully clicked onto the arm. Clean the screen, check the fitting, then judge the blade." },
     ],
     links: [
-      { label: "Wiper size hub: every model in the library", href: "/specs/wiper-size/" },
+      { label: "Wiper blade size chart by car: every model", href: "/specs/wiper-size/" },
+      { label: "Cars with a 26 inch driver wiper blade", href: "/wiper-size/26-inch/" },
       { label: "2019 Toyota Camry wiper sizes", href: "/toyota/camry/2019/wiper-size/" },
       { label: "2019 Toyota RAV4 wiper sizes", href: "/toyota/rav4/2019/wiper-size/" },
       { label: "2020 Chevrolet Equinox wiper sizes", href: "/chevrolet/equinox/2020/wiper-size/" },
@@ -243,9 +326,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "lug-nut-torque-explained",
-    title: "Lug Nut Torque Explained",
-    seoTitle: "Lug Nut Torque Explained: How Tight Is Tight?",
-    description: "Why wheel nuts have a torque figure, how much it varies from a Camry to an F-150, and how to tighten in the right pattern with a torque wrench.",
+    title: "Lug Nut Torque Specs by Car: Chart and How to Tighten",
+    seoTitle: "Lug Nut Torque Specs Chart: Camry 76 to F-150 150",
+    description: "Lug nut torque specs chart for common cars and trucks, from 76 ft-lb on a Camry to 150 on an F-150, plus the star pattern that seats a wheel flat.",
     minutes: 4, updated: "2026-12-31",
     intro: "Lug nut torque is how tight the wheel nuts must be, measured with a torque wrench, and it is a real number in your manual rather than 'as tight as you can'. It ranges from 76 ft-lb on a Toyota Camry to 150 ft-lb on a Ford F-150 in our library, so one car's figure is dangerous guesswork on another.",
     image: "/images/guides/lug-nut-torque-explained.jpg",
@@ -265,6 +348,26 @@ export const guides: Guide[] = [
           "Cars sit at the low end. The Camry, RAV4 and Corolla all specify 76 ft-lb (103 Nm), the Honda Civic and CR-V 80 ft-lb, and the Toyota Tacoma 83 ft-lb. Crossovers climb a little: a Chevrolet Equinox specifies 100 ft-lb.",
           "Trucks are another world. A Ram 1500 specifies 130 ft-lb, a Chevrolet Silverado 140 ft-lb and a Ford F-150 150 ft-lb. Even the wheel material can change the answer: a 2024 Tacoma specifies 97 ft-lb for aluminium wheels and 154 ft-lb for steel wheels.",
         ],
+      },
+      {
+        heading: "Lug nut torque specs chart",
+        paragraphs: [
+          "These figures come from the owner's manuals behind this library. They show the spread clearly: family cars cluster in the 76 to 83 ft-lb range, crossovers sit near 100, and full-size trucks run 130 to 150 ft-lb. Your exact year and wheel type decide, so treat the chart as a map and your manual as the address.",
+        ],
+        table: {
+          caption: "Lug nut torque specs from this library. Always confirm against your own manual.",
+          headers: ["Car", "Lug nut torque"],
+          rows: [
+            ["Toyota Camry, RAV4, Corolla", "76 ft-lb (103 Nm)"],
+            ["Honda Civic, CR-V", "80 ft-lb"],
+            ["Toyota Tacoma (to 2023)", "83 ft-lb"],
+            ["Chevrolet Equinox", "100 ft-lb"],
+            ["Ram 1500", "130 ft-lb"],
+            ["Chevrolet Silverado 1500", "140 ft-lb"],
+            ["Ford F-150", "150 ft-lb"],
+            ["2024 Toyota Tacoma", "97 ft-lb aluminium wheels, 154 ft-lb steel wheels"],
+          ],
+        },
       },
       {
         heading: "The pattern matters as much as the number",
@@ -288,7 +391,7 @@ export const guides: Guide[] = [
       { question: "Why does my truck need so much more torque than a car?", answer: "Bigger studs, heavier wheels and higher loads. That is why an F-150 specifies 150 ft-lb while a Camry specifies 76 ft-lb." },
     ],
     links: [
-      { label: "Lug nut torque hub: every model in the library", href: "/specs/lug-nut-torque/" },
+      { label: "Lug nut torque specs by car: every model", href: "/specs/lug-nut-torque/" },
       { label: "2019 Toyota Camry lug nut torque", href: "/toyota/camry/2019/lug-nut-torque/" },
       { label: "2021 Ford F-150 lug nut torque", href: "/ford/f-150/2021/lug-nut-torque/" },
       { label: "2021 Ram 1500 lug nut torque", href: "/ram/1500/2021/lug-nut-torque/" },
@@ -298,9 +401,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "coolant-types-and-colours-not-to-mix",
-    title: "Coolant Types and Colours: What Not to Mix",
-    seoTitle: "Coolant Types and Colours: What Not to Mix",
-    description: "Colour is only dye. The chemistry underneath differs by maker, and mixing types can shorten coolant life. What Toyota, Honda, GM, Ford and Ram specify.",
+    title: "Coolant Types and Colours: Honda Type 2, Dex-Cool and More",
+    seoTitle: "Coolant Types: Honda Type 2, Dex-Cool, Toyota, Ford",
+    description: "Coolant colour is only dye; the chemistry differs by maker. Honda Type 2, Toyota Super Long Life, Dex-Cool and Ford Yellow explained, and what not to mix.",
     minutes: 5, updated: "2026-12-31",
     intro: "Do not choose coolant by colour. Colour is dye, and makers dye different chemistries the same colour and the same chemistry different colours. Choose by the specification in your manual: Toyota Super Long Life, Honda Type 2, GM Dex-Cool, Ford Motorcraft Yellow and Mopar OAT are all different products, and topping one up with another can cut its service life.",
     image: "/images/guides/coolant-types-and-colours-not-to-mix.jpg",
@@ -319,6 +422,14 @@ export const guides: Guide[] = [
         paragraphs: [
           "Toyota specifies Super Long Life Coolant, an ethylene-glycol HOAT that is non-silicate, non-amine, non-nitrite and non-borate, across the Camry, RAV4, Corolla and Tacoma. Honda specifies its Long-Life Antifreeze/Coolant Type 2, pre-mixed 50/50, for the Civic and CR-V.",
           "General Motors specifies Dex-Cool, mixed 50/50 with clean drinkable water, in the Silverado and Equinox. Ford specifies Motorcraft Yellow Prediluted to its WSS-M97B57-A2 standard in the F-150. Ram specifies Mopar 10 Year/150,000 Mile OAT to MS.90032 in the 1500. Five makers, five specifications, none of them interchangeable just because two bottles look a similar colour.",
+        ],
+      },
+      {
+        heading: "Honda Type 2 coolant, up close",
+        paragraphs: [
+          "Honda Long-Life Antifreeze/Coolant Type 2 is the coolant Honda specifies across the Civic, CR-V and Accord in this library, and it comes pre-mixed 50/50, ready to pour. That pre-mix matters: you do not add water to it, and you do not strengthen it with concentrate. What is in the bottle is the mixture Honda tested.",
+          "Type 2 is dyed blue, which tempts people to top it up with any blue coolant. Resist that. Nissan's blue long-life coolant and Honda's blue Type 2 are different formulations from different makers, and colour is the only thing they share. If you drive a Honda, the bottle should say Honda Type 2, or genuinely meet Honda's specification, before it goes in.",
+          "The same discipline applies to every make. If you are asking what type of coolant your car needs, our by-make coolant guide lists the exact specification for Toyota, Honda, Ford, GM, Ram, Nissan and Tesla from their manuals.",
         ],
       },
       {
@@ -349,7 +460,7 @@ export const guides: Guide[] = [
       { label: "2021 Ford F-150 coolant type and capacity", href: "/ford/f-150/2021/coolant/" },
       { label: "2021 Chevrolet Silverado coolant type and capacity", href: "/chevrolet/silverado/2021/coolant/" },
     ],
-    relatedGuides: ["hybrid-car-oil-differences", "overfilling-engine-oil-risks"],
+    relatedGuides: ["what-type-of-coolant-does-my-car-need", "hybrid-car-oil-differences", "overfilling-engine-oil-risks"],
   },
   {
     slug: "hybrid-car-oil-differences",
@@ -513,7 +624,7 @@ export const guides: Guide[] = [
       { label: "2021 Toyota Tacoma tire size and pressure", href: "/toyota/tacoma/2021/tire-size/" },
       { label: "2020 Honda CR-V tire size and pressure", href: "/honda/cr-v/2020/tire-size/" },
     ],
-    relatedGuides: ["how-to-read-your-tire-size", "lug-nut-torque-explained"],
+    relatedGuides: ["how-to-read-your-tire-size", "tire-size-comparison-chart", "lug-nut-torque-explained"],
   },
   {
     slug: "when-to-change-cabin-and-air-filters",
@@ -569,5 +680,223 @@ export const guides: Guide[] = [
       { label: "2021 Chevrolet Silverado air and cabin filters", href: "/chevrolet/silverado/2021/filters/" },
     ],
     relatedGuides: ["wiper-blade-size-mistakes", "how-to-find-your-battery-group-size"],
+  },
+
+  {
+    slug: "tire-size-comparison-chart",
+    title: "Tire Size Comparison Chart: Common Sizes Side by Side",
+    seoTitle: "Tire Size Comparison Chart: Width, Diameter, Speedo",
+    description: "Tire size comparison chart for common car and truck sizes: width, sidewall and diameter side by side, and what a size change does to your speedometer.",
+    minutes: 5, updated: "2026-12-31",
+    intro: "Comparing tire sizes comes down to three numbers you can work out from the code itself: width, sidewall height and overall diameter. The charts below put common sizes side by side, from a Corolla's 195/65R15 to an F-150's 275/65R18, so you can see what actually changes when the numbers change. Every diameter here is plain arithmetic from the size code, not a measurement claim.",
+    image: "/images/guides/tire-size-comparison-chart.jpg",
+    imageAlt: "Stacks of car tires of different widths lined up outside a tire shop",
+    imageCredit: { author: "Massimilianogalardi", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Stack_of_tires.jpg" },
+    sections: [
+      {
+        heading: "How the comparison numbers are worked out",
+        paragraphs: [
+          "A tire size code contains its own dimensions. Width is the first number in millimetres. Sidewall height is the second number as a percentage of that width. Overall diameter is the wheel diameter converted to millimetres, plus two sidewalls, one at the top and one at the bottom.",
+          "Worked example: a 215/55R17 is 215 mm wide, its sidewall is 55 percent of 215, about 118 mm, and its overall diameter is 17 inches (432 mm) plus two 118 mm sidewalls, about 668 mm. The same arithmetic produces every figure in the charts below. Real tires vary a little by brand and tread depth, so treat the last few millimetres as approximate.",
+        ],
+      },
+      {
+        heading: "Car and crossover sizes compared",
+        paragraphs: [
+          "These are sizes fitted to cars in this library: Corolla, Camry, Civic and RAV4 among them. Read the last column first. The Camry's factory sizes, 205/65R16 through 235/40R19, all sit within about one percent of the same diameter, even though the wheels grow by three inches. The sidewall shrinks as the wheel grows, and the total stays put. That is deliberate, and it is what keeps the speedometer honest across trims.",
+          "The 225/65R17 from the RAV4 is the odd one out in this list, about 8 percent taller than the Camry baseline. It belongs on a crossover with the ground clearance and gearing for it. Diameter is the number that decides whether a size belongs on your car at all; width mostly decides how it looks and grips.",
+        ],
+        table: {
+          caption: "Car and crossover tire sizes compared. Diameter worked out from the size code; last column is diameter difference versus 205/65R16.",
+          headers: ["Tire size", "Width", "Sidewall height", "Overall diameter", "vs 205/65R16"],
+          rows: [
+            ["195/65R15", "195 mm (7.7 in)", "127 mm", "634 mm (25.0 in)", "-5.7%"],
+            ["205/65R16", "205 mm (8.1 in)", "133 mm", "673 mm (26.5 in)", "+0.0%"],
+            ["215/55R17", "215 mm (8.5 in)", "118 mm", "668 mm (26.3 in)", "-0.7%"],
+            ["225/65R17", "225 mm (8.9 in)", "146 mm", "724 mm (28.5 in)", "+7.6%"],
+            ["235/45R18", "235 mm (9.3 in)", "106 mm", "669 mm (26.3 in)", "-0.6%"],
+            ["235/40R19", "235 mm (9.3 in)", "94 mm", "671 mm (26.4 in)", "-0.3%"]
+          ],
+        },
+      },
+      {
+        heading: "Truck and SUV sizes compared",
+        paragraphs: [
+          "Truck sizes live in a different world: a 265/70R17 is about 803 mm tall, roughly 130 mm more than a Camry tire. Within the truck world the same rule applies, though. Ford fits both 265/70R17 and 275/65R18 to the F-150 depending on trim, and they land about 1.5 percent apart in diameter.",
+          "Dropping to a 245/70R17, the base F-150 fitment, takes about 3.5 percent off the diameter versus the 265/70R17. That is a factory choice on the lighter truck, with gearing and calibration to match, not a swap to make casually on a truck built for the taller tire.",
+        ],
+        table: {
+          caption: "Truck and SUV tire sizes compared. Last column is diameter difference versus 265/70R17.",
+          headers: ["Tire size", "Width", "Sidewall height", "Overall diameter", "vs 265/70R17"],
+          rows: [
+            ["245/70R17", "245 mm (9.6 in)", "172 mm", "775 mm (30.5 in)", "-3.5%"],
+            ["265/70R17", "265 mm (10.4 in)", "186 mm", "803 mm (31.6 in)", "+0.0%"],
+            ["275/65R18", "275 mm (10.8 in)", "179 mm", "815 mm (32.1 in)", "+1.5%"],
+            ["225/60R18", "225 mm (8.9 in)", "135 mm", "727 mm (28.6 in)", "-9.4%"],
+            ["235/55R19", "235 mm (9.3 in)", "129 mm", "741 mm (29.2 in)", "-7.7%"]
+          ],
+        },
+      },
+      {
+        heading: "What a diameter change does to the speedometer",
+        paragraphs: [
+          "Your speedometer counts wheel revolutions and assumes the factory tire diameter. Fit a taller tire and each revolution carries you further, so your real speed is higher than the needle shows, by roughly the same percentage as the diameter change. A tire 1.5 percent taller means an indicated 60 mph is really about 61 mph, and the odometer under-counts distance by the same share.",
+          "A shorter tire does the reverse: the speedometer over-reads and the odometer clocks up miles you did not travel. Small changes inside the factory size list barely register. Changes of several percent are worth a conversation with a tire shop about recalibration, gearing and clearance before you buy, not after.",
+          "Width changes have their own effects. A wider tire needs a wide enough wheel, clearance at full steering lock, and it can follow road ruts more eagerly. None of that shows in the diameter column, which is why diameter matching is necessary but not sufficient.",
+        ],
+      },
+      {
+        heading: "Comparing sizes the sensible way",
+        paragraphs: [
+          "Start from the sizes your maker offered for your model, which our tire size hub lists by car. Compare diameter first, then load index and speed rating, then width and clearance. If the size you want is not on the factory list and moves diameter by more than a percent or two, treat it as a modification and get it checked properly.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How do you compare two tire sizes?", answer: "Compare overall diameter first, worked out as wheel diameter plus two sidewalls, then width, load index and speed rating. Diameter decides speedometer accuracy and clearance; the rest decides fit and strength." },
+      { question: "Is 215/55R17 bigger than 205/65R16?", answer: "Wider, but slightly shorter overall: about 668 mm diameter against 673 mm, roughly 0.7 percent smaller. That is why both can be factory sizes on the same Camry." },
+      { question: "How much diameter change is too much?", answer: "Factory size lists usually stay within about one percent. Beyond a couple of percent, speedometer error, gearing and clearance all need checking by a tire shop before you commit." },
+      { question: "Does a taller tire make the speedometer read low?", answer: "Yes. A taller tire covers more ground per revolution, so real speed is higher than indicated by about the diameter percentage. A 1.5 percent taller tire turns an indicated 60 mph into roughly 61 mph." },
+      { question: "Are these diameters measured or calculated?", answer: "Calculated from the size code: wheel inches converted to millimetres plus two sidewalls. Individual brands vary by a few millimetres, so use the chart for comparison, not as a clearance guarantee." },
+    ],
+    links: [
+      { label: "Tire size chart by car: every model in the library", href: "/specs/tire-size/" },
+      { label: "2019 Toyota Camry tire size and pressure", href: "/toyota/camry/2019/tire-size/" },
+      { label: "2019 Toyota RAV4 tire size and pressure", href: "/toyota/rav4/2019/tire-size/" },
+      { label: "2021 Ford F-150 tire sizes", href: "/ford/f-150/2021/tire-size/" },
+      { label: "2021 Toyota Corolla tire size and pressure", href: "/toyota/corolla/2021/tire-size/" },
+    ],
+    relatedGuides: ["how-to-read-your-tire-size", "tire-pressure-door-jamb-vs-sidewall", "lug-nut-torque-explained"],
+  },
+  {
+    slug: "what-type-of-coolant-does-my-car-need",
+    title: "What Type of Coolant Does My Car Need?",
+    seoTitle: "What Type of Coolant Does My Car Need? By Make",
+    description: "What type of coolant your car needs, by make: Honda Type 2, Toyota Super Long Life, Ford Yellow, Dex-Cool, Mopar OAT, Nissan blue and Tesla.",
+    minutes: 5, updated: "2026-12-31",
+    intro: "Your car needs the coolant specification named in its owner's manual, and that specification differs by make: Honda Type 2 for a Civic or Accord, Toyota Super Long Life for a Camry, Motorcraft Yellow for a recent F-150, Dex-Cool for a Silverado. The chart below lists the exact type for every make in this library, taken from the manuals behind our spec pages. Colour alone never answers this question.",
+    image: "/images/guides/what-type-of-coolant-does-my-car-need.jpg",
+    imageAlt: "Bottles of ready-to-use 50/50 antifreeze coolant on a shop shelf",
+    imageCredit: { author: "Just a Man", licence: "CC BY 4.0", licenceUrl: "https://creativecommons.org/licenses/by/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Bardahl_Tir_Refrigerante.jpg" },
+    sections: [
+      {
+        heading: "Coolant type by make",
+        paragraphs: [
+          "Find your make in the chart, then confirm the exact specification and capacity for your year and engine on the coolant hub. Makers do change specifications over time, Ford's switch from Orange to Yellow being the example in this library, so the year matters as well as the badge.",
+        ],
+        table: {
+          caption: "Coolant type by make, from the owner's manuals behind this library.",
+          headers: ["Make", "Coolant type specified", "Notes"],
+          rows: [
+            ["Toyota", "Toyota Super Long Life Coolant", "Ethylene-glycol HOAT; Camry, RAV4, Corolla, Tacoma"],
+            ["Honda", "Honda Long-Life Antifreeze/Coolant Type 2", "Pre-mixed 50/50, ready to pour; Civic, CR-V, Accord"],
+            ["Ford", "Motorcraft Yellow Prediluted (WSS-M97B57-A2)", "Recent F-150; older trucks specified Motorcraft Orange"],
+            ["Chevrolet (GM)", "Dex-Cool, 50/50 with clean drinkable water", "Silverado and Equinox"],
+            ["Ram and Jeep", "Mopar 10 Year/150,000 Mile OAT (MS.90032)", "Ram 1500 and Wrangler"],
+            ["Nissan", "Genuine Nissan Long Life Antifreeze/Coolant (blue)", "Pre-diluted; Rogue and Altima"],
+            ["Tesla", "Battery coolant, sealed system", "Model Y: no routine replacement, do not open the reservoir"],
+          ],
+        },
+      },
+      {
+        heading: "Why colour does not answer the question",
+        paragraphs: [
+          "Coolant colour is dye. Honda Type 2 is blue and Nissan's long-life coolant is blue, but they are different formulations. Toyota's Super Long Life is pink, Dex-Cool is orange, Ford Yellow is, as the name says, yellow, and none of those colours is a specification. Two bottles the same colour can hold different chemistries, and topping up by colour is how mixed, shortened-life coolant happens.",
+          "Read the bottle for the specification, not the shade. If it names your maker's specification, it is a candidate. If it only promises compatibility with all colours, it has told you about dye, not about your engine.",
+        ],
+      },
+      {
+        heading: "Pre-mixed, concentrate, and the 50/50 rule",
+        paragraphs: [
+          "Honda Type 2 and Nissan's blue coolant come pre-mixed 50/50, ready to pour, and adding water to them only weakens the mixture. Dex-Cool is specified as a 50/50 mix with clean drinkable water, so a concentrate bottle needs diluting exactly as directed. Ford's Yellow is sold prediluted to its specification.",
+          "Plain water alone is never the fill. It freezes, it corrodes, and every manual in this library says so in one wording or another. A little clean water in a genuine emergency beats running low, but the mixture then needs correcting properly.",
+        ],
+      },
+      {
+        heading: "Finding your exact type and capacity",
+        paragraphs: [
+          "The chart gets you to the right family. Your exact answer, including how many quarts or litres the system holds and whether a hybrid has a second circuit, is on the coolant page for your car. Start from the coolant hub, pick your model and year, and match the specification printed there when you buy.",
+          "If what is already in the car is unknown, or colours suggest someone mixed types before you, a drain and refill with the correct specification is the clean reset. Topping up a mystery mixture only preserves the mystery.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What type of coolant does a Honda need?", answer: "Honda Long-Life Antifreeze/Coolant Type 2, pre-mixed 50/50. It is specified across the Civic, CR-V and Accord in this library, and it should not be diluted or replaced by another blue coolant." },
+      { question: "What type of coolant does a Toyota need?", answer: "Toyota Super Long Life Coolant, an ethylene-glycol HOAT, specified for the Camry, RAV4, Corolla and Tacoma here. Match that specification rather than shopping by its pink colour." },
+      { question: "Can I use universal coolant in any car?", answer: "Only if the bottle genuinely meets your maker's specification. Compatible-with-all-colours is a claim about dye. The specification name or number is what your engine cares about." },
+      { question: "What coolant does a Tesla Model Y use?", answer: "A sealed battery coolant system. Tesla's manual says it does not need replacement for the life of the vehicle under most circumstances and the reservoir should not be opened, so there is nothing to top up." },
+      { question: "How do I know what coolant is already in my car?", answer: "Service records are the honest answer; colour is not proof. If it is unknown or mixed, drain and refill with the specified type so you know what you have." },
+    ],
+    links: [
+      { label: "Coolant type and capacity by car: every model", href: "/specs/coolant/" },
+      { label: "2019 Honda Civic coolant type and capacity", href: "/honda/civic/2019/coolant/" },
+      { label: "2023 Honda Accord coolant type and capacity", href: "/honda/accord/2023/coolant/" },
+      { label: "2019 Toyota Camry coolant type and capacity", href: "/toyota/camry/2019/coolant/" },
+      { label: "2021 Ford F-150 coolant type and capacity", href: "/ford/f-150/2021/coolant/" },
+      { label: "2021 Nissan Rogue coolant type and capacity", href: "/nissan/rogue/2021/coolant/" },
+      { label: "Tesla Model Y coolant", href: "/tesla/model-y/2020/coolant/" },
+    ],
+    relatedGuides: ["coolant-types-and-colours-not-to-mix", "hybrid-car-oil-differences"],
+  },
+  {
+    slug: "battery-group-dimensions",
+    title: "Battery Group Dimensions: Case Sizes in Inches and mm",
+    seoTitle: "Battery Group Dimensions Chart: 24F, 47, 48, 94R",
+    description: "Battery group dimensions chart: length, width and height for Group 24F, 35, 47, 48, 49, 51R and 94R, and how to measure your tray before you buy.",
+    minutes: 4, updated: "2026-12-31",
+    intro: "A battery group size is a case size, so each group has standard dimensions. A Group 48 (H6) case is about 278 mm long, 175 mm wide and 190 mm tall, while a Group 94R (H7) stretches to 315 mm long at the same width and height. The chart below gives the dimensions for the groups used by cars in this library, so you can check a tray with a tape measure before you spend money.",
+    image: "/images/guides/battery-group-dimensions.jpg",
+    imageAlt: "A 12 volt EFB car battery showing its rectangular case, top cover and terminal layout",
+    imageCredit: { author: "Rombat france", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg" },
+    sections: [
+      {
+        heading: "Dimensions chart for common group sizes",
+        paragraphs: [
+          "These are the maximum overall case dimensions from the Battery Council International group size reference, the system behind the group numbers. Individual brands build cases a few millimetres smaller, which is why two batteries of the same group can measure slightly differently on a shelf. Use the chart to judge fit, and the group number on your old battery to judge correctness.",
+          "Notice the H-code family: Group 47, 48, 94R and 49 share the same width and height and differ only in length, stepping from 242 mm up to 353 mm. That is why a longer H-size sometimes physically fits a tray built for a shorter one, and why length is the dimension to measure first.",
+        ],
+        table: {
+          caption: "Battery group dimensions, maximum overall case size (length x width x height), BCI reference.",
+          headers: ["Group size", "Dimensions (mm)", "Dimensions (inches)", "Same case as"],
+          rows: [
+            ["Group 24F", "273 x 173 x 229", "10.7 x 6.8 x 9.0", "—"],
+            ["Group 35", "230 x 175 x 225", "9.1 x 6.9 x 8.9", "—"],
+            ["Group 47", "242 x 175 x 190", "9.5 x 6.9 x 7.5", "H5 / LN2"],
+            ["Group 48", "278 x 175 x 190", "10.9 x 6.9 x 7.5", "H6 / LN3"],
+            ["Group 49", "353 x 175 x 190", "13.9 x 6.9 x 7.5", "H8"],
+            ["Group 51 / 51R", "238 x 129 x 223", "9.4 x 5.1 x 8.8", "—"],
+            ["Group 94R", "315 x 175 x 190", "12.4 x 6.9 x 7.5", "H7"],
+          ],
+        },
+      },
+      {
+        heading: "Dimensions are only half the fit",
+        paragraphs: [
+          "The group number also fixes where the terminals sit. The R in 51R and 94R means the posts are reversed compared with the plain number, and 24F likewise flips the layout versus a plain 24. A battery with perfect dimensions and reversed posts leaves your cables short, which is the classic failed fitting.",
+          "Height matters under a low bonnet, and the hold-down matters everywhere: a battery that fits the tray but cannot be clamped will move, and movement kills batteries. The narrow Group 51R case, only 129 mm wide, shows why measuring width matters too; it fits Honda engine bays that a standard-width case never will.",
+        ],
+      },
+      {
+        heading: "Measuring your tray before you buy",
+        paragraphs: [
+          "Measure the tray or the old battery: length, width, and height to the underside of the closed bonnet, then note which side the positive terminal is on. Compare with the chart, and keep a few millimetres of honesty in hand, because the chart is a maximum and your tray is a fact.",
+          "Then confirm the group for your exact car on the battery size hub, where every model lists its group and each group page lists the cars that use it. Dimensions tell you what fits the hole; the group number tells you what the car was built for, and the two should agree.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What are the dimensions of a Group 48 battery?", answer: "About 278 x 175 x 190 mm (10.9 x 6.9 x 7.5 inches) maximum overall. Group 48 is the same case as the European H6 or LN3." },
+      { question: "What is the difference between Group 47, 48 and 94R dimensions?", answer: "Length only. All three are 175 mm wide and 190 mm tall; the 47 is 242 mm long, the 48 is 278 mm and the 94R is 315 mm." },
+      { question: "Why do two batteries of the same group measure differently?", answer: "The chart gives maximum overall dimensions for the group. Brands build cases a few millimetres under the maximum, so shelf measurements vary slightly while the fitment stays the same." },
+      { question: "Can I fit a longer battery if the tray has room?", answer: "Sometimes, within the H-code family, if the hold-down still clamps it, the cables reach the correct posts and the bonnet clears. The specified group remains the safe default, especially on stop-start cars that need a specific AGM or EFB type." },
+    ],
+    links: [
+      { label: "Battery group size chart by car: every model", href: "/specs/battery-size/" },
+      { label: "Cars that use a Group 48 battery", href: "/battery-size/group-48/" },
+      { label: "Cars that use a Group 94R battery", href: "/battery-size/group-94r/" },
+      { label: "2021 Ford F-150 battery size", href: "/ford/f-150/2021/battery-size/" },
+      { label: "2019 Honda Civic battery size", href: "/honda/civic/2019/battery-size/" },
+    ],
+    relatedGuides: ["how-to-find-your-battery-group-size", "when-to-change-cabin-and-air-filters"],
   },
 ];

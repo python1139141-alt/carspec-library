@@ -132,3 +132,9 @@ Processing applied to every photo: downloaded from Wikimedia Commons as a 1920 p
 - Jeep Wrangler (JL): Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Rubicon,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1811).jpg
 
 Guide article photos: credit and licence are stored per article in `src/data/guides.ts` (`imageCredit`) and shown under each photo on the guide page.
+
+## Guide photos (added 2026-12-31, TARGET guides round)
+
+- Tire Size Comparison Chart (`public/images/guides/tire-size-comparison-chart.jpg`): Massimilianogalardi, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Stack_of_tires.jpg (original 3648×2736 px; centre-cropped to 16:9, resized to 1280×720 px, 175 KB JPEG; no other changes).
+- What Type of Coolant Does My Car Need? (`public/images/guides/what-type-of-coolant-does-my-car-need.jpg`): Just a Man, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Bardahl_Tir_Refrigerante.jpg (original 4080×3060 px; centre-cropped to 16:9, resized to 1280×720 px, 186 KB JPEG; no other changes).
+- Battery Group Dimensions (`public/images/guides/battery-group-dimensions.jpg`): Rombat france, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg (original 922×775 px; centre-cropped to 16:9, resized to 1280×720 px, 111 KB JPEG; no other changes).

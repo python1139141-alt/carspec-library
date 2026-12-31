@@ -7,8 +7,9 @@ import {
   vehiclePath, vehiclesOfModel, SITE_URL,
 } from "@/data/cars";
 import {
-  specDefs, specBySlug, specRows, specStatus, specSource, answerLine,
-  explanation, faqs, SpecSlug,
+  specBySlug, specRows, specStatus, specSource, answerLine,
+  explanation, faqs, specSeo, specLabel, specPhrase, specLinkText,
+  specsByTargetPriority, isElectricNoOil,
 } from "@/lib/specs";
 import { Breadcrumbs, CarImage, JsonLd, StatusBadge, breadcrumbJsonLd, SectionHeading } from "@/components/ui";
 import { EngineTabs, Faq, Reveal, TabData } from "@/components/interactive";
@@ -17,7 +18,7 @@ export function generateStaticParams() {
   return vehicles.flatMap((veh) => {
     const model = modelById(veh.modelId)!;
     const make = makeById(model.makeId)!;
-    return specDefs.map((spec) => ({
+    return specsByTargetPriority().map((spec) => ({
       make: make.slug, model: model.slug, year: String(veh.year), spec: spec.slug,
     }));
   });
@@ -36,15 +37,14 @@ async function resolve(params: Promise<{ make: string; model: string; year: stri
 export async function generateMetadata({ params }: { params: Promise<{ make: string; model: string; year: string; spec: string }> }): Promise<Metadata> {
   const r = await resolve(params);
   if (!r) return {};
-  const name = vehicleName(r.veh);
-  const answers = r.veh.engines.map((e) => answerLine(e, r.def.slug)).join(" · ");
+  const seo = specSeo(r.veh, r.def.slug);
   return {
-    title: `${name} ${r.def.titleName} — ${answers}`,
-    description: `${name} ${r.def.name}: ${answers}. By engine, with source and last-checked date.`,
+    title: seo.title,
+    description: seo.description,
     alternates: { canonical: `${vehiclePath(r.veh)}${r.def.slug}/` },
     openGraph: {
-      title: `${name} ${r.def.titleName}`,
-      description: answers,
+      title: seo.title,
+      description: seo.description,
     },
   };
 }
@@ -57,6 +57,8 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
   const status = specStatus(veh, def.slug);
   const source = specSource(veh, def.slug);
   const faqItems = faqs(veh, def.slug);
+  const seo = specSeo(veh, def.slug);
+  const electricOil = def.slug === "oil-capacity" && isElectricNoOil(veh);
   const otherYears = vehiclesOfModel(model.id).filter((v) => v.year !== veh.year);
   const rivals = model.rivals
     .map((id) => modelById(id))
@@ -72,7 +74,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
     { label: make.name, href: `/make/${make.slug}/` },
     { label: model.name, href: `/${make.slug}/${model.slug}/` },
     { label: String(veh.year), href: vehiclePath(veh) },
-    { label: def.titleName },
+    { label: specLabel(def.slug) },
   ];
   const tabs: TabData[] = veh.engines.map((engine) => ({
     id: engine.id,
@@ -99,7 +101,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
       />
       <Breadcrumbs items={crumbs} />
       <h1 className="max-w-3xl text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[40px]">
-        {name} {def.titleName}
+        {seo.h1}
       </h1>
 
       {/* Signature answer box */}
@@ -142,9 +144,9 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
       <div className="mt-8 grid items-start gap-10 lg:grid-cols-[1.35fr_1fr]">
         <div>
           <h2 className="mb-3 text-xl font-bold text-ink">
-            {def.titleName} by engine
+            {electricOil ? "Electric drivetrain — no oil service" : `${specLabel(def.slug)} by engine`}
           </h2>
-          <EngineTabs tabs={tabs} caption={`${name} ${def.name}`} />
+          <EngineTabs tabs={tabs} caption={`${name} ${specPhrase(def.slug)}`} />
 
           <div className="mt-10 space-y-4 leading-[1.75] text-ink/90">
             {explanation(veh, def.slug).map((para, i) => (
@@ -194,13 +196,13 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
           <nav aria-label="Related specs" className="rounded-lg border border-line bg-white p-5">
             <h2 className="font-bold text-ink">More {name} specs</h2>
             <ul className="mt-3 divide-y divide-line">
-              {specDefs.filter((s) => s.slug !== def.slug).map((s) => (
+              {specsByTargetPriority().filter((s) => s.slug !== def.slug).map((s) => (
                 <li key={s.slug}>
                   <Link
                     href={`${vehiclePath(veh)}${s.slug}/`}
                     className="group flex min-h-[48px] items-center justify-between gap-3 py-2 font-medium text-ink transition hover:text-primary"
                   >
-                    {s.titleName}
+                    {specLabel(s.slug)}
                     <ArrowRight size={17} aria-hidden className="text-muted transition group-hover:translate-x-1 group-hover:text-primary" />
                   </Link>
                 </li>
@@ -216,12 +218,12 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
 
           {otherYears.length > 0 && (
             <nav aria-label="Other years" className="rounded-lg border border-line bg-white p-5">
-              <h2 className="font-bold text-ink">{def.titleName} for other years</h2>
+              <h2 className="font-bold text-ink">{specLabel(def.slug)} for other years</h2>
               <ul className="mt-3 space-y-1">
                 {otherYears.map((v) => (
                   <li key={v.year}>
                     <Link href={`${vehiclePath(v)}${def.slug}/`} className="tnum inline-block py-1.5 font-medium text-primary hover:underline">
-                      {v.year} {make.name} {model.name} {def.name.toLowerCase()}
+                      {specLinkText(v, def.slug)}
                     </Link>
                   </li>
                 ))}
@@ -236,7 +238,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
                 {rivals.map(({ rival, veh: rivalVeh }) => (
                   <li key={rival.id}>
                     <Link href={`${vehiclePath(rivalVeh)}${def.slug}/`} className="inline-block py-1.5 font-medium text-primary hover:underline">
-                      {vehicleName(rivalVeh)} {def.name.toLowerCase()}
+                      {specLinkText(rivalVeh, def.slug)}
                     </Link>
                   </li>
                 ))}
@@ -244,18 +246,30 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
             </nav>
           )}
 
-          <p className="text-sm leading-relaxed text-muted">
-            Looking at {def.name.toLowerCase()} across many cars?{" "}
-            <Link href={def.hubPath} className="font-semibold text-primary hover:underline">
-              Browse the {def.name.toLowerCase()} hub
-            </Link>
-            .
-          </p>
+          <nav aria-label="Spec hub" className="rounded-lg border border-primary/25 bg-surface p-5">
+            <h2 className="font-bold text-ink">Compare across cars</h2>
+            <p className="mt-2 text-sm leading-relaxed text-muted">
+              Looking at {specPhrase(def.slug)} for a different car?{" "}
+              <Link href={def.hubPath} className="font-semibold text-primary hover:underline">
+                See the {seo.hubAnchor}
+              </Link>
+              .
+            </p>
+            {def.slug === "tire-size" && (
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                Not sure what the numbers mean?{" "}
+                <Link href="/guides/how-to-read-your-tire-size/" className="font-semibold text-primary hover:underline">
+                  How to read your tire size
+                </Link>
+                .
+              </p>
+            )}
+          </nav>
         </aside>
       </div>
 
       <Reveal className="mt-14 max-w-3xl">
-        <SectionHeading title={`${name} ${def.name} — questions`} />
+        <SectionHeading title={`${name} ${specPhrase(def.slug)} — questions`} />
         <Faq items={faqItems} />
       </Reveal>
     </div>
