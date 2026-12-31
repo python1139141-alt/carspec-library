@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BadgeCheck, FlaskConical, HelpCircle, ChevronRight } from "lucide-react";
+import { BadgeCheck, HelpCircle, ChevronRight } from "lucide-react";
 import type { Model, SpecStatus } from "@/data/cars";
 import { makeById } from "@/data/cars";
 
@@ -10,12 +10,6 @@ export function StatusBadge({ status }: { status: SpecStatus }) {
         <BadgeCheck size={14} strokeWidth={2.2} aria-hidden /> Verified
       </span>
     );
-  if (status === "dummy")
-    return (
-      <span className="inline-flex items-center gap-1 rounded-full bg-surface-strong px-2.5 py-1 text-xs font-semibold text-muted">
-        <FlaskConical size={14} strokeWidth={2.2} aria-hidden /> Sample data
-      </span>
-    );
   return (
     <span className="inline-flex items-center gap-1 rounded-full bg-surface-strong px-2.5 py-1 text-xs font-semibold text-muted">
       <HelpCircle size={14} strokeWidth={2.2} aria-hidden /> Not verified yet
@@ -24,10 +18,9 @@ export function StatusBadge({ status }: { status: SpecStatus }) {
 }
 
 /**
- * Dummy car image: labelled silhouette panel, fixed 16:9.
- * When a real licensed photo is dropped at model.image and
- * model.imageIsDummy is set to false, the photo renders instead
- * with the same aspect ratio, so nothing shifts.
+ * Real freely-licensed car photo (Wikimedia Commons), fixed 16:9.
+ * Licence and attribution: docs/photo-credits.md. The silhouette
+ * below is only a fallback if a photo file is ever missing.
  */
 export function CarImage({ model, label, className = "" }: { model: Model; label?: string; className?: string }) {
   const make = makeById(model.makeId)!;
@@ -37,6 +30,9 @@ export function CarImage({ model, label, className = "" }: { model: Model; label
       <div className={`relative aspect-[16/9] overflow-hidden bg-surface ${className}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${model.image}`} alt={model.imageAlt} width={1280} height={720} loading="lazy" className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+        <span className="absolute bottom-2 right-2 rounded bg-ink/70 px-1.5 py-0.5 text-[10px] font-medium text-white">
+          Photo: {model.photoCredit.author} · {model.photoCredit.licence}
+        </span>
       </div>
     );
   }
@@ -45,7 +41,7 @@ export function CarImage({ model, label, className = "" }: { model: Model; label
   return (
     <div
       role="img"
-      aria-label={`Dummy image placeholder for ${name}. Real photo coming later.`}
+      aria-label={`Photo placeholder for ${name}.`}
       className={`relative aspect-[16/9] overflow-hidden bg-surface ${className}`}
     >
       <svg viewBox="0 0 640 360" className="h-full w-full transition-transform duration-300 group-hover:scale-[1.03]" aria-hidden>
@@ -79,7 +75,7 @@ export function CarImage({ model, label, className = "" }: { model: Model; label
         <rect x="56" y="216" width="30" height="10" rx="5" fill="#f59e0b" />
       </svg>
       <span className="absolute left-3 top-3 rounded bg-ink/80 px-2 py-1 text-[11px] font-semibold uppercase tracking-wide text-white">
-        Dummy image
+        Photo
       </span>
       <span className="absolute bottom-3 left-3 rounded bg-white/90 px-2.5 py-1 text-sm font-semibold text-ink">
         {name}
@@ -141,5 +137,23 @@ export function SectionHeading({ title, sub, href, linkLabel }: { title: string;
         </Link>
       )}
     </div>
+  );
+}
+
+/** Full linked photo attribution (CC BY-SA licence requirement). */
+export function PhotoCredit({ model }: { model: Model }) {
+  const c = model.photoCredit;
+  return (
+    <p className="mt-2 text-xs leading-relaxed text-muted">
+      Photo: {c.author}, via{" "}
+      <a href={c.commonsUrl} target="_blank" rel="noreferrer" className="font-medium text-primary hover:underline">
+        Wikimedia Commons
+      </a>
+      ,{" "}
+      <a href={c.licenceUrl} target="_blank" rel="noreferrer" className="font-medium text-primary hover:underline">
+        {c.licence}
+      </a>
+      , cropped and resized.
+    </p>
   );
 }

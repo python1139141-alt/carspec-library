@@ -1,0 +1,2434 @@
+{
+  "model": "Toyota RAV4 (XA50, US market)",
+  "years": [
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-2019-owners-manual-in-english/2/?srch=Specifications",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 7.1 qt [6.7 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2019 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://carmanuals2.com/toyota/rav4-hybrid-2019-owner-s-manual-113981",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V; TRD Off-Road: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2020-owners-manual-in-english/?srch=oil+type",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 7.1 qt [6.7 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2020 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-hybrid-2020-owners-manual-in-english/?srch=engine+oil+capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V; TRD Off-Road: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H; XLE Premium: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H16 halogen, 19 W (bulb-type fog lights, if equipped; some trims LED)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 7.1 qt [6.7 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2021-owners-manual/69/?srch=ad",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-phev-A25A-FXS-prime",
+          "name": "2.5L plug-in hybrid (A25A-FXS) - RAV4 Prime",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE: 225/60R18 100H; XSE: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal: 18-in 33 psi [230 kPa]; 19-in 35 psi [240 kPa]; spare 60 psi [420 kPa]. Confirm on door-jamb placard.",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H5 (47) / LN2, 55 Ah, 345 CCA minimum per manual",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 8.7 qt [8.2 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transmission 4.6 qt [4.4 L] reference capacity; rear differential (rear electric motor) 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2021 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V; TRD Off-Road: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.toyota.com/content/dam/toyotaowners/digital-owners-manual-v2/en/om0r024u/chapter/ch09se010401.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "SE",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H; XLE Premium: 225/60R18 100H; SE: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt [6.1 L] + power control unit 1.7 qt [1.6 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2022-owners-manual/44/?srch=low",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-phev-A25A-FXS-prime",
+          "name": "2.5L plug-in hybrid (A25A-FXS) - RAV4 Prime",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE: 225/60R18 100H; XSE: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal: 18-in 33 psi [230 kPa]; 19-in 35 psi [240 kPa]; spare 60 psi [420 kPa]. Confirm on door-jamb placard.",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H5 (47) / LN2, 55 Ah, 345 CCA minimum per manual",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 8.7 qt [8.2 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transmission 4.6 qt [4.4 L] reference capacity; rear differential (rear electric motor) 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2022 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V; TRD Off-Road: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-rav4-2023-owners-manual/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "SE",
+            "Woodland Edition",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H; XLE Premium: 225/60R18 100H; SE: 225/60R18 100H; Woodland Edition: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt [6.1 L] + power control unit 1.7 qt [1.6 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-phev-A25A-FXS-prime",
+          "name": "2.5L plug-in hybrid (A25A-FXS) - RAV4 Prime",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt [4.5 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt [4.2 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE: 225/60R18 100H; XSE: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal: 18-in 33 psi [230 kPa]; 19-in 35 psi [240 kPa]; spare 60 psi [420 kPa]. Confirm on door-jamb placard.",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H5 (47) / LN2, 55 Ah, 345 CCA minimum per manual",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 8.7 qt [8.2 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transmission 4.6 qt [4.4 L] reference capacity; rear differential (rear electric motor) 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2023 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Adventure/Limited: 235/55R19 101V; TRD Off-Road: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-2024/manual?p=496",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "SE",
+            "Woodland Edition",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H; XLE Premium: 225/60R18 100H; SE: 225/60R18 100H; Woodland Edition: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt [6.1 L] + power control unit 1.7 qt [1.6 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-hybrid-2023-owners-manual/3/?srch=coolant",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-phev-A25A-FXS-prime",
+          "name": "2.5L plug-in hybrid (A25A-FXS) - RAV4 Prime",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE: 225/60R18 100H; XSE: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal: 18-in 33 psi [230 kPa]; 19-in 35 psi [240 kPa]; spare 60 psi [420 kPa]. Confirm on door-jamb placard.",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H5 (47) / LN2, 55 Ah, 345 CCA minimum per manual",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 8.7 qt [8.2 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transmission 4.6 qt [4.4 L] reference capacity; rear differential (rear electric motor) 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2024 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "engines": [
+        {
+          "id": "2.5L-gas-A25A-FKS",
+          "name": "2.5L 4-cylinder gasoline (A25A-FKS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XLE Premium/Limited: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa], 35 psi [240 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; 19-in 33 psi [230 kPa] or 35 psi [240 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Under hood. Group H5 (47) / LN2 on some vehicles; Group H6 (48) / LN3 EFB with Stop & Start - match factory label/VIN, do not assume one size",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt [6.9 L] without engine oil cooler; 7.4 qt [7.0 L] with engine oil cooler (reference)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 7.8 qt [7.4 L] reference capacity (8-speed automatic; not a drain-and-refill amount)",
+              "source": "Toyota RAV4 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2025-toyota-rav4-specification-user-guide/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-hybrid-A25A-FXS",
+          "name": "2.5L 4-cylinder hybrid (A25A-FXS)",
+          "trims": [
+            "LE",
+            "XLE",
+            "XLE Premium",
+            "SE",
+            "Woodland Edition",
+            "XSE",
+            "Limited"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE/XLE: 225/65R17 102H; XSE/Limited: 225/60R18 100H; XLE Premium: 225/60R18 100H; SE: 225/60R18 100H; Woodland Edition: 225/60R18 100H",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal, by wheel type on door-jamb placard: 17-in 33 psi [230 kPa] or 36 psi [250 kPa]; 18-in 33 psi [230 kPa]; spare 60 psi [420 kPa]. Use placard for your vehicle.",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H4 (140R) / LN1 or Group H5 (47) / LN2 by equipment - match factory label",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog light assembly, no replaceable bulb listed in manual",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025) ; fog-bulb end after 2021 cross-checked vs 2022 manual summary",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt [6.1 L] + power control unit 1.7 qt [1.6 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transaxle 4.1 qt [3.9 L] reference capacity; rear electric motor differential 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-hybrid-2025/manual?p=406",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-phev-A25A-FXS-prime",
+          "name": "2.5L plug-in hybrid (A25A-FXS) - RAV4 Plug-in Hybrid",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent); SAE 0W-20 only temporarily if 0W-16 unavailable, replace with 0W-16 at next change",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt [4.3 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt [4.0 L] (drain and refill, reference; check dipstick)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on canister",
+              "source": "Toyota T-SB-0104-21 Rev2 (NHTSA-hosted Toyota bulletin, applicability incl. RAV4/RAV4 HV 2019-2024, RAV4 Prime 2021-2024) + Toyota Genuine Parts oil filter application chart listing 90915-YZZN1 for 2019+ RAV4 A25A-FKS/FXS incl. 2025",
+              "sourceUrl": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252251-9999.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE: 225/60R18 100H; XSE: 235/55R19 101V",
+              "source": "Toyota owner's manual tire/wheel tables (sizes by wheel) + trim mapping cross-checked across multiple trim tables; manual itself maps by wheel type, not trim name",
+              "sourceUrl": "https://www.performanceplustire.com/Blog/rav4-tire-size-by-trim",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Cold, front/rear equal: 18-in 33 psi [230 kPa]; 19-in 35 psi [240 kPa]; spare 60 psi [420 kPa]. Confirm on door-jamb placard.",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in [660 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "16 in [400 mm]",
+              "source": "Rain-X/Bosch manufacturer fitment guides cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://carpartsizes.com/wiper-blade-size/2023-toyota-rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [300 mm]",
+              "source": "Rain-X rear R-12-2 / Bosch H307 listings cross-checked (owner's manual does not list blade length); same 2019-2025",
+              "sourceUrl": "https://www.carcaretruth.com/wiper-size/toyota-rav4-5th-gen",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "12V battery in right-hand side of luggage/cargo compartment (not under hood; jump terminal in under-hood fuse box), vented case required. Group H5 (47) / LN2, 55 Ah, 345 CCA minimum per manual",
+              "source": "Toyota battery application data summarised with manual location (hybrid/Prime cargo-area location in owner's manual); group varies by package so label/VIN check required",
+              "sourceUrl": "https://autoreviewnest.com/toyota-rav4-battery-group-size-types-explained/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlight assembly - no replaceable bulb (manual lists no headlight bulb)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also listed 17801-77050)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0R030 standard; 87139-58010 activated carbon/deodorizing (same housing)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) cross-checked vs multiple OEM listings",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/rav4",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant, or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 8.7 qt [8.2 L] + power control unit 2.1 qt [2.0 L] (reference, two circuits)",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf [103 N·m, 10.5 kgf·m] wheel nut torque",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, hybrid transmission 4.6 qt [4.4 L] reference capacity; rear differential (rear electric motor) 1.8 qt [1.7 L] ATF WS",
+              "source": "Toyota RAV4 Prime/Plug-in Hybrid 2025 Owner's Manual, Specifications/Maintenance data (cross-checked against adjacent model-year manuals: gas 2019/2020/2021/2023/2024/2025, hybrid 2019/2020/2021/2022/2023/2025, Prime 2021/2022/2023/2024/2025)",
+              "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "US-market figures, US units first, metric in brackets. Capacities are Toyota reference quantities - always finish by dipstick/level check/door-jamb placard.",
+    "Manuals actually read/cross-checked: gas 2019, 2020, 2021 (OM0R024U, toyota.com), 2023, 2024, 2025; hybrid 2019, 2020, 2021, 2022, 2023, 2025; Prime/PHEV 2021, 2022, 2023, 2024, 2025. Intermediate years assigned only where bracketing manuals agree; changes below are year-specific, not assumed constant.",
+    "CHANGE 2022: oil grade wording API SN/RC (2019-2021) -> ILSAC GF-6B (2022-2025), viscosity SAE 0W-16 unchanged. Hybrid coolant 7.1+2.1 qt (2019-2021) -> 6.4+1.7 qt (2022-2025). Fog lights: H16 bulb 2019-2021 -> LED assembly/no bulb listed from 2022 (gas/hybrid).",
+    "CHANGE 2024: oil capacity 4.8 qt with filter / 4.4 qt without (2019-2023, all engines incl. Prime) -> 4.5 qt / 4.2 qt (2024-2025, gas, hybrid and Prime/PHEV). Many third-party pages still print 4.8 qt for 2024-2025 - that conflicts with 2024/2025 manuals and was rejected.",
+    "CONFLICTS rejected: retailer/generic pages claiming single tire pressure (35 or 36 psi for all), H11 fog bulb, cartridge oil filter 04152-YZZA1, 0W-20 as primary oil, hybrid coolant 7.1 qt for 2022+ - all contradict owner's manuals. Tire pressure genuinely varies by wheel type (33/35/36 psi) with no trim mapping in manual, so placard instruction is part of the value.",
+    "Owner's manual does NOT list: oil/air/cabin filter part numbers, battery group size, wiper blade lengths. Those fields use Toyota bulletin/dealer parts catalog (filters), Toyota battery application data + manual location (battery), and Rain-X/Bosch manufacturer fitment (wipers), each labelled as such in source - never a single retailer.",
+    "Battery group is package-dependent (gas H5 vs H6 EFB stop-start; hybrid H4 vs H5) - value states options and label check instead of one guessed size. Prime/PHEV LN2/H5 55Ah 345CCA is manual-stated.",
+    "Prime/PHEV bulbFog is null: 2021-2025 Prime manuals' fog bulb entry could not be verified from fetched pages (gas/hybrid H16->LED change not assumed to apply). Site should show 'Not verified yet'.",
+    "Prime coolant (8.7+2.1 qt) and hybrid transmission (4.6 qt) differ from regular hybrid - kept as separate engine entry 2021-2025. 2025 renamed RAV4 Plug-in Hybrid in US.",
+    "Trim lists are US trim availability by year for orientation; tireSizes value gives size per trim group. Adventure/TRD Off-Road ended after 2024; Hybrid SE from 2022, Woodland from 2023, Hybrid XLE Premium from 2021."
+  ]
+}

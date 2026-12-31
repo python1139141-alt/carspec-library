@@ -1,0 +1,1178 @@
+{
+  "model": "Ram 1500 (DT)",
+  "years": [
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt [13.0 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt [17.3 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt [13.0 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt [17.3 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-ecodiesel",
+          "name": "3.0L EcoDiesel V6",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-40 synthetic, FCA MS-12991, API SN",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.5 qt [8.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "11.6 qt [11.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt [13.0 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt [17.3 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-ecodiesel",
+          "name": "3.0L EcoDiesel V6",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-40 synthetic, FCA MS-12991, API SN",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.5 qt [8.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "11.6 qt [11.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt [13.0 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt [17.3 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-ecodiesel",
+          "name": "3.0L EcoDiesel V6",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-40 synthetic, FCA MS-12991, API SN",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.5 qt [8.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "11.6 qt [11.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt [13.0 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt [17.3 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-ecodiesel",
+          "name": "3.0L EcoDiesel V6",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-40 synthetic, FCA MS-12991, API SN",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.5 qt [8.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "11.6 qt [11.0 L]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (Mopar, 2020 ed. read directly; 2024 ed. manual text cross-checked)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2020/1500_DT/5633292_20_DT_OM_EN_USC_DIGITAL_E5.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "3.6-v6-etorque",
+          "name": "3.6L V6 eTorque",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, API Certified, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5 qt [4.7 L]",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.8 qt [12.1 L] engine + 1.8 qt [1.7 L] Motor Generator Unit",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7-hemi",
+          "name": "5.7L HEMI V8",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, FCA MS-6395",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt [6.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "Halogen reflector: H11LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen reflector: 9005LL; LED reflector/projector: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "With halogen headlamps: H11LL; with LED headlamps: LED, dealer serviced",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "17.5 qt [16.6 L]",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb [176 N\u00b7m]",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Mopar ZF 8&9 Speed ATF or equivalent",
+              "source": "Ram 1500 DT Owner's Manual (2024 ed. manual text)",
+              "sourceUrl": "https://www.autouserguide.com/ram/2024-ram-1500-specifications-and-features-guide/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coverage: 2020 Mopar manual read directly (official PDF); 2024 manual text cross-checked (oil grades/capacities/coolant/lug torque). 2019,2021-2023 values carried within verified ranges; HEMI oil grade change 5W-20 (to 2021) -> 0W-20 (2022+) and 2024 coolant capacity reduction verified from 2024 manual text + cross-checks; exact change year for coolant (2022/23 vs 2024) not directly read, so pre-2024 years use 2020 manual values.",
+    "EcoDiesel Gen 3 offered 2020-2023 only (not 2019 DT, discontinued after 2023); included only those years.",
+    "batteryGroup=null all years: owner's manual does not state a BCI group; retailer H7/94R claims NOT used per instructions.",
+    "tireSizes/tirePressure=null: manual refers to door Tire and Loading Information placard, no trim table. wiper sizes, oil/air/cabin filter part numbers not printed in manual sections read = null. oilCapacityWithoutFilter not stated = null. wiperRear: pickup, none listed = null.",
+    "CONFLICT: 2019 Stellantis preliminary spec sheet listed 3.6L oil 6.0 qt and coolant 14.0 qt, 5.7L coolant 14.0 qt, battery 94R/H7 - conflicts with owner's manual (5 qt / 13.7 qt / 18.3 qt); manual values used. Some dealer pages list 3.6L oil 5.9-6.0 qt (Classic DS figure) - DT manual 5 qt used."
+  ]
+}

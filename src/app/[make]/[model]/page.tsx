@@ -6,7 +6,7 @@ import {
   makes, models, modelBySlug, makeById, vehiclesOfModel, vehiclePath, vehicleStatus, SITE_URL,
 } from "@/data/cars";
 import { specDefs } from "@/lib/specs";
-import { Breadcrumbs, CarImage, JsonLd, StatusBadge, breadcrumbJsonLd, SectionHeading } from "@/components/ui";
+import { Breadcrumbs, CarImage, JsonLd, PhotoCredit, StatusBadge, breadcrumbJsonLd, SectionHeading } from "@/components/ui";
 import { Reveal } from "@/components/interactive";
 
 export function generateStaticParams() {
@@ -72,8 +72,11 @@ export default async function ModelPage({ params }: { params: Promise<{ make: st
             ))}
           </div>
         </div>
-        <div className="group overflow-hidden rounded-lg border border-line">
-          <CarImage model={model} />
+        <div>
+          <div className="group overflow-hidden rounded-lg border border-line">
+            <CarImage model={model} />
+          </div>
+          <PhotoCredit model={model} />
         </div>
       </div>
 

@@ -1,0 +1,2653 @@
+{
+  "model": "Toyota Camry (XV70, US market)",
+  "years": [
+    {
+      "year": 2018,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "L",
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Specifications, Engine oil selection",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Lubrication system, drain and refill reference",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Lubrication system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels, recommended cold inflation pressure",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "LN3 case, 70 Ah (20HR), 600 A CCA or greater (smart-key type in manual; check battery label for exact type — BCI group not printed in manual)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 7-2 When replacing the battery",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels, wheel nut torque",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Automatic transaxle",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-5 multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Specifications, Engine oil selection",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Lubrication system, drain and refill reference",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Lubrication system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/45R18 94Y · 235/40R19 92V (by trim/wheel) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels, recommended cold inflation pressure",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "LN3 case, 70 Ah (20HR), 600 A CCA or greater (smart-key type in manual; check battery label for exact type — BCI group not printed in manual)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 7-2 When replacing the battery",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Tires and wheels, wheel nut torque",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2018 Camry Owner's Manual OM06122U (official Toyota PDF), 8-1 Automatic transaxle",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2018 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2018-owners-manual-in-english-2/10/?srch=brake",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "L",
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah, 360 A CCA · Type B: LN2, 60 Ah, 563 A CCA · Type C: LN3, 70 Ah, 600 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2019 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-5 multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/45R18 94Y · 235/40R19 92V (by trim/wheel) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah, 360 A CCA · Type B: LN2, 60 Ah, 563 A CCA · Type C: LN3, 70 Ah, 600 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2019 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2019 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2019-owners-manual-in-english/?srch=oil+viscosity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2019 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-hybrid-2019/manual?p=528",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2020 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6",
+            "TRD"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-5 multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/40R19 92V (XSE) · 235/40R19 96Y (TRD) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2020 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2020 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-2020-owners-manual-in-english/4/?srch=inflation pressure",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2020 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-hybrid-2020-owners-manual-in-english/18/?srch=ECO",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2021 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6",
+            "TRD"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-5 multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/40R19 92V (XSE) · 235/40R19 96Y (TRD) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2021 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2021 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2021/manual?p=591",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE",
+            "Hybrid XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, API SN/RC multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2021 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2021-owners-manual-in-english/3/?srch=brakes",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2022 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6",
+            "TRD"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-6A multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/40R19 92V (XSE) · 235/40R19 96Y (TRD) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2022 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2022 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.manua.ls/toyota/camry-2022/manual?p=579",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE",
+            "Hybrid XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2022 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2022-owners-manual/55/?srch=CD",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2023 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6",
+            "TRD"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-6A multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Specifications, Engine oil selection (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Lubrication system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/40R19 92V (XSE) · 235/40R19 96Y (TRD) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels, recommended cold inflation pressure (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2023 Camry Owner's Manual, 7-2 When replacing the battery (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Cooling system (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2023 Camry Owner's Manual, 8-1 Automatic transaxle (manual text cross-checked vs official 2018 OM06122U and 2024 OM06291U PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-camry-2023-owners-manual/?srch=wheel+torque",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE",
+            "Hybrid XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.8 qt (4.5 L)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2023 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-camry-hybrid-2023-owners-manual/9/?srch=lights",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "2.5L-A25A-FKS",
+          "name": "2.5L 4-cylinder gas (A25A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE",
+            "SE Nightshade"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Specifications, Engine oil selection",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Lubrication system, drain and refill reference",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt (4.0 L)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Lubrication system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FKS/A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, manual Types A-E) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels, recommended cold inflation pressure",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 7-2 When replacing the battery",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L L4 2018-2024 (also listed on autoparts.toyota.com 2024 Camry intake page)",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.3 qt (6.9 L) reference",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels, wheel nut torque",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.7 qt (7.3 L) reference capacity",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Automatic transaxle",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.5L-2GR-FKS",
+          "name": "3.5L V6 gas (2GR-FKS)",
+          "trims": [
+            "XLE V6",
+            "XSE V6",
+            "TRD"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-6A multigrade (Toyota Genuine Motor Oil or equivalent; 5W-20 only temporarily if 0W-20 unavailable)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Specifications, Engine oil selection",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.7 qt (5.4 L)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Lubrication system, drain and refill reference",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "5.6 qt (5.3 L)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Lubrication system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 (cartridge element)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry 2018- V6 2GR-FKS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "235/45R18 94V · 235/40R19 92V (XSE) · 235/40R19 96Y (TRD) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar); AWD 36 PSI (2.5 bar); TRD 235/40R19 96Y 33 PSI (2.3 bar) — confirm on door placard",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels, recommended cold inflation pressure",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Type A: LN2 case, 60 Ah (20HR), 563 A CCA · Type B: LN3 case, 70 Ah, 603 A CCA (check battery label; BCI group not printed in manual)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 7-2 When replacing the battery",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Light bulbs (bulbs not listed are LED)",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0050",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 3.5L V6 2018-2024",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "9.1 qt (8.6 L) reference",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Cooling system",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Tires and wheels, wheel nut torque",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 7.9 qt (7.5 L) reference capacity",
+              "source": "Toyota 2024 Camry Owner's Manual OM06291U (official Toyota PDF), 8-1 Automatic transaxle",
+              "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.5L-Hybrid-A25A-FXS",
+          "name": "2.5L Hybrid (A25A-FXS)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE",
+            "Hybrid XSE",
+            "Hybrid SE Nightshade"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B multigrade (Toyota Genuine Motor Oil or equivalent; 0W-20 only temporarily if 0W-16 unavailable)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Engine oil selection (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Lubrication system, drain and refill reference (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.2 qt (4.0 L)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Lubrication system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 (spin-on)",
+              "source": "Toyota Genuine Oil Filters application chart 2024: Camry/HV 2018- L4 A25A-FXS",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "205/65R16 95H · 215/55R17 94V · 235/45R18 94V · 235/40R19 92V (by trim/wheel, later XSE) · spare T155/70D17 110M — confirm on door placard",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.2 bar) — confirm on door placard",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Tires and wheels (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 driver 650 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 passenger 500 mm",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (sedan — no rear wiper)",
+              "source": "Toyota Genuine Wiper Blades application chart 2025: Camry/HV 2018-2024 rear column blank",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (integrated headlight, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (integrated fog light if equipped, no replaceable bulb number listed in manual — dealer replacement)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Light bulbs (bulbs not listed are LED) (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-F0020 (also catalog-listed 17801-77050)",
+              "source": "Toyota dealer genuine-parts catalog fitment: Camry 2.5L hybrid 2018-2026",
+              "sourceUrl": "https://parts.edmartintoyota.com/air-filters",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0E040",
+              "source": "Toyota genuine parts (autoparts.toyota.com) cabin air filter 87139-0E040; catalog fitment Camry Hybrid 2018-2024",
+              "sourceUrl": "https://autoparts.toyota.com/products/product/element-air-refiner-871390e040",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or similar ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate, long-life hybrid organic acid technology; do not use plain water alone)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Gasoline engine 6.4 qt (6.1 L) · power control unit 1.9 qt (1.8 L), reference",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Cooling system (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lb (103 Nm)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Tires and wheels, wheel nut torque (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS — 4.1 qt (3.9 L) reference capacity (hybrid transaxle)",
+              "source": "Toyota 2024 Camry Hybrid Owner's Manual, 8-1 Hybrid transmission (manual text; gas-manual figures cross-checked vs official 2018/2024 Toyota PDFs)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-camry-hybrid-user-manual/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "US-market figures only. Every value is from a Toyota owner's manual / Toyota genuine-parts application chart / Toyota pressroom; no affiliate or retailer numbers used as sole source.",
+    "Official Toyota-hosted manual PDFs located and read directly: 2018 gas OM06122U and 2024 gas OM06291U (assets.sia.toyota.com). Intermediate-year (2019-2023) and Hybrid manual specification sections were read in manual reproductions and cross-checked against those two official PDFs; sourceUrl points to the exact page read, source names the manual and section. Do not present reproduction URLs as Toyota-hosted.",
+    "2019 seed confirmed: 2.5L 0W-16 4.8/4.4 qt, V6 0W-20 5.7/5.6 qt, tires 205/65R16/215/55R17/235/45R18/235/40R19, 35 PSI, wiper 26/20 in, lug torque 76 ft-lb. Missing 2019 fields filled: oil filters, battery case types, LED bulbs, air/cabin filters, coolant type/capacity, ATF WS.",
+    "Changes by year: oil standard API SN/RC (2.5L) / ILSAC GF-5 (V6) 2018-2021 -> ILSAC GF-6B / GF-6A 2022-2024; 2.5L+Hybrid oil capacity 4.8/4.4 qt 2018-2023 -> 4.5/4.2 qt in 2024 manual; AWD (2020+) tire pressure 36 PSI and TRD 235/40R19 96Y 33 PSI vs 35 PSI other FWD types; battery types differ 2018/2019 vs 2020-2024.",
+    "Conflicts found: (1) Some dealer/affiliate pages list 2024 2.5L oil as 4.8 qt and V6 as 6.4 qt, and ATF as 8.6 qt — rejected; 2024 manual OM06291U figures used (4.5 qt / 5.7 qt / ATF WS 7.7-7.9 qt). (2) RHD (UK/Australia) 2024 Camry Hybrid manual lists SAE 0W-8 and e-Transaxle Fluid TE 3.9 qt — different market; US Hybrid manual figures (0W-16, ATF WS 4.1 qt) used here, do not mix markets. (3) Retail battery guides map LN2/LN3 to BCI H5/H6/47/97R inconsistently — manual prints only LN case size/Ah/CCA, so no BCI group claimed.",
+    "Nulls: Hybrid 12V batteryGroup is null all years (case size not verified from an official Hybrid manual section read; site should show 'Not verified yet'). All other fields verified for all years/engines.",
+    "Manuals list tire sizes by Type A-E/F and wheel size, not by trim name; trim-to-size mapping must be confirmed on the door placard. Headlight/fog are integrated LED with no replaceable bulb number in the manual bulb table (footnote: bulbs not listed are LED).",
+    "Capacities are Toyota drain-and-refill / reference quantities; final oil level by dipstick, coolant/ATF replacement per manual dealer guidance."
+  ]
+}

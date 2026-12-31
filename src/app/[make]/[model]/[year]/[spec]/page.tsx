@@ -123,7 +123,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
             <BookOpenCheck size={16} aria-hidden className="text-primary" />
             Source:{" "}
             <span className="font-semibold text-ink">
-              {status === "verified" ? source.source : status === "dummy" ? "Sample data — not checked yet" : "Not verified yet"}
+              {status === "verified" ? source.source : "Not verified yet"}
             </span>
           </p>
           <p className="inline-flex items-center gap-1.5">
@@ -166,7 +166,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
               <div>
                 <dt className="font-semibold text-muted">Source</dt>
                 <dd className="mt-0.5 font-semibold text-ink">
-                  {status === "verified" ? source.source : status === "dummy" ? "Sample data" : "Not verified yet"}
+                  {status === "verified" ? source.source : "Not verified yet"}
                 </dd>
               </div>
               <div>
@@ -181,9 +181,7 @@ export default async function SpecPage({ params }: { params: Promise<{ make: str
             <p className="mt-4 text-sm leading-relaxed text-muted">
               {status === "verified"
                 ? "Checked against the source above. Manuals are revised between printings, so if your copy differs, your manual wins — and please tell us."
-                : status === "dummy"
-                  ? "This entry is sample data used to build the library layout. It has not been checked against a manual and must not be used to service a real car."
-                  : "This figure has not been checked against the owner's manual yet, so the page shows “Not verified yet” instead of guessing."}
+                : "This figure is not stated in the owner's manual or official maker data we checked, so the page shows “Not verified yet” instead of guessing."}
             </p>
           </section>
         </div>

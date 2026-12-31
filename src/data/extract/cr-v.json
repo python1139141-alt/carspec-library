@@ -1,0 +1,1694 @@
+{
+  "model": "Honda CR-V (US market)",
+  "years": [
+    {
+      "year": 2017,
+      "engines": [
+        {
+          "id": "2.4l-i4",
+          "name": "2.4L i-VTEC I4 (K24W)",
+          "trims": [
+            "LX"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.7 US qt (4.4 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 US qt (4.2 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "LX 235/65R17: 32 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "55W H11 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "60W HB3 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.65 US gal (6.24 L) incl. reserve tank",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "EX/EX-L/Touring: 235/60R18 103H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 33 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.20 L) incl. reserve tank",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "engines": [
+        {
+          "id": "2.4l-i4",
+          "name": "2.4L i-VTEC I4 (K24W)",
+          "trims": [
+            "LX"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.7 US qt (4.4 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 US qt (4.2 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "LX 235/65R17: 32 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "55W H11 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "60W HB3 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.65 US gal (6.24 L) incl. reserve tank",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "EX/EX-L/Touring: 235/60R18 103H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 33 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.20 L) incl. reserve tank",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "2.4l-i4",
+          "name": "2.4L i-VTEC I4 (K24W)",
+          "trims": [
+            "LX"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.7 US qt (4.4 L)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.4 US qt (4.2 L)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "LX 235/65R17: 32 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "55W H11 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "60W HB3 halogen (LX)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.65 US gal (6.24 L) incl. reserve tank",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "EX/EX-L/Touring: 235/60R18 103H; spare T155/90D17",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 33 psi front / 30 psi rear (cold); spare 60 psi",
+              "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "35W H8 halogen (where equipped)",
+              "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.20 L) incl. reserve tank",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2019-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX/Special Edition: 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19 101H",
+              "source": "Honda Certified 2022 CR-V Features by Trim (official Honda trim sheet)",
+              "sourceUrl": "https://www.hondacertified.com/-/media/honda-certified/PDF/model-library/cr-v/2022-CR-V-Features-By-Trim.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 33/30 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.19 L) incl. 0.2 US gal reserve",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFA1) + electric motors",
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.0 US qt (3.8 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX (2020): 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.46 US gal (5.52 L) incl. reserve tank",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "Special Edition",
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX/Special Edition: 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19 101H",
+              "source": "Honda Certified 2022 CR-V Features by Trim (official Honda trim sheet)",
+              "sourceUrl": "https://www.hondacertified.com/-/media/honda-certified/PDF/model-library/cr-v/2022-CR-V-Features-By-Trim.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 33/30 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.19 L) incl. 0.2 US gal reserve",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFA1) + electric motors",
+          "trims": [
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.0 US qt (3.8 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX (2020): 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.46 US gal (5.52 L) incl. reserve tank",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "Special Edition",
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX/Special Edition: 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19 101H",
+              "source": "Honda Certified 2022 CR-V Features by Trim (official Honda trim sheet)",
+              "sourceUrl": "https://www.hondacertified.com/-/media/honda-certified/PDF/model-library/cr-v/2022-CR-V-Features-By-Trim.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 33/30 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LX/Special Edition/EX/EX-L: 60W HB3 halogen; Touring: LED",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.64 US gal (6.19 L) incl. 0.2 US gal reserve",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD",
+              "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFA1) + electric motors",
+          "trims": [
+            "EX",
+            "EX-L",
+            "Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API premium-grade 0W-20)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.0 US qt (3.8 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX (2020): 235/65R17; EX/EX-L: 235/60R18; Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 32/30 psi; 235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (all hybrid trims)",
+              "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
+              "sourceUrl": "https://www.hondainfocenter.com/-/media/Honda-Sales-Tool-Media-Folder/Images/2020-CR-V-Hybrid/Printable-References/2020-CRV-Hybrid-Trim-Walk.ashx",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.46 US gal (5.52 L) incl. reserve tank",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
+              "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; EX/EX-L: 235/60R18 103H; spare T155/90D17",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 33/32 psi; 235/60R18: 35/32 psi (front/rear, cold); spare 60 psi",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.56 US gal (5.91 L) incl. 0.16 US gal reserve",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.7 US qt (3.5 L) 2WD / 4.1 US qt (3.9 L) AWD",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFC) + electric motors",
+          "trims": [
+            "Sport",
+            "Sport Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.2 US qt (4.0 L)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.9 US qt (3.7 L)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.51 US gal (5.75 L) incl. reserve tank",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; EX/EX-L: 235/60R18 103H; spare T155/90D17",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 33/32 psi; 235/60R18: 35/32 psi (front/rear, cold); spare 60 psi",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.56 US gal (5.91 L) incl. 0.16 US gal reserve",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.7 US qt (3.5 L) 2WD / 4.1 US qt (3.9 L) AWD",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFC) + electric motors",
+          "trims": [
+            "Sport",
+            "Sport-L",
+            "Sport Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.2 US qt (4.0 L)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.9 US qt (3.7 L)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.51 US gal (5.75 L) incl. reserve tank",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
+              "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
+              "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "engines": [
+        {
+          "id": "1.5t-i4",
+          "name": "1.5L turbo I4 (L15BE)",
+          "trims": [
+            "LX",
+            "EX",
+            "EX-L"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "3.7 US qt (3.5 L)",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.4 US qt (3.2 L)",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "15400-PLM-A02 (Honda genuine spin-on; confirm by VIN)",
+              "source": "Honda DreamShop official parts catalog, 2021 CR-V oil filter 15400-PLM-A02 (catalog lists CR-V 1997-2026; confirm by VIN)",
+              "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002ldGOYAY/a26ut000002ldgo",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LX: 235/65R17 104H; EX/EX-L: 235/60R18 103H; spare T155/90D17",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/65R17: 33/32 psi; 235/60R18: 35/32 psi (front/rear, cold); spare 60 psi",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
+              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.56 US gal (5.91 L) incl. 0.16 US gal reserve",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m)",
+              "source": "Honda CR-V owner's manuals, flat-tire/lug torque pages (2017 p.607; 2020; 2022; 2023 gas) via manual summary",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Honda HCF-2 CVT fluid; change 3.7 US qt (3.5 L) 2WD / 4.1 US qt (3.9 L) AWD",
+              "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
+              "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0-hybrid",
+          "name": "2.0L hybrid I4 (LFC) + electric motors",
+          "trims": [
+            "Sport",
+            "Sport-L",
+            "Sport Touring"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Honda Genuine Motor Oil 0W-20 (or API SN or higher 0W-20)",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.2 US qt (4.0 L)",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "3.9 US qt (3.7 L)",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "235/60R18: 35/32 psi; 235/55R19: 33/33 psi (front/rear, cold)",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "1.51 US gal (5.75 L) incl. reserve tank",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": null,
+            "transmissionFluid": {
+              "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
+              "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coverage: owner's manuals checked - 5th gen gas 2017 (bulbs), 2018, 2019, 2020, 2022 trim sheet; 5th gen hybrid 2020 trim walk, 2021 manual; 6th gen gas 2024 (Honda TechInfo official), 2025; 6th gen hybrid 2023 (TechInfo oil), 2024, 2025. Values applied across a generation only where 2-3 model-year manuals agreed; no value assumed for a year/engine not sold that year (2.4L only 2017-19 LX; hybrid from 2020; Special Edition 2021-22; Sport-L from 2024).",
+    "US-market manuals only. European-market manuals (metric, ACEA oils, different capacities, e.g. EU hybrid 4.1 L oil) were found in search and excluded.",
+    "Null fields: wiperDriver/wiperPassenger/wiperRear, batteryGroup, airFilter, cabinFilter are null for every year - Honda owner's manuals do not print wiper lengths, battery group or filter part numbers, and retailer/dealer listings conflict (wipers 26/17/12 in for 2017-22 vs 24/19/10 in for 2023-24, 2025 passenger listed as both 18 and 19 in; battery 51R vs H5/Group 47 vs Group 51 by year/trim/market). Retailer fitment was not used as sole source.",
+    "lugTorque is null for all hybrid years: hybrid manuals (2020-21, 2023, 2024-25) print no lug torque figure (tire repair kit, no spare). The gas model's 80 lbf-ft was deliberately not copied over.",
+    "bulbFog is null for 2023-25: the 2024 gas specification page lists LED low/high beam but no fog bulb; fog fitment/bulb for US 6th gen could not be verified from a manual, so it was not assumed.",
+    "oilFilter is null for 2023-25 hybrid: Honda parts catalog coverage was verified for gas models and the 2020 hybrid (15400-PLM-A02) but the 6th-gen hybrid catalog page was not read; confirm by VIN.",
+    "Conflicts: 1.5T coolant capacity prints 6.20 L in the 2018 manual and 6.19 L in the 2020 manual (rounding; US gal figure identical 1.64). 2017-19 fog bulb is 35W H8 in the manual; some retailer pages wrongly list H11 - manual used. Hybrid 235/60R18 pressure (35/32 psi) is higher than gas 235/60R18 (33/30 psi in 5th gen) per manuals - not a typo.",
+    "2021-22 hybrid trim list (EX/EX-L/Touring, no LX) is per secondary summaries of Honda trim sheets; LX drop after 2020 should be re-verified against the official 2021/2022 hybrid trim sheet before publishing trim pages."
+  ]
+}

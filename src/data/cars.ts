@@ -1,27 +1,40 @@
 /**
  * CarSpec Library data.
  *
- * HOW TO ADD A CAR: add the make (if new) to `makes`, the model to `models`,
- * then one entry per year to `vehicles` with its engines and specs.
- * Every spec is a SpecRecord: value + source + lastChecked + status.
- * status "verified" = checked against the named source (usually the owner's
- * manual). status "dummy" = sample layout data, shown with a "Sample data"
- * label, NEVER presented as real. status "unverified" = not checked yet,
- * shown as "Not verified yet". Do not invent specs: if you do not have the
- * manual figure, leave it unverified.
+ * Verified spec data lives in src/data/extract/<model>.json, extracted
+ * 2026-12-31 from owner manuals / official maker sources. Every value
+ * carries its source, source URL and last-checked date. A null in the
+ * JSON means the figure could not be verified from an official source;
+ * the site shows "Not verified yet" and never guesses. There is NO
+ * sample/dummy data in this library.
  *
- * Images: `image` is a path under /public. Until real licensed photos are
- * added it points at a dummy path and the CarImage component renders a
- * labelled silhouette panel instead. Drop a real 16:9 photo at that path
- * (and set imageIsDummy: false) and it appears with no layout change.
+ * HOW TO ADD A CAR: add an extract JSON in the same shape, register the
+ * model below, and add it to `extracts`. Pages, sitemap, search and
+ * reverse lookups are generated from the data.
+ *
+ * Images: real, freely-licensed photos (Wikimedia Commons) under
+ * /public/images, licence + attribution in docs/photo-credits.md and
+ * `photoCredit` below, shown on the model page.
  */
 
-export type SpecStatus = "verified" | "dummy" | "unverified";
+import camryExtract from "./extract/camry.json";
+import rav4Extract from "./extract/rav4.json";
+import civicExtract from "./extract/civic.json";
+import f150Extract from "./extract/f-150.json";
+import silveradoExtract from "./extract/silverado.json";
+import crvExtract from "./extract/cr-v.json";
+import ram1500Extract from "./extract/ram-1500.json";
+import corollaExtract from "./extract/corolla.json";
+import equinoxExtract from "./extract/equinox.json";
+import tacomaExtract from "./extract/tacoma.json";
+
+export type SpecStatus = "verified" | "unverified";
 
 export interface SpecRecord {
   value: string;
   unit?: string;
   source: string;
+  sourceUrl?: string;
   lastChecked: string;
   status: SpecStatus;
   note?: string;
@@ -73,6 +86,7 @@ export interface Model {
   image: string;
   imageAlt: string;
   imageIsDummy: boolean;
+  photoCredit: { author: string; commonsUrl: string; licence: string; licenceUrl: string };
   rivals: string[]; // model ids
   blurb: string;
 }
@@ -89,349 +103,179 @@ export const makes: Make[] = [
   { id: "honda", name: "Honda", slug: "honda", country: "Japan" },
   { id: "ford", name: "Ford", slug: "ford", country: "USA" },
   { id: "chevrolet", name: "Chevrolet", slug: "chevrolet", country: "USA" },
-  { id: "nissan", name: "Nissan", slug: "nissan", country: "Japan" },
-  { id: "hyundai", name: "Hyundai", slug: "hyundai", country: "South Korea" },
-  { id: "jeep", name: "Jeep", slug: "jeep", country: "USA" },
   { id: "ram", name: "Ram", slug: "ram", country: "USA" },
 ];
 
 export const models: Model[] = [
   {
-    id: "camry", makeId: "toyota", name: "Camry", slug: "camry",
-    generation: "XV70 (2018–2024)", yearsLabel: "2018–2020 in this library",
-    bodyType: "Midsize sedan", image: "/images/toyota-camry.jpg",
-    imageAlt: "Toyota Camry side profile", imageIsDummy: true,
-    rivals: ["accord", "civic", "altima"],
-    blurb: "Toyota's midsize sedan. The 2019 car is the library's first fully verified entry, checked against the Toyota Owner's Manual.",
-  },
-  {
-    id: "rav4", makeId: "toyota", name: "RAV4", slug: "rav4",
-    generation: "XA50 (2019–2025)", yearsLabel: "2019–2021 in this library",
-    bodyType: "Compact SUV", image: "/images/toyota-rav4.jpg",
-    imageAlt: "Toyota RAV4 side profile", imageIsDummy: true,
-    rivals: ["cr-v", "wrangler"],
-    blurb: "Toyota's compact SUV and one of the best-selling cars in North America.",
-  },
-  {
-    id: "accord", makeId: "honda", name: "Accord", slug: "accord",
-    generation: "10th generation (2018–2022)", yearsLabel: "2018–2020 in this library",
-    bodyType: "Midsize sedan", image: "/images/honda-accord.jpg",
-    imageAlt: "Honda Accord side profile", imageIsDummy: true,
-    rivals: ["camry", "altima"],
-    blurb: "Honda's midsize sedan, the Camry's longest-running rival.",
-  },
-  {
-    id: "civic", makeId: "honda", name: "Civic", slug: "civic",
-    generation: "10th generation (2016–2021)", yearsLabel: "2018–2020 in this library",
-    bodyType: "Compact sedan / hatchback", image: "/images/honda-civic.jpg",
-    imageAlt: "Honda Civic side profile", imageIsDummy: true,
-    rivals: ["camry", "elantra"],
-    blurb: "Honda's compact car, sold as a sedan and hatchback with two very different engines.",
-  },
-  {
-    id: "cr-v", makeId: "honda", name: "CR-V", slug: "cr-v",
-    generation: "5th generation (2017–2022)", yearsLabel: "2019–2021 in this library",
-    bodyType: "Compact SUV", image: "/images/honda-cr-v.jpg",
-    imageAlt: "Honda CR-V side profile", imageIsDummy: true,
-    rivals: ["rav4"],
-    blurb: "Honda's compact SUV, a direct rival to the Toyota RAV4.",
-  },
-  {
     id: "f-150", makeId: "ford", name: "F-150", slug: "f-150",
-    generation: "13th generation (2015–2020)", yearsLabel: "2018–2020 in this library",
+    generation: "13th (2015–2020) & 14th (2021– )", yearsLabel: "2018–2024 in this library",
     bodyType: "Full-size pickup", image: "/images/ford-f-150.jpg",
-    imageAlt: "Ford F-150 side profile", imageIsDummy: true,
+    imageAlt: "Ford F-150 pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_SuperCrew,_front_4.28.21.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
     rivals: ["silverado", "ram-1500"],
-    blurb: "Ford's full-size pickup. Engine choice changes the oil capacity more on this truck than on almost any car here.",
+    blurb: "Ford's full-size pickup and America's best-selling vehicle line. Engine and year change the oil capacity more on this truck than on almost anything else here — the 5.0 V8 alone changed from 8.8 to 7.75 quarts for 2021.",
   },
   {
     id: "silverado", makeId: "chevrolet", name: "Silverado 1500", slug: "silverado",
-    generation: "4th generation (2019– )", yearsLabel: "2019–2021 in this library",
+    generation: "4th generation (2019– )", yearsLabel: "2019–2024 in this library",
     bodyType: "Full-size pickup", image: "/images/chevrolet-silverado.jpg",
-    imageAlt: "Chevrolet Silverado side profile", imageIsDummy: true,
+    imageAlt: "Chevrolet Silverado 1500 pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Silverado_1500_High_Country,_front_10.25.20.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
     rivals: ["f-150", "ram-1500"],
-    blurb: "Chevrolet's full-size pickup, sold with everything from a turbo four-cylinder to a 6.2L V8.",
+    blurb: "Chevrolet's full-size pickup, sold with a turbo four-cylinder, two V8s and a diesel — each with its own oil grade, capacity and filter.",
   },
   {
-    id: "altima", makeId: "nissan", name: "Altima", slug: "altima",
-    generation: "L34 (2019–2025)", yearsLabel: "2019–2020 in this library",
-    bodyType: "Midsize sedan", image: "/images/nissan-altima.jpg",
-    imageAlt: "Nissan Altima side profile", imageIsDummy: true,
-    rivals: ["camry", "accord"],
-    blurb: "Nissan's midsize sedan, including the variable-compression turbo engine.",
+    id: "rav4", makeId: "toyota", name: "RAV4", slug: "rav4",
+    generation: "XA50 (2019–2025)", yearsLabel: "2019–2025 in this library",
+    bodyType: "Compact SUV", image: "/images/toyota-rav4.jpg",
+    imageAlt: "Toyota RAV4 compact SUV", imageIsDummy: false,
+    photoCredit: { author: "Mr.choppers", commonsUrl: "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["cr-v", "equinox"],
+    blurb: "Toyota's compact SUV and the best-selling non-truck in America. Gas, hybrid and Prime versions take different oil amounts, coolant and batteries — the year matters too, capacities dropped for 2024.",
   },
   {
-    id: "elantra", makeId: "hyundai", name: "Elantra", slug: "elantra",
-    generation: "AD (2017–2020)", yearsLabel: "2018–2019 in this library",
-    bodyType: "Compact sedan", image: "/images/hyundai-elantra.jpg",
-    imageAlt: "Hyundai Elantra side profile", imageIsDummy: true,
-    rivals: ["civic"],
-    blurb: "Hyundai's compact sedan, also sold as the Avante/i30 sedan in some markets.",
-  },
-  {
-    id: "wrangler", makeId: "jeep", name: "Wrangler", slug: "wrangler",
-    generation: "JL (2018– )", yearsLabel: "2019–2020 in this library",
-    bodyType: "Off-road SUV", image: "/images/jeep-wrangler.jpg",
-    imageAlt: "Jeep Wrangler side profile", imageIsDummy: true,
-    rivals: ["rav4", "cr-v"],
-    blurb: "Jeep's off-road SUV. Tire and torque figures vary a lot by trim, so check your exact version.",
+    id: "cr-v", makeId: "honda", name: "CR-V", slug: "cr-v",
+    generation: "5th (2017–2022) & 6th (2023– )", yearsLabel: "2017–2025 in this library",
+    bodyType: "Compact SUV", image: "/images/honda-cr-v.jpg",
+    imageAlt: "Honda CR-V compact SUV", imageIsDummy: false,
+    photoCredit: { author: "© M 93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg", licence: "CC BY-SA 3.0 de", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
+    rivals: ["rav4", "equinox"],
+    blurb: "Honda's compact SUV. The 1.5 turbo, the older 2.4 and the hybrid each have their own oil capacity and transmission fluid.",
   },
   {
     id: "ram-1500", makeId: "ram", name: "1500", slug: "1500",
-    generation: "DT (2019– )", yearsLabel: "2019–2020 in this library",
+    generation: "DT (2019– )", yearsLabel: "2019–2024 in this library",
     bodyType: "Full-size pickup", image: "/images/ram-1500.jpg",
-    imageAlt: "Ram 1500 side profile", imageIsDummy: true,
+    imageAlt: "Ram 1500 pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2019_Ram_1500_Laramie,_front_2.28.20.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
     rivals: ["f-150", "silverado"],
-    blurb: "Ram's full-size pickup, known for its coil-spring rear suspension and HEMI V8 option.",
+    blurb: "Ram's full-size pickup. The HEMI V8 changed oil grade for 2022, and the manual never states a battery group size — so this library shows that gap instead of guessing.",
+  },
+  {
+    id: "camry", makeId: "toyota", name: "Camry", slug: "camry",
+    generation: "XV70 (2018–2024)", yearsLabel: "2018–2024 in this library",
+    bodyType: "Midsize sedan", image: "/images/toyota-camry.jpg",
+    imageAlt: "Toyota Camry midsize sedan", imageIsDummy: false,
+    photoCredit: { author: "EurovisionNim", commonsUrl: "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-11-02)_01.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["civic", "corolla"],
+    blurb: "Toyota's midsize sedan and America's best-selling car. The 4-cylinder takes 0W-16, the V6 takes 0W-20, and the hybrid differs again — checked engine by engine against the owner's manual.",
+  },
+  {
+    id: "civic", makeId: "honda", name: "Civic", slug: "civic",
+    generation: "10th (2016–2021) & 11th (2022– )", yearsLabel: "2016–2025 in this library",
+    bodyType: "Compact sedan", image: "/images/honda-civic.jpg",
+    imageAlt: "Honda Civic compact sedan", imageIsDummy: false,
+    photoCredit: { author: "Elise240SX", commonsUrl: "https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic,_Front_Left,_05-10-2022.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["corolla", "camry"],
+    blurb: "Honda's compact car. Tire size is decided by trim — one nameplate wears 16, 17 and 18-inch wheels — and the 2.0 and 1.5 turbo take different oil amounts.",
+  },
+  {
+    id: "corolla", makeId: "toyota", name: "Corolla", slug: "corolla",
+    generation: "E210 sedan (2020– )", yearsLabel: "2019–2025 in this library",
+    bodyType: "Compact sedan", image: "/images/toyota-corolla.jpg",
+    imageAlt: "Toyota Corolla compact sedan", imageIsDummy: false,
+    photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_SE,_front_2.29.20.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["civic", "camry"],
+    blurb: "Toyota's compact sedan with a huge, long-lived owner base. Oil grade splits by engine and even by production date — the 2.0 changed to 0W-8 during 2023.",
+  },
+  {
+    id: "equinox", makeId: "chevrolet", name: "Equinox", slug: "equinox",
+    generation: "3rd generation (2018–2024)", yearsLabel: "2018–2024 in this library",
+    bodyType: "Compact SUV", image: "/images/chevrolet-equinox.jpg",
+    imageAlt: "Chevrolet Equinox compact SUV", imageIsDummy: false,
+    photoCredit: { author: "© M 93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Chevrolet_Equinox_LT_(III,_Facelift)_%E2%80%93_f_05102022.jpg", licence: "CC BY-SA 3.0 de", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
+    rivals: ["rav4", "cr-v"],
+    blurb: "Chevrolet's compact SUV. Oil capacity differs between front- and all-wheel drive, and the 2.0 turbo and diesel only ran for the early years.",
+  },
+  {
+    id: "tacoma", makeId: "toyota", name: "Tacoma", slug: "tacoma",
+    generation: "3rd (2016–2023) & 4th (2024– )", yearsLabel: "2016–2024 in this library",
+    bodyType: "Midsize pickup", image: "/images/toyota-tacoma.jpg",
+    imageAlt: "Toyota Tacoma midsize pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Alexander-93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_(N300)_TRD_1X7A2438.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["f-150", "silverado"],
+    blurb: "Toyota's midsize pickup. The long-running 3.5 V6 gave way to a turbo four-cylinder and hybrid for 2024, with a new lug torque figure to match.",
   },
 ];
 
-/* ---- record helpers ---------------------------------------------------- */
+/* ---- extract loading ---------------------------------------------------- */
 
-const v = (value: string, note?: string): SpecRecord => ({
-  value, source: "Toyota Owner's Manual", lastChecked: "2026-12-31",
-  status: "verified", note,
-});
+type ExtractValue = {
+  value: string;
+  source: string;
+  sourceUrl: string;
+  lastChecked: string;
+} | null;
 
-const u = (note?: string): SpecRecord => ({
-  value: "Not verified yet", source: "—", lastChecked: "—",
-  status: "unverified", note,
-});
-
-const d = (value: string, note?: string): SpecRecord => ({
-  value, source: "Sample data — not checked against a manual",
-  lastChecked: "—", status: "dummy", note,
-});
-
-interface DummyValues {
-  oilType: string; oilWith: string; oilWithout: string; oilFilter: string;
-  tires: string; pressure: string; wiperD: string; wiperP: string; wiperR: string;
-  battery: string; bulbLow: string; bulbHigh: string; bulbFog: string;
-  airFilter: string; cabinFilter: string; coolantType: string; coolantCap: string;
-  torque: string; transFluid: string;
+interface Extract {
+  years: {
+    year: number;
+    engines: {
+      id: string;
+      name: string;
+      trims: string | string[];
+      specs: Record<string, ExtractValue>;
+    }[];
+  }[];
 }
 
-function dummySpecs(x: DummyValues): EngineSpecs {
+const extracts: Record<string, Extract> = {
+  camry: camryExtract as Extract,
+  rav4: rav4Extract as Extract,
+  civic: civicExtract as Extract,
+  "f-150": f150Extract as Extract,
+  silverado: silveradoExtract as Extract,
+  "cr-v": crvExtract as Extract,
+  "ram-1500": ram1500Extract as Extract,
+  corolla: corollaExtract as Extract,
+  equinox: equinoxExtract as Extract,
+  tacoma: tacomaExtract as Extract,
+};
+
+const SPEC_FIELDS: (keyof EngineSpecs)[] = [
+  "oilType", "oilCapacityWithFilter", "oilCapacityWithoutFilter", "oilFilter",
+  "tireSizes", "tirePressure", "wiperDriver", "wiperPassenger", "wiperRear",
+  "batteryGroup", "bulbLowBeam", "bulbHighBeam", "bulbFog", "airFilter",
+  "cabinFilter", "coolantType", "coolantCapacity", "lugTorque",
+  "transmissionFluid",
+];
+
+function toRecord(v: ExtractValue): SpecRecord {
+  if (!v) {
+    return {
+      value: "Not verified yet",
+      source: "—",
+      lastChecked: "—",
+      status: "unverified",
+      note: "Not stated in the owner's manual or official maker data we checked, so this page shows the gap instead of guessing.",
+    };
+  }
   return {
-    oilType: d(x.oilType), oilCapacityWithFilter: d(x.oilWith),
-    oilCapacityWithoutFilter: d(x.oilWithout), oilFilter: d(x.oilFilter),
-    tireSizes: d(x.tires), tirePressure: d(x.pressure),
-    wiperDriver: d(x.wiperD), wiperPassenger: d(x.wiperP), wiperRear: d(x.wiperR),
-    batteryGroup: d(x.battery), bulbLowBeam: d(x.bulbLow),
-    bulbHighBeam: d(x.bulbHigh), bulbFog: d(x.bulbFog),
-    airFilter: d(x.airFilter), cabinFilter: d(x.cabinFilter),
-    coolantType: d(x.coolantType), coolantCapacity: d(x.coolantCap),
-    lugTorque: d(x.torque), transmissionFluid: d(x.transFluid),
+    value: v.value,
+    source: v.source,
+    sourceUrl: v.sourceUrl,
+    lastChecked: v.lastChecked,
+    status: "verified",
   };
 }
 
-const sedanBase: DummyValues = {
-  oilType: "SAE 0W-20 full synthetic", oilWith: "4.5 qt (4.3 L)", oilWithout: "4.2 qt (4.0 L)",
-  oilFilter: "Sample filter PF-100", tires: "215/55R17, 235/45R18",
-  pressure: "33 PSI (2.3 bar) front / rear · spare 60 PSI (4.1 bar)",
-  wiperD: "26 in (650 mm)", wiperP: "18 in (450 mm)", wiperR: "None (sedan)",
-  battery: "Group 47 (H5)", bulbLow: "H11", bulbHigh: "9005 (HB3)", bulbFog: "H11",
-  airFilter: "Sample air filter AF-200", cabinFilter: "Sample cabin filter CF-300",
-  coolantType: "Sample long-life coolant", coolantCap: "7.5 qt (7.1 L)",
-  torque: "80 ft-lb (108 Nm)", transFluid: "Sample CVT fluid",
-};
-
-const suvBase: DummyValues = {
-  ...sedanBase,
-  oilWith: "4.8 qt (4.5 L)", oilWithout: "4.5 qt (4.3 L)",
-  tires: "225/65R17, 225/60R18, 235/55R19",
-  wiperD: "26 in (650 mm)", wiperP: "16 in (400 mm)", wiperR: "12 in (300 mm)",
-  battery: "Group 24F", torque: "76 ft-lb (103 Nm)", coolantCap: "8.4 qt (7.9 L)",
-};
-
-const truckBase: DummyValues = {
-  ...sedanBase,
-  oilType: "SAE 5W-30 full synthetic", oilWith: "6.0 qt (5.7 L)", oilWithout: "5.7 qt (5.4 L)",
-  tires: "265/70R17, 275/65R18, 275/55R20",
-  pressure: "35 PSI (2.4 bar) front / rear · spare 35 PSI (2.4 bar)",
-  wiperD: "22 in (550 mm)", wiperP: "22 in (550 mm)", wiperR: "None (pickup)",
-  battery: "Group 48 (H6)", bulbLow: "H11", bulbHigh: "9005 (HB3)",
-  coolantCap: "13.5 qt (12.8 L)", torque: "150 ft-lb (203 Nm)",
-  transFluid: "Sample automatic transmission fluid",
-};
-
-const dv = (base: DummyValues, over: Partial<DummyValues>): EngineSpecs =>
-  dummySpecs({ ...base, ...over });
-
-/* ---- vehicles ---------------------------------------------------------- */
-
-export const vehicles: Vehicle[] = [
-  /* Toyota Camry — 2019 is the verified seed record. Do not edit its
-     verified values without re-checking the Toyota Owner's Manual. */
-  {
-    year: 2019, modelId: "camry",
-    engines: [
-      {
-        id: "2-5l", name: "2.5L 4-cylinder (A25A-FKS)", trims: "L, LE, SE, XLE, XSE (4-cylinder)",
-        specs: {
-          oilType: v("SAE 0W-16 full synthetic", "The 4-cylinder uses a thinner oil than the V6. Do not substitute 0W-20 just because it is easier to find."),
-          oilCapacityWithFilter: v("4.8 qt (4.5 L)"),
-          oilCapacityWithoutFilter: v("4.4 qt (4.2 L)", "The filter holds roughly 0.4 qt, which is why the two figures differ."),
-          oilFilter: u("Check the part number in the manual's maintenance section before ordering."),
-          tireSizes: v("205/65R16 · 215/55R17 · 235/45R18 · 235/40R19", "Size depends on trim and wheel option. Read the sidewall of the tire already on the car."),
-          tirePressure: v("35 PSI (2.4 bar) front / rear · spare 60 PSI (4.1 bar)"),
-          wiperDriver: v("26 in (650 mm)"),
-          wiperPassenger: v("20 in (500 mm)"),
-          wiperRear: v("None — the Camry sedan has no rear wiper"),
-          batteryGroup: u(),
-          bulbLowBeam: u(), bulbHighBeam: u(), bulbFog: u(),
-          airFilter: u(), cabinFilter: u(),
-          coolantType: u(), coolantCapacity: u(),
-          lugTorque: v("76 ft-lb (103 Nm)"),
-          transmissionFluid: u(),
-        },
-      },
-      {
-        id: "3-5l-v6", name: "3.5L V6 (2GR-FKS)", trims: "XLE V6, XSE V6, TRD",
-        specs: {
-          oilType: v("SAE 0W-20 full synthetic", "The V6 uses 0W-20, not the 0W-16 specified for the 4-cylinder."),
-          oilCapacityWithFilter: v("5.7 qt (5.4 L)"),
-          oilCapacityWithoutFilter: v("5.6 qt (5.3 L)"),
-          oilFilter: u("Check the part number in the manual's maintenance section before ordering."),
-          tireSizes: v("205/65R16 · 215/55R17 · 235/45R18 · 235/40R19", "Size depends on trim and wheel option. Read the sidewall of the tire already on the car."),
-          tirePressure: v("35 PSI (2.4 bar) front / rear · spare 60 PSI (4.1 bar)"),
-          wiperDriver: v("26 in (650 mm)"),
-          wiperPassenger: v("20 in (500 mm)"),
-          wiperRear: v("None — the Camry sedan has no rear wiper"),
-          batteryGroup: u(),
-          bulbLowBeam: u(), bulbHighBeam: u(), bulbFog: u(),
-          airFilter: u(), cabinFilter: u(),
-          coolantType: u(), coolantCapacity: u(),
-          lugTorque: v("76 ft-lb (103 Nm)"),
-          transmissionFluid: u(),
-        },
-      },
-    ],
-  },
-  ...[2018, 2020].map((year): Vehicle => ({
-    year, modelId: "camry",
-    engines: [
-      { id: "2-5l", name: "2.5L 4-cylinder", trims: "L, LE, SE, XLE, XSE (4-cylinder)",
-        specs: dv(sedanBase, { oilType: "SAE 0W-16 full synthetic", oilWith: "4.8 qt (4.5 L)", oilWithout: "4.4 qt (4.2 L)", tires: "205/65R16, 215/55R17, 235/45R18, 235/40R19", pressure: "35 PSI (2.4 bar) front / rear · spare 60 PSI (4.1 bar)", wiperP: "20 in (500 mm)", battery: "Group 47 (H5)", torque: "76 ft-lb (103 Nm)" }) },
-      { id: "3-5l-v6", name: "3.5L V6", trims: "XLE V6, XSE V6",
-        specs: dv(sedanBase, { oilWith: "5.7 qt (5.4 L)", oilWithout: "5.6 qt (5.3 L)", wiperP: "20 in (500 mm)", torque: "76 ft-lb (103 Nm)" }) },
-    ],
-  })),
-
-  /* Toyota RAV4 (dummy) */
-  ...[2019, 2020, 2021].map((year): Vehicle => ({
-    year, modelId: "rav4",
-    engines: [
-      { id: "2-5l", name: "2.5L 4-cylinder", trims: "LE, XLE, Adventure, Limited",
-        specs: dv(suvBase, { oilType: "SAE 0W-16 full synthetic" }) },
-      { id: "2-5l-hybrid", name: "2.5L Hybrid", trims: "Hybrid LE, XLE, Limited",
-        specs: dv(suvBase, { oilType: "SAE 0W-16 full synthetic", oilWith: "4.5 qt (4.3 L)", battery: "Group 47 (H5)" }) },
-    ],
-  })),
-
-  /* Honda Accord (dummy) */
-  ...[2018, 2019, 2020].map((year): Vehicle => ({
-    year, modelId: "accord",
-    engines: [
-      { id: "1-5t", name: "1.5L Turbo", trims: "LX, EX, EX-L",
-        specs: dv(sedanBase, { oilWith: "3.7 qt (3.5 L)", oilWithout: "3.4 qt (3.2 L)", wiperD: "26 in (650 mm)", wiperP: "16 in (400 mm)", battery: "Group 51R" }) },
-      { id: "2-0t", name: "2.0L Turbo", trims: "Sport 2.0T, Touring",
-        specs: dv(sedanBase, { oilWith: "5.0 qt (4.7 L)", oilWithout: "4.6 qt (4.4 L)", wiperP: "16 in (400 mm)", battery: "Group 48 (H6)" }) },
-    ],
-  })),
-
-  /* Honda Civic (dummy) */
-  ...[2018, 2019, 2020].map((year): Vehicle => ({
-    year, modelId: "civic",
-    engines: [
-      { id: "2-0l", name: "2.0L 4-cylinder", trims: "LX, Sport (sedan)",
-        specs: dv(sedanBase, { oilWith: "4.4 qt (4.2 L)", oilWithout: "4.1 qt (3.9 L)", tires: "215/55R16, 215/50R17", wiperD: "26 in (650 mm)", wiperP: "18 in (450 mm)", battery: "Group 51R" }) },
-      { id: "1-5t", name: "1.5L Turbo", trims: "EX, EX-L, Touring, Si",
-        specs: dv(sedanBase, { oilWith: "3.7 qt (3.5 L)", oilWithout: "3.4 qt (3.2 L)", tires: "215/50R17, 235/40R18", battery: "Group 51R" }) },
-    ],
-  })),
-
-  /* Honda CR-V (dummy) */
-  ...[2019, 2020, 2021].map((year): Vehicle => ({
-    year, modelId: "cr-v",
-    engines: [
-      { id: "1-5t", name: "1.5L Turbo", trims: "LX, EX, EX-L, Touring",
-        specs: dv(suvBase, { oilWith: "3.7 qt (3.5 L)", oilWithout: "3.4 qt (3.2 L)", battery: "Group 51R", wiperD: "26 in (650 mm)", wiperP: "17 in (425 mm)" }) },
-      { id: "2-0-hybrid", name: "2.0L Hybrid", trims: "Hybrid EX, EX-L, Touring",
-        specs: dv(suvBase, { oilWith: "3.5 qt (3.3 L)", oilWithout: "3.2 qt (3.0 L)", battery: "Group 51R" }) },
-    ],
-  })),
-
-  /* Ford F-150 (dummy) */
-  ...[2018, 2019, 2020].map((year): Vehicle => ({
-    year, modelId: "f-150",
-    engines: [
-      { id: "2-7-ecoboost", name: "2.7L EcoBoost V6", trims: "XL, XLT, Lariat",
-        specs: dv(truckBase, { oilWith: "6.0 qt (5.7 L)" }) },
-      { id: "3-5-ecoboost", name: "3.5L EcoBoost V6", trims: "XLT, Lariat, King Ranch, Platinum",
-        specs: dv(truckBase, { oilWith: "6.0 qt (5.7 L)", battery: "Group 94R (H7)" }) },
-      { id: "5-0-v8", name: "5.0L V8", trims: "XL, XLT, Lariat",
-        specs: dv(truckBase, { oilWith: "8.8 qt (8.3 L)", oilWithout: "8.5 qt (8.0 L)", battery: "Group 94R (H7)" }) },
-    ],
-  })),
-
-  /* Chevrolet Silverado (dummy) */
-  ...[2019, 2020, 2021].map((year): Vehicle => ({
-    year, modelId: "silverado",
-    engines: [
-      { id: "2-7-turbo", name: "2.7L Turbo 4-cylinder", trims: "WT, Custom, LT",
-        specs: dv(truckBase, { oilWith: "6.0 qt (5.7 L)", battery: "Group 94R (H7)" }) },
-      { id: "5-3-v8", name: "5.3L V8", trims: "LT, RST, LTZ",
-        specs: dv(truckBase, { oilType: "SAE 0W-20 full synthetic", oilWith: "8.0 qt (7.6 L)", oilWithout: "7.7 qt (7.3 L)", battery: "Group 94R (H7)" }) },
-      { id: "6-2-v8", name: "6.2L V8", trims: "LTZ, High Country",
-        specs: dv(truckBase, { oilType: "SAE 0W-20 full synthetic", oilWith: "8.0 qt (7.6 L)", oilWithout: "7.7 qt (7.3 L)", battery: "Group 94R (H7)" }) },
-    ],
-  })),
-
-  /* Nissan Altima (dummy) */
-  ...[2019, 2020].map((year): Vehicle => ({
-    year, modelId: "altima",
-    engines: [
-      { id: "2-5l", name: "2.5L 4-cylinder", trims: "S, SV, SL, Platinum",
-        specs: dv(sedanBase, { oilWith: "4.9 qt (4.6 L)", oilWithout: "4.6 qt (4.4 L)", wiperD: "28 in (700 mm)", wiperP: "17 in (425 mm)", battery: "Group 47 (H5)" }) },
-      { id: "2-0-vc-turbo", name: "2.0L VC-Turbo", trims: "SR VC-Turbo, Platinum VC-Turbo",
-        specs: dv(sedanBase, { oilWith: "5.1 qt (4.8 L)", oilWithout: "4.8 qt (4.5 L)", wiperD: "28 in (700 mm)", wiperP: "17 in (425 mm)" }) },
-    ],
-  })),
-
-  /* Hyundai Elantra (dummy) */
-  ...[2018, 2019].map((year): Vehicle => ({
-    year, modelId: "elantra",
-    engines: [
-      { id: "2-0l", name: "2.0L 4-cylinder", trims: "SE, SEL, Value Edition, Limited",
-        specs: dv(sedanBase, { oilType: "SAE 5W-20 full synthetic", oilWith: "4.2 qt (4.0 L)", oilWithout: "3.9 qt (3.7 L)", tires: "195/65R15, 205/55R16, 225/45R17", wiperD: "26 in (650 mm)", wiperP: "14 in (350 mm)", battery: "Group 47 (H5)" }) },
-      { id: "1-6-turbo", name: "1.6L Turbo (Sport)", trims: "Sport",
-        specs: dv(sedanBase, { oilType: "SAE 5W-30 full synthetic", oilWith: "4.8 qt (4.5 L)", oilWithout: "4.5 qt (4.3 L)", wiperP: "14 in (350 mm)" }) },
-    ],
-  })),
-
-  /* Jeep Wrangler (dummy) */
-  ...[2019, 2020].map((year): Vehicle => ({
-    year, modelId: "wrangler",
-    engines: [
-      { id: "3-6-v6", name: "3.6L V6", trims: "Sport, Sahara, Rubicon",
-        specs: dv(suvBase, { oilType: "SAE 0W-20 full synthetic", oilWith: "5.0 qt (4.7 L)", oilWithout: "4.7 qt (4.4 L)", tires: "245/75R17, 255/70R18, 285/70R17", pressure: "37 PSI (2.6 bar) front / rear · spare 37 PSI (2.6 bar)", wiperD: "16 in (400 mm)", wiperP: "16 in (400 mm)", wiperR: "12 in (300 mm)", battery: "Group 94R (H7)", torque: "130 ft-lb (176 Nm)" }) },
-      { id: "2-0-turbo", name: "2.0L Turbo", trims: "Sport, Sahara, Rubicon",
-        specs: dv(suvBase, { oilType: "SAE 5W-30 full synthetic", oilWith: "5.0 qt (4.7 L)", oilWithout: "4.7 qt (4.4 L)", tires: "245/75R17, 255/70R18, 285/70R17", wiperD: "16 in (400 mm)", wiperP: "16 in (400 mm)", battery: "Group 94R (H7)", torque: "130 ft-lb (176 Nm)" }) },
-    ],
-  })),
-
-  /* Ram 1500 (dummy) */
-  ...[2019, 2020].map((year): Vehicle => ({
-    year, modelId: "ram-1500",
-    engines: [
-      { id: "3-6-v6", name: "3.6L V6 eTorque", trims: "Tradesman, Big Horn, Laramie",
-        specs: dv(truckBase, { oilType: "SAE 0W-20 full synthetic", oilWith: "5.0 qt (4.7 L)", oilWithout: "4.7 qt (4.4 L)", battery: "Group 94R (H7)", torque: "130 ft-lb (176 Nm)" }) },
-      { id: "5-7-hemi", name: "5.7L HEMI V8", trims: "Big Horn, Laramie, Rebel, Limited",
-        specs: dv(truckBase, { oilType: "SAE 5W-20 full synthetic", oilWith: "7.0 qt (6.6 L)", oilWithout: "6.7 qt (6.3 L)", battery: "Group 94R (H7)", torque: "130 ft-lb (176 Nm)" }) },
-    ],
-  })),
-];
+export const vehicles: Vehicle[] = models.flatMap((model) => {
+  const extract = extracts[model.id];
+  if (!extract) return [];
+  return extract.years.map((y) => ({
+    year: y.year,
+    modelId: model.id,
+    engines: y.engines.map((e) => ({
+      id: e.id.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+      name: e.name,
+      trims: Array.isArray(e.trims) ? e.trims.join(", ") : e.trims,
+      specs: Object.fromEntries(
+        SPEC_FIELDS.map((f) => [f, toRecord(e.specs[f] ?? null)]),
+      ) as unknown as EngineSpecs,
+    })),
+  }));
+});
 
 /* ---- lookups ----------------------------------------------------------- */
 
@@ -460,8 +304,7 @@ export function vehiclePath(veh: Vehicle): string {
 
 export function vehicleStatus(veh: Vehicle): SpecStatus {
   const all = veh.engines.flatMap((e) => Object.values(e.specs));
-  if (all.some((s) => s.status === "verified")) return "verified";
-  return "dummy";
+  return all.some((s) => s.status === "verified") ? "verified" : "unverified";
 }
 
 export const SITE_NAME = "CarSpec Library";

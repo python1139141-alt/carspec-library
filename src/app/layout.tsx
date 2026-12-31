@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   },
   description:
     "Find your car's exact maintenance specs in seconds: oil capacity and type, tire size and pressure, wiper size, battery group, bulbs, filters, coolant and lug nut torque — each with its source and last-checked date.",
+  // Preview builds (GitHub Pages) set NEXT_PUBLIC_NOINDEX=1: keep the
+  // whole preview out of search engines until the real domain launch.
+  ...(process.env.NEXT_PUBLIC_NOINDEX === "1"
+    ? { robots: { index: false, follow: false } }
+    : {}),
   openGraph: {
     type: "website",
     siteName: SITE_NAME,

@@ -1,0 +1,1079 @@
+{
+  "model": "Chevrolet Equinox",
+  "years": [
+    {
+      "year": 2018,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LYX)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12640445 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "23.6 in [60 cm] (GM 23368186)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17.7 in [45.0 cm] (GM 23353587)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "11.8 in [30.0 cm] (GM 84215609)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 23279657 / ACDelco A3226C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0t",
+          "name": "2.0L Turbo (LTG)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 5.0 qt [4.7 L]; AWD 6.0 qt [5.7 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12640445 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "23.6 in [60 cm] (GM 23368186)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17.7 in [45.0 cm] (GM 23353587)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "11.8 in [30.0 cm] (GM 84215609)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 23279657 / ACDelco A3226C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "8.2 qt [7.8 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.6-diesel",
+          "name": "1.6L Turbo-Diesel (LH7)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30, dexos2 (ACEA C3 substitute if dexos2 unavailable)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 55588497 / ACDelco PF2264G",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "23.6 in [60 cm] (GM 23368186)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17.7 in [45.0 cm] (GM 23353587)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "11.8 in [30.0 cm] (GM 84215609)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 23279657 / ACDelco A3226C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.9 qt [7.5 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LYX)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12696048 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0t",
+          "name": "2.0L Turbo (LTG)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 5.0 qt [4.7 L]; AWD 6.0 qt [5.7 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12640445 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "8.2 qt [7.8 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.6-diesel",
+          "name": "1.6L Turbo-Diesel (LH7)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30, dexos2 (ACEA C3 substitute if dexos2 unavailable)",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 55588497 / ACDelco PF2264G",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.9 qt [7.5 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LYX)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12696048 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0t",
+          "name": "2.0L Turbo (LTG)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 5.0 qt [4.7 L]; AWD 6.0 qt [5.7 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12640445 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "8.2 qt [7.8 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LYX)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12696048 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LYX)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12696048 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LSD)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12696048 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "7.0 qt [6.6 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "1.5t",
+          "name": "1.5L Turbo (LSD)",
+          "trims": [],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "FWD 4.2 qt [4.0 L]; AWD 5.3 qt [5.0 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "GM 12706595 / ACDelco PF64",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "24 in [60 cm] (GM 84566977)",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "18 in [45.0 cm] (GM 84574892)",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in [30.0 cm] (GM 85118765)",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "GM 84390002 / ACDelco A3240C",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "GM 13508023 / ACDelco CF185",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "50/50 clean drinkable water + DEX-COOL coolant",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "6.4 qt [6.1 L]",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "100 lb-ft [140 N\u00b7m]",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
+              "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coverage: GM manuals read directly - 2018 and 2021 (official chevrolet.com PDFs), 2024 (GM manual part 85150510 B hosted copy); 2023 capacities cross-checked from manual text (coolant still 7.0 qt in 2023, 6.4 qt from 2024).",
+    "Engine availability: 1.5T all years (LYX to 2022, LSD 2023-24); 2.0T 2018-2020 only; 1.6 diesel 2018-2019 only (discontinued for 2020).",
+    "Oil capacity differs FWD vs AWD - both values kept in one field, neither chosen silently.",
+    "bulbLowBeam/HighBeam/Fog=null: manual directs to dealer for bulb types, no numbers printed in sections read. tireSizes/tirePressure=null: placard-referenced. batteryGroup=null: not stated in manuals read. oilCapacityWithoutFilter not stated = null.",
+    "Part-number changes verified: air filter 23279657/A3226C (2018) -> 84390002/A3240C (2021+); oil filter GM number changed 12640445 -> 12696048 -> 12706595 while ACDelco PF64 stayed; wiper inch figures rounded differently 2018 vs 2021+ (cm identical). 2019-2020/2022-2023 part numbers carried from nearest read manual - verify before publishing those years."
+  ]
+}

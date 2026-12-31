@@ -1,0 +1,2021 @@
+{
+  "model": "Chevrolet Silverado 1500",
+  "years": [
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.5 qt (11.8 L)",
+              "source": "Chevrolet Silverado Owner's Manual 2019 (GM 23400204 D) capacities",
+              "sourceUrl": "https://www.manua.ls/chevrolet/silverado-1500-2019/manual?p=430",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.1 qt (12.4 L); L84: 13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado Owner's Manual 2019 (GM 23400204 D) capacities",
+              "sourceUrl": "https://www.manua.ls/chevrolet/silverado-1500-2019/manual?p=430",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado Owner's Manual 2019 (GM 23400204 D) capacities",
+              "sourceUrl": "https://www.manua.ls/chevrolet/silverado-1500-2019/manual?p=430",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.4 qt (11.8 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.5 qt (12.8 L); L84: 13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-duramax",
+          "name": "3.0L Duramax Turbo-Diesel I6 (LM2 2020-22, LZ0 2023-24)",
+          "trims": "LT/RST/LTZ/High Country",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, dexosD (diesel supplement)",
+              "source": "GM 3.0L Duramax Diesel Supplement (2020/2021/2024) via GM manual cross-checks",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7.0 qt (6.6 L)",
+              "source": "GM 3.0L Duramax Diesel Supplement",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Approx. 20.2 qt (19.1 L) entire system per Duramax supplement summaries - VERIFY in supplement before publishing (charge-air circuit separate)",
+              "source": "GM Duramax supplement cross-check (secondary summaries of supplement)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.4 qt (11.8 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.5 qt (12.8 L); L84: 13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1; NOTE 2021-2024 L87 trucks remedied under GM recall 25V-274 switched to SAE 0W-40 dexosR - follow oil cap/manual insert",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63E (GM 12690385)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-duramax",
+          "name": "3.0L Duramax Turbo-Diesel I6 (LM2 2020-22, LZ0 2023-24)",
+          "trims": "LT/RST/LTZ/High Country",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, dexosD (diesel supplement)",
+              "source": "GM 3.0L Duramax Diesel Supplement (2020/2021/2024) via GM manual cross-checks",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7.0 qt (6.6 L)",
+              "source": "GM 3.0L Duramax Diesel Supplement",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Approx. 20.2 qt (19.1 L) entire system per Duramax supplement summaries - VERIFY in supplement before publishing (charge-air circuit separate)",
+              "source": "GM Duramax supplement cross-check (secondary summaries of supplement)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.4 qt (11.8 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.5 qt (12.8 L); L84: 13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1; NOTE 2021-2024 L87 trucks remedied under GM recall 25V-274 switched to SAE 0W-40 dexosR - follow oil cap/manual insert",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-duramax",
+          "name": "3.0L Duramax Turbo-Diesel I6 (LM2 2020-22, LZ0 2023-24)",
+          "trims": "LT/RST/LTZ/High Country",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, dexosD (diesel supplement)",
+              "source": "GM 3.0L Duramax Diesel Supplement (2020/2021/2024) via GM manual cross-checks",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7.0 qt (6.6 L)",
+              "source": "GM 3.0L Duramax Diesel Supplement",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Approx. 20.2 qt (19.1 L) entire system per Duramax supplement summaries - VERIFY in supplement before publishing (charge-air circuit separate)",
+              "source": "GM Duramax supplement cross-check (secondary summaries of supplement)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.4 qt (11.8 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.5 qt (12.8 L); L84: 13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1; NOTE 2021-2024 L87 trucks remedied under GM recall 25V-274 switched to SAE 0W-40 dexosR - follow oil cap/manual insert",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-duramax",
+          "name": "3.0L Duramax Turbo-Diesel I6 (LM2 2020-22, LZ0 2023-24)",
+          "trims": "LT/RST/LTZ/High Country",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, dexosD (diesel supplement)",
+              "source": "GM 3.0L Duramax Diesel Supplement (2020/2021/2024) via GM manual cross-checks",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7.0 qt (6.6 L)",
+              "source": "GM 3.0L Duramax Diesel Supplement",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Approx. 20.2 qt (19.1 L) entire system per Duramax supplement summaries - VERIFY in supplement before publishing (charge-air circuit separate)",
+              "source": "GM Duramax supplement cross-check (secondary summaries of supplement)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "2.7t",
+          "name": "2.7L Turbo I4 (L3B)",
+          "trims": "WT/Custom/LT/RST",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 full synthetic, dexos1 (0W-30 below -20F/-29C)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "12.4 qt (11.8 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP (8-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3",
+          "name": "5.3L EcoTec3 V8 (L82/L84)",
+          "trims": "LT/RST/LTZ/High Country/Trail Boss",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "L82: 13.5 qt (12.8 L); L84: 13.8 qt (13.1 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto; some early 5.3 with 6/8-speed use DEXRON-VI/HP per manual fluids table - check transmission)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2",
+          "name": "6.2L EcoTec3 V8 (L87)",
+          "trims": "LTZ/High Country/RST/ZR2",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 full synthetic, dexos1; NOTE 2021-2024 L87 trucks remedied under GM recall 25V-274 switched to SAE 0W-40 dexosR - follow oil cap/manual insert",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF63 (GM 12707246; PF63E earlier)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.3 qt (12.6 L)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.0-duramax",
+          "name": "3.0L Duramax Turbo-Diesel I6 (LM2 2020-22, LZ0 2023-24)",
+          "trims": "LT/RST/LTZ/High Country",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, dexosD (diesel supplement)",
+              "source": "GM 3.0L Duramax Diesel Supplement (2020/2021/2024) via GM manual cross-checks",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7.0 qt (6.6 L)",
+              "source": "GM 3.0L Duramax Diesel Supplement",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": {
+              "value": "ACDelco PF66 (GM 55495105; later GM 12727115)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Common factory: 255/70R17 (WT/LT), 265/70R17, 265/65R18 (LT/RST), LT275/65R18 (Trail Boss), 275/60R20 (Custom/LTZ/High Country), 275/50R22 (upper trims), LT275/70R18 (ZR2 2022+). Placard on centre pillar authoritative.",
+              "source": "GM Silverado specifications/brochure fitments cross-checked; owner's manual prints no tire-size chart",
+              "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "21.7 in (55 cm), GM 84578275",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": {
+              "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "ACDelco CF185 (GM 13508023)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "DEX-COOL, 50/50 with clean drinkable water",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Approx. 20.2 qt (19.1 L) entire system per Duramax supplement summaries - VERIFY in supplement before publishing (charge-air circuit separate)",
+              "source": "GM Duramax supplement cross-check (secondary summaries of supplement)",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 Nm)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON ULV (10-speed auto)",
+              "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coverage: 2021 manual fetched directly from chevrolet.com (pp.418-426 fluids/parts/capacities); 2019 capacities cross-checked (coolant differs 2019 vs 2020+); 2024 manual values cross-checked (oil/coolant/filter PF63). Duramax from GM diesel supplement summaries - coolant capacity flagged verify.",
+    "batteryGroup = null all: GM owner's manual does NOT state BCI group (48/94R/49 splits in retailer data not used). Do not publish group without GM parts catalog/VIN source.",
+    "bulbLowBeam/HighBeam/Fog = null all: GM manual Replacement Bulbs section gives no bulb numbers, directs to dealer; LED assemblies sealed. Retailer H11/9005/5202 not used as sole source.",
+    "oilCapacityWithoutFilter = null: manual lists only 'Engine Oil with Filter'. tirePressure = null: placard only, manual prints no PSI. wiperRear = null: pickup.",
+    "6.2L recall note: certain 2021-2024 L87 remedied under recall 25V-274 use 0W-40 - included in oilType for those years.",
+    "5.3 coolant split by RPO L82 vs L84 - both listed."
+  ]
+}

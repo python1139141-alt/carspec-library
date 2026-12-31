@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { vehicles, vehicleName, vehiclePath, SITE_URL } from "@/data/cars";
-import { batteryGroupsInData, batterySlug, batteryLabel, specStatus } from "@/lib/specs";
+import { batteryGroupsInData, batteryGroupsOf, batteryLabel, specStatus } from "@/lib/specs";
 import { Breadcrumbs, JsonLd, StatusBadge, breadcrumbJsonLd } from "@/components/ui";
 
 export function generateStaticParams() {
@@ -26,7 +26,7 @@ export default async function BatteryReversePage({ params }: { params: Promise<{
   const matches = vehicles
     .map((veh) => ({
       veh,
-      engines: veh.engines.filter((e) => batterySlug(e.specs.batteryGroup.value) === size),
+      engines: veh.engines.filter((e) => batteryGroupsOf(e.specs.batteryGroup.value).includes(size)),
     }))
     .filter((x) => x.engines.length > 0)
     .sort((a, b) => vehicleName(a.veh).localeCompare(vehicleName(b.veh)));

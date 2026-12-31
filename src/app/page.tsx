@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Droplets, CircleDot, CloudRainWind, BatteryCharging, Lightbulb,
@@ -10,6 +11,10 @@ import { guides } from "@/data/guides";
 import { Finder, SearchBox } from "@/components/finder";
 import { HeroAnim, Reveal } from "@/components/interactive";
 import { CarImage, SectionHeading, StatusBadge } from "@/components/ui";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const specIcons: Record<string, typeof Droplets> = {
   "oil-capacity": Droplets,
@@ -200,7 +205,7 @@ export default function HomePage() {
                 {[
                   { icon: FileSearch, title: "Manual first", text: "Figures are taken from the owner's manual or official maker data for that exact year and engine." },
                   { icon: CalendarCheck2, title: "Source and date", text: "Every spec group names its source and the date it was last checked, right under the table." },
-                  { icon: ShieldCheck, title: "No guessing", text: "Anything not yet checked says “Not verified yet”. Sample layout data is labelled “Sample data”, never dressed up as fact." },
+                  { icon: ShieldCheck, title: "No guessing", text: "Every number is checked against the owner's manual or official maker data. Anything the manual does not state says “Not verified yet” — never a guess dressed up as fact." },
                 ].map((item) => (
                   <li key={item.title} className="rounded-md border border-line bg-white p-5">
                     <item.icon size={24} strokeWidth={2} aria-hidden className="text-primary" />

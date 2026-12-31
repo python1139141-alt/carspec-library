@@ -127,9 +127,7 @@ export default async function VehiclePage({ params }: { params: Promise<{ make: 
                   <p>
                     {status === "verified"
                       ? <>Source: <span className="font-semibold text-ink">{source.source}</span> · Last checked {source.lastChecked}</>
-                      : status === "dummy"
-                        ? "Sample data for layout — not checked against a manual yet."
-                        : "Not verified against the manual yet."}
+                      : "Not stated in the manual or official maker data we checked."}
                   </p>
                   <Link
                     href={`${vehiclePath(veh)}${group.spec}/`}

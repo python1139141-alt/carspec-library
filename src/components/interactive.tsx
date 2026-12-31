@@ -81,7 +81,7 @@ export function EngineTabs({ tabs, caption }: { tabs: TabData[]; caption: string
   return (
     <div>
       {tabs.length > 1 && (
-        <div role="tablist" aria-label="Choose engine" onKeyDown={onKey} className="relative mb-0 flex gap-2 overflow-x-auto">
+        <div role="tablist" aria-label="Choose engine" onKeyDown={onKey} className="relative mb-0 flex flex-wrap gap-2">
           {tabs.map((t, i) => (
             <button
               key={t.id}
@@ -90,7 +90,7 @@ export function EngineTabs({ tabs, caption }: { tabs: TabData[]; caption: string
               aria-selected={i === active}
               tabIndex={i === active ? 0 : -1}
               onClick={() => select(i)}
-              className={`min-h-[48px] shrink-0 rounded-t-md border border-b-0 px-4 py-2.5 text-left transition active:scale-[0.98] ${
+              className={`min-h-[48px] max-w-full rounded-t-md border border-b-0 px-4 py-2.5 text-left transition active:scale-[0.98] ${
                 i === active
                   ? "border-line bg-white font-semibold text-ink shadow-[inset_0_3px_0_0_var(--color-accent)]"
                   : "border-transparent bg-surface font-medium text-muted hover:text-ink"
@@ -115,10 +115,7 @@ export function EngineTabs({ tabs, caption }: { tabs: TabData[]; caption: string
                   <span className={`tnum font-semibold ${row.value === "Not verified yet" ? "text-muted" : "text-ink"}`}>
                     {row.value}
                   </span>
-                  {row.status === "dummy" && (
-                    <span className="ml-2 rounded-full bg-surface-strong px-2 py-0.5 text-[11px] font-semibold text-muted">Sample data</span>
-                  )}
-                  {row.note && <span className="mt-1 block text-sm font-normal leading-relaxed text-muted">{row.note}</span>}
+                                    {row.note && <span className="mt-1 block text-sm font-normal leading-relaxed text-muted">{row.note}</span>}
                 </td>
               </tr>
             ))}

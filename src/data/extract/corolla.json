@@ -1,0 +1,1568 @@
+{
+  "model": "Toyota Corolla sedan (US market)",
+  "years": [
+    {
+      "year": 2019,
+      "engines": [
+        {
+          "id": "1.8l-2zr",
+          "name": "1.8L I4 (2ZR-FE/2ZR-FAE)",
+          "trims": [
+            "L",
+            "LE",
+            "LE Eco",
+            "XLE",
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20, ILSAC GF-5",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Type A (L): 195/65R15 91S; Type B (LE/XLE): P205/55R16 89H; Type C (SE/XSE): P215/45R17 87W; spare T135/80R16",
+              "source": "2019 Toyota Corolla Owner's Manual, tires/wheels p.546",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2019-owners-manual-in-english/?srch=torque",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 35/35 psi; P205/55R16: 32/32 psi; P215/45R17: 32/32 psi (front/rear, cold); spare 60 psi",
+              "source": "2019 Toyota Corolla Owner's Manual, tires/wheels p.546",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2019-owners-manual-in-english/?srch=torque",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped; SE/XSE)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "5.8 qt (5.5 L)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2019 Toyota Corolla Owner's Manual, tires/wheels p.546",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2019-owners-manual-in-english/?srch=torque",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 7.9 qt (7.5 L) reference capacity; 6-speed manual: GL-4 75W gear oil, 2.5 qt (2.4 L)",
+              "source": "2019 Toyota Corolla Owner's Manual, Specifications pp.540-547",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-2019/manual?p=540",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "1.8l-2zr-fae",
+          "name": "1.8L I4 (2ZR-FAE)",
+          "trims": [
+            "L",
+            "LE",
+            "XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 (ILSAC GF-5 early years, GF-6A by 2022; 5W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "L: 195/65R15 91S; LE/XLE: 205/55R16 91H",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi; 205/55R16: 35/33 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "CVT: 6.1 qt (5.8 L); manual: 5.9 qt (5.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 7.9 qt (7.5 L) reference capacity; 6-speed manual (where offered): GL-4 75W, 2.5 qt (2.4 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022; 0W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.9 qt (4.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE/XSE (incl. Apex/Nightshade where offered): 225/40R18 88V/W",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Type A reservoir: CVT 6.6 qt (6.2 L) / manual 6.2 qt (5.9 L); Type B reservoir: CVT 6.8 qt (6.4 L) / manual 6.4 qt (6.1 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity; 6-speed manual (SE, where offered): GL-4 75W, 1.6 qt (1.5 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE: 195/65R15 91S",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi (front/rear, cold)",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.7 qt (5.4 L); power control unit: 1.5 qt (1.4 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 3.8 qt (3.6 L) reference capacity",
+              "source": "2021 Toyota Corolla Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2021-owners-manual-in-english/?srch=battery+capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "1.8l-2zr-fae",
+          "name": "1.8L I4 (2ZR-FAE)",
+          "trims": [
+            "L",
+            "LE",
+            "XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 (ILSAC GF-5 early years, GF-6A by 2022; 5W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "L: 195/65R15 91S; LE/XLE: 205/55R16 91H",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi; 205/55R16: 35/33 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "CVT: 6.1 qt (5.8 L); manual: 5.9 qt (5.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 7.9 qt (7.5 L) reference capacity; 6-speed manual (where offered): GL-4 75W, 2.5 qt (2.4 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "SE",
+            "XSE",
+            "SE Apex Edition",
+            "XSE Apex Edition"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022; 0W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.9 qt (4.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE/XSE (incl. Apex/Nightshade where offered): 225/40R18 88V/W",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Type A reservoir: CVT 6.6 qt (6.2 L) / manual 6.2 qt (5.9 L); Type B reservoir: CVT 6.8 qt (6.4 L) / manual 6.4 qt (6.1 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity; 6-speed manual (SE, where offered): GL-4 75W, 1.6 qt (1.5 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE: 195/65R15 91S",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi (front/rear, cold)",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.7 qt (5.4 L); power control unit: 1.5 qt (1.4 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 3.8 qt (3.6 L) reference capacity",
+              "source": "2021 Toyota Corolla Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2021-owners-manual-in-english/?srch=battery+capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "1.8l-2zr-fae",
+          "name": "1.8L I4 (2ZR-FAE)",
+          "trims": [
+            "L",
+            "LE",
+            "XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 (ILSAC GF-5 early years, GF-6A by 2022; 5W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "L: 195/65R15 91S; LE/XLE: 205/55R16 91H",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi; 205/55R16: 35/33 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "CVT: 6.1 qt (5.8 L); manual: 5.9 qt (5.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 7.9 qt (7.5 L) reference capacity; 6-speed manual (where offered): GL-4 75W, 2.5 qt (2.4 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "SE",
+            "XSE",
+            "SE Apex Edition",
+            "XSE Apex Edition",
+            "Nightshade Edition"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022; 0W-20 one-time fallback only)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.9 qt (4.6 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "SE/XSE (incl. Apex/Nightshade where offered): 225/40R18 88V/W",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Type A reservoir: CVT 6.6 qt (6.2 L) / manual 6.2 qt (5.9 L); Type B reservoir: CVT 6.8 qt (6.4 L) / manual 6.4 qt (6.1 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "CVT: Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity; 6-speed manual (SE, where offered): GL-4 75W, 1.6 qt (1.5 L)",
+              "source": "2020 Toyota Corolla Owner's Manual, Specifications pp.526-533",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2020-owners-manual-in-english/3/?srch=recommended",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16 (API SN/RC early years, ILSAC GF-6B by 2022)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE: 195/65R15 91S",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 38/36 psi (front/rear, cold)",
+              "source": "2022 Corolla tire sizes/pressures by trim, compiled from owner's manual (cross-checked with tirepressure.org)",
+              "sourceUrl": "https://tirediff.com/vehicles/toyota-corolla/2022",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.7 qt (5.4 L); power control unit: 1.5 qt (1.4 L)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2020 Toyota Corolla Hybrid Owner's Manual, Specifications p.498",
+              "sourceUrl": "https://www.manua.ls/toyota/corolla-hybrid-2020/manual?p=498",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine ATF WS, 3.8 qt (3.6 L) reference capacity",
+              "source": "2021 Toyota Corolla Hybrid Owner's Manual, Specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2021-owners-manual-in-english/?srch=battery+capacity",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XSE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "Early 2023 production: SAE 0W-16 ILSAC GF-6B; from April 2023 production (sedan): SAE 0W-8 JASO GLV-1 (0W-16 one-time fallback only)",
+              "source": "Toyota Corolla oil type/capacity by year, citing owner's manuals incl. April 2023 production change (dealer guide cross-check)",
+              "sourceUrl": "https://www.galetoyota.com/guides/toyota-corolla-oil-type/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.9 qt (4.6 L)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.5 qt (4.3 L)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE: 205/55R16 91H; SE/XSE: 225/40R18 88V/W (manual also lists 195/65R15 91S Type A)",
+              "source": "2023 Corolla tire sizes by trim from Toyota specification sheet (cross-checked with owner's manual pressures)",
+              "sourceUrl": "https://garagegauge.com/tires/2023-toyota-corolla/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "195/65R15: 33/30 psi; 205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "6.8 qt (6.4 L)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE/XLE: 205/55R16 91H; Hybrid SE/Nightshade (where offered): 225/40R18",
+              "source": "2023 Corolla tire sizes by trim from Toyota specification sheet (cross-checked with owner's manual pressures)",
+              "sourceUrl": "https://garagegauge.com/tires/2023-toyota-corolla/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.9 qt (5.6 L); power control unit: 1.6 qt (1.5 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine e-Transaxle Fluid TE, 3.1 qt (3.0 L) reference capacity; AWD rear differential: e-Transaxle Fluid TE, 1.3 qt (1.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, hybrid transmission fluid p.424",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-hybrid-2023-owners-manual/43",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XSE",
+            "Nightshade"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-8, JASO GLV-1 (0W-16 one-time fallback only)",
+              "source": "Toyota Corolla oil type/capacity by year, citing owner's manuals incl. April 2023 production change (dealer guide cross-check)",
+              "sourceUrl": "https://www.galetoyota.com/guides/toyota-corolla-oil-type/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE: 205/55R16 91H; SE/XSE/Nightshade/FX (where offered): 225/40R18",
+              "source": "2024 Corolla tire sizes by trim (Toyota pressroom wheel sizes cross-checked)",
+              "sourceUrl": "https://tirecompared.com/vehicle/toyota/corolla/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "6.8 qt (6.4 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE",
+            "Hybrid Nightshade"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE/XLE: 205/55R16 91H; Hybrid SE/Nightshade (where offered): 225/40R18",
+              "source": "2023 Corolla tire sizes by trim from Toyota specification sheet (cross-checked with owner's manual pressures)",
+              "sourceUrl": "https://garagegauge.com/tires/2023-toyota-corolla/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.9 qt (5.6 L); power control unit: 1.6 qt (1.5 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine e-Transaxle Fluid TE, 3.1 qt (3.0 L) reference capacity; AWD rear differential: e-Transaxle Fluid TE, 1.3 qt (1.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, hybrid transmission fluid p.424",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-hybrid-2023-owners-manual/43",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "engines": [
+        {
+          "id": "2.0l-m20a",
+          "name": "2.0L I4 Dynamic Force (M20A-FKS)",
+          "trims": [
+            "LE",
+            "SE",
+            "XSE",
+            "FX"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-8, JASO GLV-1 (0W-16 one-time fallback only)",
+              "source": "Toyota Corolla oil type/capacity by year, citing owner's manuals incl. April 2023 production change (dealer guide cross-check)",
+              "sourceUrl": "https://www.galetoyota.com/guides/toyota-corolla-oil-type/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "LE: 205/55R16 91H; SE/XSE/Nightshade/FX (where offered): 225/40R18",
+              "source": "2024 Corolla tire sizes by trim (Toyota pressroom wheel sizes cross-checked)",
+              "sourceUrl": "https://tirecompared.com/vehicle/toyota/corolla/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "6.8 qt (6.4 L)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine CVT Fluid FE, 9.0 qt (8.5 L) reference capacity",
+              "source": "2024 Toyota Corolla Owner's Manual, Specifications p.388 (manual summary)",
+              "sourceUrl": "https://www.autouserguide.com/toyota/2024-toyota-corolla-specifications-guidelines/",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "1.8-hybrid",
+          "name": "1.8L hybrid I4 (2ZR-FXE)",
+          "trims": [
+            "Hybrid LE",
+            "Hybrid SE",
+            "Hybrid XLE"
+          ],
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-16, ILSAC GF-6B",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "4.4 qt (4.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": {
+              "value": "4.1 qt (3.9 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "oilFilter": {
+              "value": "90915-YZZN1 (Toyota genuine spin-on canister; confirm by VIN)",
+              "source": "Toyota official parts store (autoparts.toyota.com), 2024 Corolla exact-fit oil filter 90915-YZZN1",
+              "sourceUrl": "https://autoparts.toyota.com/products/category/popular-best-seller?model_year=2024&series_name=corolla",
+              "lastChecked": "2026-12-31"
+            },
+            "tireSizes": {
+              "value": "Hybrid LE/XLE: 205/55R16 91H; Hybrid SE/Nightshade (where offered): 225/40R18",
+              "source": "2023 Corolla tire sizes by trim from Toyota specification sheet (cross-checked with owner's manual pressures)",
+              "sourceUrl": "https://garagegauge.com/tires/2023-toyota-corolla/",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "205/55R16: 35/33 psi; 225/40R18: 33/30 psi (front/rear, cold)",
+              "source": "2023 Toyota Corolla Owner's Manual, Specifications/tires",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-2023-owners-manual/8/?srch=tire",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED (no replaceable bulb listed in manual bulb table)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED (where equipped)",
+              "source": "2020 Toyota Corolla Owner's Manual, light bulbs/specifications",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-2020-owners-manual-in-english/17/?srch=light",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Toyota Super Long Life Coolant (or equivalent ethylene-glycol HOAT)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "Engine: 5.9 qt (5.6 L); power control unit: 1.6 qt (1.5 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "76 ft-lbf (103 N-m)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, Specifications pp.422-424",
+              "sourceUrl": "https://www.carmanualsonline.info/toyota-corolla-hybrid-2023-owners-manual/7/?srch=engine",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Toyota Genuine e-Transaxle Fluid TE, 3.1 qt (3.0 L) reference capacity; AWD rear differential: e-Transaxle Fluid TE, 1.3 qt (1.2 L)",
+              "source": "2023 Toyota Corolla Hybrid Owner's Manual, hybrid transmission fluid p.424",
+              "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-corolla-hybrid-2023-owners-manual/43",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Coverage: owner's manuals checked - 2019 sedan (11th gen, 1.8L only), 2020 gas + hybrid, 2021 hybrid, 2023 gas + hybrid, 2024 gas (p.388 summary of manual); 2025 values carried from 2023-24 manuals where the 2025 manual summary agreed (oil 0W-8, 4.4/4.1 qt). 1.8L gas and manual gearbox dropped after 2022; 2023-25 gas is 2.0L only.",
+    "CRITICAL mid-year change: 2023 2.0L oil changed from 0W-16 ILSAC GF-6B to SAE 0W-8 JASO GLV-1 from April 2023 production (sedan; hatchback March 2023), capacity still 4.9/4.5 qt through 2023, then 4.4/4.1 qt for 2024-25. Publish the production-date split, not a single 2023 value.",
+    "Hybrid oil: US owner's manuals (2020, 2021, 2022, 2023) specify 0W-16; many secondary websites say 0W-20 - manual used, conflict noted. Hybrid transmission fluid changed from ATF WS (2020-22, 3.8 qt) to e-Transaxle Fluid TE (2023+, 3.1 qt) per US manuals; some non-US sources mix the two.",
+    "Null fields: wiperDriver/wiperPassenger/wiperRear, batteryGroup, airFilter, cabinFilter are null for every year - Toyota owner's manuals do not print wiper lengths, battery group or filter part numbers, and listings conflict (sedan wipers commonly listed 28/14 in with no rear wiper, but some dealer pages wrongly add a rear blade; battery listed as both Group 35 and 51R; official Toyota store lists several cabin filter numbers for 2024 Corolla - 87139-YZZ93/0R030/YZZ83/58010/0E040 - with trim/engine split unverified, air filter 17801-YZZ16 seen for 2024 only). Retailer fitment was not used as sole source.",
+    "oilFilter is null for 2019: cartridge element 04152-YZZA6 is claimed by secondary sources for the 2019 1.8L, while other catalogs list spin-on 90915-YZZN1 for 2017+ Corolla; no official Toyota exact-fit page for 2019 was verified, so neither was encoded. 2020-25 uses 90915-YZZN1 per Toyota's official parts store exact-fit listing for 2024 Corolla.",
+    "Bulbs: manual bulb tables list only replaceable bulbs and state bulbs not listed are LED; headlight and fog are therefore recorded as LED (fog where equipped). Low-quality pages claiming H11/H16 halogen were rejected as conflicting with the manual.",
+    "Tire trim mapping: manuals list tire Types/sizes and pressures; trim-to-size mapping was cross-checked against Toyota specification sheets/pressroom wheel sizes via secondary compilations (cited per field). 2025 FX trim and 2024 Hybrid Nightshade are per secondary listings - re-verify against Toyota's official 2025 trim sheet before publishing. 195/65R15 pressure changed from 38/36 psi (2020-22) to 33/30 psi (2023 manual Type A).",
+    "Hatchback note (not encoded as sedan years): 2019-25 Corolla Hatchback is 2.0L M20A-FKS only; 2019 hatchback manual: oil 0W-16, 4.9 qt with filter / 4.5 qt without, tires 205/55R16 (35/33 psi) and 225/40R18 (33/30 psi), lug torque 76 ft-lbf, rear wiper fitted (12 in per retailer listings, unverified from manual). Hatchback oil follows the same 0W-16 to 0W-8 change from March 2023 production. Source: https://www.manua.ls/toyota/corolla-hatchback-2019/manual?p=504",
+    "US-market manuals only; European-market Corolla manuals (different engines/oils) were excluded."
+  ]
+}
