@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-surface: #f4f7fa;
+  --color-surface-strong: #e9eff5;
+  --color-ink: #14202b;
+  --color-muted: #526475;
+  --color-primary: #0b5fa5;
+  --color-primary-dark: #084a82;
+  --color-primary-soft: #e6f0f8;
+  --color-accent: #f59e0b;
+  --color-accent-dark: #b45309;
+  --color-line: #dce5ec;
+  --color-success: #15803d;
+  --color-error: #b91c1c;
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.tnum { font-variant-numeric: tabular-nums; }
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+::selection { background: var(--color-primary-soft); }
+.spec-table th, .spec-table td { font-variant-numeric: tabular-nums; }
