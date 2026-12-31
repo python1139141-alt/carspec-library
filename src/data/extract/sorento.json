@@ -1,0 +1,948 @@
+{
+ "model": "sorento",
+ "years": [
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L Smartstream GDi 4-cylinder",
+     "trims": "LX/S/EX gas",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.72 qt (9.2 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.5-turbo",
+     "name": "2.5L Smartstream T-GDi turbo 4-cylinder",
+     "trims": "Turbo trims",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "8.88 qt (8.4 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "1.6-hybrid",
+     "name": "1.6L Smartstream T-GDi Hybrid",
+     "trims": "HEV",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5.07 US qt (4.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/55R19 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "Engine 8.35 qt (7.9 L) · inverter HEV 2.01 qt (1.9 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L Smartstream GDi 4-cylinder",
+     "trims": "LX/S/EX gas",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.72 qt (9.2 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.5-turbo",
+     "name": "2.5L Smartstream T-GDi turbo 4-cylinder",
+     "trims": "Turbo trims",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "8.88 qt (8.4 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "1.6-hybrid",
+     "name": "1.6L Smartstream T-GDi Hybrid / Plug-in Hybrid",
+     "trims": "HEV/PHEV",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5.07 US qt (4.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/55R19 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "Engine 8.35 qt (7.9 L) · inverter HEV 2.01 qt (1.9 L), PHEV 7.19 qt (6.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L Smartstream GDi 4-cylinder",
+     "trims": "LX/S/EX gas",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.72 qt (9.2 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.5-turbo",
+     "name": "2.5L Smartstream T-GDi turbo 4-cylinder",
+     "trims": "Turbo trims",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "8.88 qt (8.4 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "1.6-hybrid",
+     "name": "1.6L Smartstream T-GDi Hybrid / Plug-in Hybrid",
+     "trims": "HEV/PHEV",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5.07 US qt (4.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/55R19 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "Engine 8.35 qt (7.9 L) · inverter HEV 2.01 qt (1.9 L), PHEV 7.19 qt (6.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L Smartstream GDi 4-cylinder",
+     "trims": "LX/S/EX gas",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.72 qt (9.2 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.5-turbo",
+     "name": "2.5L Smartstream T-GDi turbo 4-cylinder",
+     "trims": "Turbo trims",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "8.88 qt (8.4 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "1.6-hybrid",
+     "name": "1.6L Smartstream T-GDi Hybrid / Plug-in Hybrid",
+     "trims": "HEV/PHEV",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5.07 US qt (4.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/55R19 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "Engine 8.35 qt (7.9 L) · inverter HEV 2.01 qt (1.9 L), PHEV 7.19 qt (6.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L Smartstream GDi 4-cylinder",
+     "trims": "LX/S/EX gas",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.72 qt (9.2 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.5-turbo",
+     "name": "2.5L Smartstream T-GDi turbo 4-cylinder",
+     "trims": "Turbo trims",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.13 US qt (5.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/60R18 · 255/45R20 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator (phosphate-based in 2023+ tables)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "8.88 qt (8.4 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "1.6-hybrid",
+     "name": "1.6L Smartstream T-GDi Hybrid / Plug-in Hybrid",
+     "trims": "HEV/PHEV",
+     "specs": {
+      "oilType": {
+       "value": "Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5.07 US qt (4.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "235/65R17 · 235/55R19 · spare T135/90D17",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi (240 kPa) front & rear · spare 60 psi",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "Ethylene glycol base for aluminum radiator",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "Engine 8.35 qt (7.9 L) · inverter HEV 2.01 qt (1.9 L), PHEV 7.19 qt (6.8 L)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "79–94 lbf·ft (107–127 N·m)",
+       "source": "Kia Sorento Owner's Manual, Recommended lubricants and capacities",
+       "sourceUrl": "https://ownersmanuals2.com/kia/sorento-2021-owners-manual-86286/page-682",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Wiper/battery group not printed in manual — null."
+ ]
+}

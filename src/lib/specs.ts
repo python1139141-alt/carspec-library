@@ -478,7 +478,7 @@ function engineSnippet(engine: Engine, slug: SpecSlug): string | null {
   const s = engine.specs;
   switch (slug) {
     case "oil-capacity": {
-      const grade = verified(s.oilType) ? s.oilType.value.match(/\b(\dW-\d{2})\b/)?.[1] : undefined;
+      const grade = verified(s.oilType) ? s.oilType.value.match(/\b(\d{1,2}W-\d{2})\b/)?.[1] : undefined;
       const qtValues = verified(s.oilCapacityWithFilter)
         ? [...new Set(
             [...s.oilCapacityWithFilter.value.matchAll(/(\d+(?:\.\d+)?(?:-\d+\/\d+)?)\s*(?:US\s*)?qt\b/gi)]

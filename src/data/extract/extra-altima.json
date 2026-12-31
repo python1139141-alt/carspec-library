@@ -1,1028 +1,1523 @@
 {
-  "model": "Nissan Altima (L34, US market)",
-  "years": [
+ "model": "Nissan Altima (L34, US market)",
+ "years": [
+  {
+   "year": 2019,
+   "engines": [
     {
-      "year": 2019,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
     },
     {
-      "year": 2020,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2021,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2022,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SP / ILSAC GF-6 (manual recommendation)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SP / ILSAC GF-6 (manual recommendation)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2023,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SP / ILSAC GF-6 (manual recommendation)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2024,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SP / ILSAC GF-6A (manual recommendation)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-3/8 qt (5.1 L)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/8 qt (4.8 L)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-KR20DDET",
-          "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
-          "trims": "SR VC-Turbo / Platinum (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.7 L)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "4-7/8 qt (4.6 L)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/8 gal (8.2 L) with reservoir",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2025,
-      "engines": [
-        {
-          "id": "2.5L-PR25DD",
-          "name": "2.5L 4-cylinder gas (PR25DD)",
-          "trims": "S / SV / SL / SR (US, by year)",
-          "specs": {
-            "oilType": {
-              "value": "0W-20, API SP / ILSAC GF-6A (manual recommendation)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5-1/2 qt (5.2 L)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "5-1/4 qt (5.0 L)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED headlight (dealer replacement per manual)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "2-1/4 gal (8.3 L) with reservoir",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "83 ft-lb (113 N·m)",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Genuine Nissan CVT Fluid NS-3 only",
-              "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
-              "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2019 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
     }
-  ]
+   ]
+  },
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2020 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2020/2020-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2021 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2021/2021-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SP / ILSAC GF-6 (manual recommendation)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SP / ILSAC GF-6 (manual recommendation)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "LED fog lamp if equipped (dealer replacement)",
+       "source": "Nissan manual light tables summary",
+       "sourceUrl": "https://nissancheckenginelight.com/nissan-altima-headlight-bulb/",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2022 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2022/2022-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SP / ILSAC GF-6 (manual recommendation)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2023 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SP / ILSAC GF-6A (manual recommendation)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-3/8 qt (5.1 L)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/8 qt (4.8 L)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-KR20DDET",
+     "name": "2.0L VC-Turbo 4-cylinder gas (KR20DDET)",
+     "trims": "SR VC-Turbo / Platinum (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "5W-30 Ester, API SN / ILSAC GF-5 (manual recommendation)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.7 L)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "4-7/8 qt (4.6 L)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F1E (2.0 turbo)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Nissan 16546-6CB0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/8 gal (8.2 L) with reservoir",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2024 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2024/2024-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "engines": [
+    {
+     "id": "2.5L-PR25DD",
+     "name": "2.5L 4-cylinder gas (PR25DD)",
+     "trims": "S / SV / SL / SR (US, by year)",
+     "specs": {
+      "oilType": {
+       "value": "0W-20, API SP / ILSAC GF-6A (manual recommendation)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5-1/2 qt (5.2 L)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "5-1/4 qt (5.0 L)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Nissan 15208-65F0E (2.5L)",
+       "source": "Nissan parts catalog summaries (engine split)",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "215/60R16 · 215/55R17 · 235/40R19 (by trim/wheel) — confirm on door placard; manual gives no PSI table, use door placard",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "26 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Nissan Altima body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 (LN2) EFB — confirm label",
+       "source": "Interstate MTX-47/H5-EFB application summaries",
+       "sourceUrl": "https://carspecslookup.com/battery/nissan/altima/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED headlight (dealer replacement per manual)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Nissan 16546-6CA0A",
+       "source": "Nissan parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/nissan-altima-2019-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Nissan H7277-6CA1J CN95 (supersedes 27277-6CA0A)",
+       "source": "Nissan USA official parts store supersession",
+       "sourceUrl": "https://parts.nissanusa.com/p/Nissan_2023_Sentra/Air-Filter-Kit-Air-Conditioner-NISSAN-CN95-Cabin-Air-Filter/97517691/H7277-6CA1JNW.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "2-1/4 gal (8.3 L) with reservoir",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "83 ft-lb (113 N·m)",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Genuine Nissan CVT Fluid NS-3 only",
+       "source": "Nissan 2025 Altima Owner's Manual (official Nissan USA PDF), Technical and consumer information / Specifications",
+       "sourceUrl": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2025/2025-nissan-altima-owner-manual.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

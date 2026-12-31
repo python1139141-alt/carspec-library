@@ -138,3 +138,13 @@ Guide article photos: credit and licence are stored per article in `src/data/gui
 - Tire Size Comparison Chart (`public/images/guides/tire-size-comparison-chart.jpg`): Massimilianogalardi, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Stack_of_tires.jpg (original 3648×2736 px; centre-cropped to 16:9, resized to 1280×720 px, 175 KB JPEG; no other changes).
 - What Type of Coolant Does My Car Need? (`public/images/guides/what-type-of-coolant-does-my-car-need.jpg`): Just a Man, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Bardahl_Tir_Refrigerante.jpg (original 4080×3060 px; centre-cropped to 16:9, resized to 1280×720 px, 186 KB JPEG; no other changes).
 - Battery Group Dimensions (`public/images/guides/battery-group-dimensions.jpg`): Rombat france, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg (original 922×775 px; centre-cropped to 16:9, resized to 1280×720 px, 111 KB JPEG; no other changes).
+
+## Diesel + new models (added 2026-12-31, rounds 1-2)
+
+- Ram 2500: The Wikipeadian guy, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:New_2020_Ram_2500.jpg
+- Ford Super Duty: Bull-Doser, public domain — https://commons.wikimedia.org/wiki/File:%2720-%2722_Ford_F-250_Super_Duty_Crew.jpg
+- Chevrolet Silverado HD: Bull-Doser, public domain — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Silverado_2500HD_au_SIAM_2023.JPG
+- Hyundai Tucson: Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4)_IMG_3677.jpg
+- Kia Sorento: © M 93, CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Kia_Sorento_2.2_CRDi_DCT_AWD_Platinum_(IV,_Facelift)_%E2%80%93_f_14102025.jpg
+- Subaru Outback: Mr.choppers, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:2023_Subaru_Outback_Limited_in_Magnetite_Gray_Metallic,_front_left.jpg
+- GMC Sierra 1500: deathpallie325, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_GMC_Sierra_front_view.jpg

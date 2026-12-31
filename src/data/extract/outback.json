@@ -1,0 +1,830 @@
+{
+ "model": "outback",
+ "years": [
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT / Wilderness",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT / Wilderness",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT / Wilderness",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "engines": [
+    {
+     "id": "2.5",
+     "name": "2.5L FB25D flat-4",
+     "trims": "Standard trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.4 US qt (4.2 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.5 qt (9.0 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "2.4-turbo",
+     "name": "2.4L FA24F turbo flat-4",
+     "trims": "XT / Wilderness",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 synthetic (required)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.8 US qt (4.5 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": {
+       "value": "225/65R17 102H · 225/60R18 100H · Wilderness 225/65R17 102T all-terrain · spare T155/80D17",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "35 psi front / 33 psi rear (standard models) · spare 60 psi · Wilderness: check door-pillar label",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": null,
+      "batteryGroup": {
+       "value": "Type LN2 (manual prints type, not BCI group — match label)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "SUBARU Super Coolant",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "9.2 qt (8.7 L)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "88.5 lbf·ft (120 N·m)",
+       "source": "Subaru Outback Owner's Manual, Specifications",
+       "sourceUrl": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617/p533",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Third-party 5.1/5.4 qt figures are 2015-2019/total fill — manual change capacity used. Wiper null."
+ ]
+}

@@ -35,6 +35,13 @@ import wranglerExtract from "./extract/extra-wrangler.json";
 import olderSilveradoExtract from "./extract/older-silverado.json";
 import olderEquinoxExtract from "./extract/older-equinox.json";
 import olderRamExtract from "./extract/older-ram-1500.json";
+import ram2500Extract from "./extract/ram-2500.json";
+import superDutyExtract from "./extract/super-duty.json";
+import silveradoHdExtract from "./extract/silverado-hd.json";
+import tucsonExtract from "./extract/tucson.json";
+import sorentoExtract from "./extract/sorento.json";
+import outbackExtract from "./extract/outback.json";
+import sierraExtract from "./extract/sierra-1500.json";
 
 export type SpecStatus = "verified" | "unverified";
 
@@ -115,6 +122,10 @@ export const makes: Make[] = [
   { id: "nissan", name: "Nissan", slug: "nissan", country: "Japan" },
   { id: "tesla", name: "Tesla", slug: "tesla", country: "USA" },
   { id: "jeep", name: "Jeep", slug: "jeep", country: "USA" },
+  { id: "hyundai", name: "Hyundai", slug: "hyundai", country: "South Korea" },
+  { id: "kia", name: "Kia", slug: "kia", country: "South Korea" },
+  { id: "subaru", name: "Subaru", slug: "subaru", country: "Japan" },
+  { id: "gmc", name: "GMC", slug: "gmc", country: "USA" },
 ];
 
 export const models: Model[] = [
@@ -253,6 +264,69 @@ export const models: Model[] = [
     rivals: ["tacoma"],
     blurb: "Jeep's off-road SUV with a turbo four, a V6 and a diesel in these years — three very different oil grades and capacities under one nameplate.",
   },
+  {
+    id: "ram-2500", makeId: "ram", name: "2500", slug: "2500",
+    generation: "5th gen heavy duty (2019– )", yearsLabel: "2019–2024 in this library",
+    bodyType: "Heavy-duty pickup", image: "/images/ram-2500.jpg",
+    imageAlt: "Ram 2500 heavy-duty pickup truck", imageIsDummy: false,
+    photoCredit: { author: "The Wikipeadian guy", commonsUrl: "https://commons.wikimedia.org/wiki/File:New_2020_Ram_2500.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["super-duty", "silverado-hd"],
+    blurb: "Ram's heavy-duty pickup with the 6.7L Cummins diesel — 12 quarts of 10W-30 CK-4, and never 15W-40 on 2019 and newer trucks.",
+  },
+  {
+    id: "super-duty", makeId: "ford", name: "Super Duty", slug: "super-duty",
+    generation: "F-250/F-350 diesel (1999– )", yearsLabel: "1999–2007 & 2017–2024 in this library",
+    bodyType: "Heavy-duty pickup", image: "/images/ford-super-duty.jpg",
+    imageAlt: "Ford F-250 Super Duty pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Bull-Doser", commonsUrl: "https://commons.wikimedia.org/wiki/File:%2720-%2722_Ford_F-250_Super_Duty_Crew.jpg", licence: "Public domain", licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/" },
+    rivals: ["ram-2500", "silverado-hd"],
+    blurb: "Ford's heavy-duty line. The 7.3 and 6.0 Power Strokes take 15 quarts, the 6.7 took 13 until 2022 and 15 from 2023 — year decides the fill.",
+  },
+  {
+    id: "silverado-hd", makeId: "chevrolet", name: "Silverado HD", slug: "silverado-hd",
+    generation: "2500HD/3500HD Duramax L5P (2017– )", yearsLabel: "2017–2024 in this library",
+    bodyType: "Heavy-duty pickup", image: "/images/chevrolet-silverado-hd.jpg",
+    imageAlt: "Chevrolet Silverado 2500HD pickup truck", imageIsDummy: false,
+    photoCredit: { author: "Bull-Doser", commonsUrl: "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Silverado_2500HD_au_SIAM_2023.JPG", licence: "Public domain", licenceUrl: "https://creativecommons.org/publicdomain/mark/1.0/" },
+    rivals: ["super-duty", "ram-2500"],
+    blurb: "Chevrolet's heavy-duty pickup with the 6.6L Duramax — 10 quarts of 15W-40 CJ-4/CK-4, not dexos gasoline oil.",
+  },
+  {
+    id: "tucson", makeId: "hyundai", name: "Tucson", slug: "tucson",
+    generation: "NX4 (2022– )", yearsLabel: "2022–2025 in this library",
+    bodyType: "Compact SUV", image: "/images/hyundai-tucson.jpg",
+    imageAlt: "Hyundai Tucson compact SUV", imageIsDummy: false,
+    photoCredit: { author: "Alexander Migl", commonsUrl: "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4)_IMG_3677.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["rav4", "cr-v", "rogue"],
+    blurb: "Hyundai's compact SUV. The 2.5 gas engine takes over 6 quarts of 0W-20; the hybrid and plug-in hybrid take less.",
+  },
+  {
+    id: "sorento", makeId: "kia", name: "Sorento", slug: "sorento",
+    generation: "MQ4 (2021– )", yearsLabel: "2021–2025 in this library",
+    bodyType: "Midsize SUV", image: "/images/kia-sorento.jpg",
+    imageAlt: "Kia Sorento SUV", imageIsDummy: false,
+    photoCredit: { author: "© M 93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Kia_Sorento_2.2_CRDi_DCT_AWD_Platinum_(IV,_Facelift)_%E2%80%93_f_14102025.jpg", licence: "CC BY-SA 3.0 de", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
+    rivals: ["tucson", "outback"],
+    blurb: "Kia's three-row SUV. Watch the turbo: it alone calls for 0W-30 while the other Sorento engines use 0W-20.",
+  },
+  {
+    id: "outback", makeId: "subaru", name: "Outback", slug: "outback",
+    generation: "6th generation (2020–2025)", yearsLabel: "2020–2025 in this library",
+    bodyType: "Wagon SUV", image: "/images/subaru-outback.jpg",
+    imageAlt: "Subaru Outback wagon SUV", imageIsDummy: false,
+    photoCredit: { author: "Mr.choppers", commonsUrl: "https://commons.wikimedia.org/wiki/File:2023_Subaru_Outback_Limited_in_Magnetite_Gray_Metallic,_front_left.jpg", licence: "CC BY-SA 3.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0" },
+    rivals: ["rav4", "cr-v"],
+    blurb: "Subaru's wagon SUV. Manual oil change capacities are 4.4 and 4.8 quarts — the 5.1/5.4 figures online belong to the older car.",
+  },
+  {
+    id: "sierra-1500", makeId: "gmc", name: "Sierra 1500", slug: "sierra-1500",
+    generation: "T1XX (2019– )", yearsLabel: "2019–2024 in this library",
+    bodyType: "Full-size pickup", image: "/images/gmc-sierra.jpg",
+    imageAlt: "GMC Sierra 1500 pickup truck", imageIsDummy: false,
+    photoCredit: { author: "deathpallie325", commonsUrl: "https://commons.wikimedia.org/wiki/File:2023_GMC_Sierra_front_view.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["silverado", "f-150", "ram-1500"],
+    blurb: "GMC's full-size pickup, Silverado's twin — including the 3.0L Duramax diesel that takes 7 quarts of 0W-20 dexosD.",
+  },
 ];
 
 /* ---- extract loading ---------------------------------------------------- */
@@ -298,6 +372,13 @@ const extracts: Record<string, Extract> = {
   accord: accordExtract as Extract,
   "model-y": modelYExtract as Extract,
   wrangler: wranglerExtract as Extract,
+  "ram-2500": ram2500Extract as Extract,
+  "super-duty": superDutyExtract as Extract,
+  "silverado-hd": silveradoHdExtract as Extract,
+  tucson: tucsonExtract as Extract,
+  sorento: sorentoExtract as Extract,
+  outback: outbackExtract as Extract,
+  "sierra-1500": sierraExtract as Extract,
 };
 
 const SPEC_FIELDS: (keyof EngineSpecs)[] = [

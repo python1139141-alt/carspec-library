@@ -1,0 +1,344 @@
+{
+ "model": "ram-2500",
+ "years": [
+  {
+   "year": 2019,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "6.7-cummins",
+     "name": "6.7L Cummins turbo diesel I6",
+     "trims": "2500/3500 diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 10W-30 API CK-4 (FCA MS-10902 / Cummins CES 20081) above 0°F; SAE 5W-40 synthetic below 0°F — do not use 15W-40 on 2019+",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "12.0 qt (11.4 L)",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size; no single figure",
+       "source": "Ram Owner's Manual placard instruction",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ram 2500/3500 Owner's Manual (FCA/Mopar), Technical Specifications — 6.7L Cummins",
+       "sourceUrl": "https://vinwrench.com/ram/3500/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m) cone nuts · 129 ft-lb (175 N·m) flanged nuts, M14x1.50",
+       "source": "Ram 2022 2500/3500 Owner's Manual (official Mopar HTML)",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-9C0341DF-52DA-4AF7-893F-C83B89EBD262.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Diesel round 2026-12-31: Cummins oil verified; oil filter part not printed in manual, left null. Tire sizes/pressure placard-specific."
+ ]
+}

@@ -1,0 +1,1494 @@
+{
+ "model": "sierra-1500",
+ "years": [
+  {
+   "year": 2019,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "4.3-v6",
+     "name": "4.3L V6 (LV3)",
+     "trims": "Base trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "4.3-v6",
+     "name": "4.3L V6 (LV3)",
+     "trims": "Base trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "3.0-duramax",
+     "name": "3.0L Duramax I6 diesel (LM2)",
+     "trims": "Diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexosD",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "7.0 qt (6.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "4.3-v6",
+     "name": "4.3L V6 (LV3)",
+     "trims": "Base trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "3.0-duramax",
+     "name": "3.0L Duramax I6 diesel (LM2)",
+     "trims": "Diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexosD",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "7.0 qt (6.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "3.0-duramax",
+     "name": "3.0L Duramax I6 diesel (LM2)",
+     "trims": "Diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexosD",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "7.0 qt (6.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "3.0-duramax",
+     "name": "3.0L Duramax I6 diesel (LZ0)",
+     "trims": "Diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexosD",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "7.0 qt (6.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "2.7-turbo",
+     "name": "2.7L Turbo I4 (L3B)",
+     "trims": "Base/Pro/Elevation",
+     "specs": {
+      "oilType": {
+       "value": "SAE 5W-30 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "6.0 qt (5.7 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "5.3-v8",
+     "name": "5.3L V8 (L82/L84)",
+     "trims": "Most trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.2-v8",
+     "name": "6.2L V8 (L87)",
+     "trims": "Denali/AT4",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexos1 full synthetic (check fill cap for grade)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "8.0 qt (7.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "3.0-duramax",
+     "name": "3.0L Duramax I6 diesel (LZ0)",
+     "trims": "Diesel trims",
+     "specs": {
+      "oilType": {
+       "value": "SAE 0W-20 dexosD",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "7.0 qt (6.6 L)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — GM manual does not print one figure",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": {
+       "value": "GM DEX-COOL, 50/50 with clean drinkable water",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "GMC Sierra 1500 Owner's Manual (GM)",
+       "sourceUrl": "https://www.gmc.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2019/GMC/sierra-1500/2018-gmc-sierra-denali-owners-manual.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Tire sizes/wiper/battery not printed in manual — null. Coolant capacity varies by year/engine, null until per-year verified."
+ ]
+}

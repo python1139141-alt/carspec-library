@@ -1,471 +1,681 @@
 {
-  "model": "Jeep Wrangler (JL, US market)",
-  "years": [
+ "model": "Jeep Wrangler (JL, US market)",
+ "years": [
+  {
+   "year": 2022,
+   "engines": [
     {
-      "year": 2022,
-      "engines": [
-        {
-          "id": "2.0L-turbo",
-          "name": "2.0L turbo 4-cylinder gas",
-          "trims": "Sport / Sahara / Rubicon (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar API SP/GF-6A SAE 5W-30 full synthetic (MS-13340)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.73 L)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "12 qt (11.4 L) incl. recovery bottle at MAX · intercooler 3.7 qt (3.5 L)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "3.6L-V6",
-          "name": "3.6L V6 gas",
-          "trims": "Sport / Sahara / Rubicon (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar SAE 0W-20 full synthetic (MS-6395)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.73 L)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "13.4 qt (12.7 L) incl. recovery bottle at MAX (eTorque MGU/PPU loops extra if equipped)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "3.0L-diesel",
-          "name": "3.0L V6 diesel",
-          "trims": "Diesel models (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar API Certified SAE 5W-40 full synthetic (MS-12991)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "9 qt (8.5 L)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "14.8 qt (14 L) incl. recovery bottle at MAX",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "2.0L-turbo",
+     "name": "2.0L turbo 4-cylinder gas",
+     "trims": "Sport / Sahara / Rubicon (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar API SP/GF-6A SAE 5W-30 full synthetic (MS-13340)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.73 L)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 4892339BE",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68257030AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68535621AA (supersedes 68301863AA)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "12 qt (11.4 L) incl. recovery bottle at MAX · intercooler 3.7 qt (3.5 L)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
     },
     {
-      "year": 2023,
-      "engines": [
-        {
-          "id": "2.0L-turbo",
-          "name": "2.0L turbo 4-cylinder gas",
-          "trims": "Sport / Sahara / Rubicon (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar API SP/GF-6A SAE 5W-30 full synthetic (MS-13340)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.73 L)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "11.8 qt (11.2 L) incl. recovery bottle at MAX · intercooler 3.7 qt (3.5 L)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "3.6L-V6",
-          "name": "3.6L V6 gas",
-          "trims": "Sport / Sahara / Rubicon (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar SAE 0W-20 full synthetic (MS-6395)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "5 qt (4.73 L)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "13.4 qt (12.7 L) incl. recovery bottle at MAX (eTorque MGU/PPU loops extra if equipped)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "3.0L-diesel",
-          "name": "3.0L V6 diesel",
-          "trims": "Diesel models (US, by trim)",
-          "specs": {
-            "oilType": {
-              "value": "Mopar API Certified SAE 5W-40 full synthetic (MS-12991)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "9 qt (8.5 L)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "H13 headlamp (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "H13 headlamp, combined high/low (premium: LED)",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": {
-              "value": "PSX24W base fog lamp · LED premium fog lamp",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "14.8 qt (14 L) incl. recovery bottle at MAX",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
-              "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
-              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "3.6L-V6",
+     "name": "3.6L V6 gas",
+     "trims": "Sport / Sahara / Rubicon (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar SAE 0W-20 full synthetic (MS-6395)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.73 L)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 68191349AC (MO-349 cartridge)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68257030AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68535621AA (supersedes 68301863AA)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "13.4 qt (12.7 L) incl. recovery bottle at MAX (eTorque MGU/PPU loops extra if equipped)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "3.0L-diesel",
+     "name": "3.0L V6 diesel",
+     "trims": "Diesel models (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar API Certified SAE 5W-40 full synthetic (MS-12991)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "9 qt (8.5 L)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 68507598AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68293164AC",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68364653AA premium charcoal (requires 2) or 68535621AA standard x1",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "14.8 qt (14 L) incl. recovery bottle at MAX",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2022 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Wrangler/5690672_22_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
     }
-  ]
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "2.0L-turbo",
+     "name": "2.0L turbo 4-cylinder gas",
+     "trims": "Sport / Sahara / Rubicon (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar API SP/GF-6A SAE 5W-30 full synthetic (MS-13340)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.73 L)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 4892339BE",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68257030AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68535621AA (supersedes 68301863AA)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "11.8 qt (11.2 L) incl. recovery bottle at MAX · intercooler 3.7 qt (3.5 L)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "3.6L-V6",
+     "name": "3.6L V6 gas",
+     "trims": "Sport / Sahara / Rubicon (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar SAE 0W-20 full synthetic (MS-6395)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "5 qt (4.73 L)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 68191349AC (MO-349 cartridge)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68257030AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68535621AA (supersedes 68301863AA)",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "13.4 qt (12.7 L) incl. recovery bottle at MAX (eTorque MGU/PPU loops extra if equipped)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "3.0L-diesel",
+     "name": "3.0L V6 diesel",
+     "trims": "Diesel models (US, by trim)",
+     "specs": {
+      "oilType": {
+       "value": "Mopar API Certified SAE 5W-40 full synthetic (MS-12991)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "9 qt (8.5 L)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Mopar 68507598AA",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "245/75R17 (Sport) · 255/70R18 (Sahara) · LT285/70R17C (Rubicon) — confirm on door placard",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": null,
+      "wiperDriver": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "16 in",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://wiperindex.com/make/jeep/wrangler/2022",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "12 in (hardtop)",
+       "source": "Wiper fitment catalogs",
+       "sourceUrl": "https://www.autozone.com/ignition-tune-up-and-routine-maintenance/wiper-blade-windshield/jeep/wrangler",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 48 / H6 AGM standard (94R/H7 optional tow package; ESS auxiliary 400/401 where equipped)",
+       "source": "Mopar battery fitment guides",
+       "sourceUrl": "https://www.paulstravelpictures.com/2018-2023-Jeep-Wrangler-12V-Automotive-Battery-Replacement-Guide/index.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "H13 headlamp (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "H13 headlamp, combined high/low (premium: LED)",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": {
+       "value": "PSX24W base fog lamp · LED premium fog lamp",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "airFilter": {
+       "value": "Mopar 68293164AC",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Mopar 68364653AA premium charcoal (requires 2) or 68535621AA standard x1",
+       "source": "Mopar parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/jeep-wrangler-2018-2024/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) or equivalent",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "14.8 qt (14 L) incl. recovery bottle at MAX",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Automatic: Mopar ZF 8 & 9 Speed ATF only · Manual: Mopar ATF+4",
+       "source": "Jeep 2023 Wrangler Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications",
+       "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Wrangler_4xe/5690673_23_JL_OM_EN_USC_DIGITAL_E3.pdf",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

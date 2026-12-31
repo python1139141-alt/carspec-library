@@ -1,0 +1,456 @@
+{
+ "model": "silverado-hd",
+ "years": [
+  {
+   "year": 2017,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "6.6-duramax",
+     "name": "6.6L Duramax turbo diesel V8 (L5P)",
+     "trims": "2500HD/3500HD diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 API CJ-4 or CK-4 (SAE 5W-40 below 0°F) — not dexos gasoline oil",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "10.0 qt (9.5 L)",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "GM Owner's Manual placard instruction",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "GM TechLink (official GM service publication), 6.6L Duramax L5P",
+       "sourceUrl": "https://gm-techlink.com/?p=11705",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "140 lb-ft (190 N·m)",
+       "source": "Chevrolet Silverado HD Owner's Manual lug torque",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/chevrolet/silverado-hd/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Duramax filter part conflicted in secondary sources (PF63 vs PF26), left null until GM catalog confirmation."
+ ]
+}

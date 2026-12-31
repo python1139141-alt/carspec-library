@@ -1,506 +1,716 @@
 {
-  "model": "Honda Accord (11th generation, US market)",
-  "years": [
+ "model": "Honda Accord (11th generation, US market)",
+ "years": [
+  {
+   "year": 2023,
+   "engines": [
     {
-      "year": 2023,
-      "engines": [
-        {
-          "id": "1.5L-turbo",
-          "name": "1.5L turbo 4-cylinder gas",
-          "trims": "1.5T models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "3.7 qt (3.5 L) at change with filter",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.4 qt (3.2 L) at change without filter",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.61 gal (6.08 L) including reserve tank",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-hybrid",
-          "name": "2.0L 4-cylinder hybrid",
-          "trims": "Hybrid models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "4.2 qt (4.0 L) at change with filter",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.9 qt (3.7 L) at change without filter",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.49 gal (5.63 L) including reserve tank",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
-              "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "1.5L-turbo",
+     "name": "1.5L turbo 4-cylinder gas",
+     "trims": "1.5T models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "3.7 qt (3.5 L) at change with filter",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.4 qt (3.2 L) at change without filter",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 EFB",
+       "source": "Parts catalog summaries",
+       "sourceUrl": "https://partsbytrim.com/honda/accord-2023-2025/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-64A-A00",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.61 gal (6.08 L) including reserve tank",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
     },
     {
-      "year": 2024,
-      "engines": [
-        {
-          "id": "1.5L-turbo",
-          "name": "1.5L turbo 4-cylinder gas",
-          "trims": "1.5T models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "3.7 qt (3.5 L) at change with filter",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.4 qt (3.2 L) at change without filter",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.61 gal (6.08 L) including reserve tank",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-hybrid",
-          "name": "2.0L 4-cylinder hybrid",
-          "trims": "Hybrid models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "4.2 qt (4.0 L) at change with filter",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.9 qt (3.7 L) at change without filter",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.49 gal (5.63 L) including reserve tank",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
-              "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "year": 2025,
-      "engines": [
-        {
-          "id": "1.5L-turbo",
-          "name": "1.5L turbo 4-cylinder gas",
-          "trims": "1.5T models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "3.7 qt (3.5 L) at change with filter",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.4 qt (3.2 L) at change without filter",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.61 gal (6.08 L) including reserve tank",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        },
-        {
-          "id": "2.0L-hybrid",
-          "name": "2.0L 4-cylinder hybrid",
-          "trims": "Hybrid models (US)",
-          "specs": {
-            "oilType": {
-              "value": "Honda Genuine 0W-20, API SN or higher",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithFilter": {
-              "value": "4.2 qt (4.0 L) at change with filter",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilCapacityWithoutFilter": {
-              "value": "3.9 qt (3.7 L) at change without filter",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "oilFilter": null,
-            "tireSizes": {
-              "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "tirePressure": {
-              "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": {
-              "value": "LED",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbHighBeam": {
-              "value": "LED",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
-            "coolantType": {
-              "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "coolantCapacity": {
-              "value": "1.49 gal (5.63 L) including reserve tank",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            },
-            "lugTorque": {
-              "value": "80 lbf·ft (108 N·m)",
-              "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-15363.html",
-              "lastChecked": "2026-12-31"
-            },
-            "transmissionFluid": {
-              "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
-              "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
-              "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
-              "lastChecked": "2026-12-31"
-            }
-          }
-        }
-      ]
+     "id": "2.0L-hybrid",
+     "name": "2.0L 4-cylinder hybrid",
+     "trims": "Hybrid models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.2 qt (4.0 L) at change with filter",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.9 qt (3.7 L) at change without filter",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 51 (not 51R), Honda 31500-SB2-100M 12V",
+       "source": "Honda DreamShop official catalog",
+       "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002hU48YAE/a26ut000002hu48",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-6MA-J01",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.49 gal (5.63 L) including reserve tank",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2023 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
+       "source": "Honda 2023 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
     }
-  ]
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "1.5L-turbo",
+     "name": "1.5L turbo 4-cylinder gas",
+     "trims": "1.5T models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "3.7 qt (3.5 L) at change with filter",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.4 qt (3.2 L) at change without filter",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 EFB",
+       "source": "Parts catalog summaries",
+       "sourceUrl": "https://partsbytrim.com/honda/accord-2023-2025/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-64A-A00",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.61 gal (6.08 L) including reserve tank",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-hybrid",
+     "name": "2.0L 4-cylinder hybrid",
+     "trims": "Hybrid models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.2 qt (4.0 L) at change with filter",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.9 qt (3.7 L) at change without filter",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 51 (not 51R), Honda 31500-SB2-100M 12V",
+       "source": "Honda DreamShop official catalog",
+       "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002hU48YAE/a26ut000002hu48",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-6MA-J01",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.49 gal (5.63 L) including reserve tank",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2024 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2424IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
+       "source": "Honda 2024 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2424IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "engines": [
+    {
+     "id": "1.5L-turbo",
+     "name": "1.5L turbo 4-cylinder gas",
+     "trims": "1.5T models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "3.7 qt (3.5 L) at change with filter",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.4 qt (3.2 L) at change without filter",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · spare T135/90D16 — confirm on door placard",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "33 PSI front / 32 PSI rear · spare 60 PSI",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 47 / H5 EFB",
+       "source": "Parts catalog summaries",
+       "sourceUrl": "https://partsbytrim.com/honda/accord-2023-2025/",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-64A-A00",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.61 gal (6.08 L) including reserve tank",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HCF-2 CVT fluid (change 3.9 qt / 3.7 L)",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    },
+    {
+     "id": "2.0L-hybrid",
+     "name": "2.0L 4-cylinder hybrid",
+     "trims": "Hybrid models (US)",
+     "specs": {
+      "oilType": {
+       "value": "Honda Genuine 0W-20, API SN or higher",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "4.2 qt (4.0 L) at change with filter",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": {
+       "value": "3.9 qt (3.7 L) at change without filter",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "oilFilter": {
+       "value": "Honda 15400-PLM-A02",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": {
+       "value": "225/50R17 94V · 235/40R19 96V (by trim/wheel) — confirm on door placard",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "tirePressure": {
+       "value": "Front 33 PSI (17-in) / 35 PSI (19-in), rear 32 PSI",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": {
+       "value": "24 in (OEM insert 600 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperPassenger": {
+       "value": "17 in (OEM insert 425 mm)",
+       "source": "Honda OEM insert lengths / fitment catalogs",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperRear": {
+       "value": "None — sedan, no rear wiper",
+       "source": "Honda Accord body/manual",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": {
+       "value": "Group 51 (not 51R), Honda 31500-SB2-100M 12V",
+       "source": "Honda DreamShop official catalog",
+       "sourceUrl": "https://dreamshop.honda.com/s/model-product/a26UT000002hU48YAE/a26ut000002hu48",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbLowBeam": {
+       "value": "LED",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbHighBeam": {
+       "value": "LED",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "bulbFog": null,
+      "airFilter": {
+       "value": "Honda 17220-6MA-J01",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "cabinFilter": {
+       "value": "Honda 80291-TF3-E01 (supersedes 80292-TBA-A11)",
+       "source": "Honda parts catalog summaries",
+       "sourceUrl": "https://carcasefile.com/vehicles/honda-accord-2023-2026/",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantType": {
+       "value": "Honda Long-Life Antifreeze/Coolant Type 2, 50/50 premixed",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "coolantCapacity": {
+       "value": "1.49 gal (5.63 L) including reserve tank",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      },
+      "lugTorque": {
+       "value": "80 lbf·ft (108 N·m)",
+       "source": "Honda 2025 Accord Owner's Manual (official Honda techinfo), If a Tire Goes Flat",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-15363.html",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": {
+       "value": "Honda HEVF-Type 1 (change 2.6 qt / 2.5 L)",
+       "source": "Honda 2025 Accord Hybrid Owner's Manual (official Honda techinfo), Specifications",
+       "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-16992.html",
+       "lastChecked": "2026-12-31"
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

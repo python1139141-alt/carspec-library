@@ -1,0 +1,971 @@
+{
+ "model": "super-duty",
+ "years": [
+  {
+   "year": 1999,
+   "engines": [
+    {
+     "id": "7.3-powerstroke",
+     "name": "7.3L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 / 10W-30 Motorcraft Super Duty, Ford WSS-M2C171-C, API CH-4/SJ/SH (period spec)",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 2 qt in filter",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-1995 (F4TZ-6731-A) only",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2000,
+   "engines": [
+    {
+     "id": "7.3-powerstroke",
+     "name": "7.3L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 / 10W-30 Motorcraft Super Duty, Ford WSS-M2C171-C, API CH-4/SJ/SH (period spec)",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 2 qt in filter",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-1995 (F4TZ-6731-A) only",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2001,
+   "engines": [
+    {
+     "id": "7.3-powerstroke",
+     "name": "7.3L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 / 10W-30 Motorcraft Super Duty, Ford WSS-M2C171-C, API CH-4/SJ/SH (period spec)",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 2 qt in filter",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-1995 (F4TZ-6731-A) only",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2002,
+   "engines": [
+    {
+     "id": "7.3-powerstroke",
+     "name": "7.3L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 / 10W-30 Motorcraft Super Duty, Ford WSS-M2C171-C, API CH-4/SJ/SH (period spec)",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 2 qt in filter",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-1995 (F4TZ-6731-A) only",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2003,
+   "engines": [
+    {
+     "id": "7.3-powerstroke",
+     "name": "7.3L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40 / 10W-30 Motorcraft Super Duty, Ford WSS-M2C171-C, API CH-4/SJ/SH (period spec)",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 2 qt in filter",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-1995 (F4TZ-6731-A) only",
+       "source": "Ford 7.3L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0173l732e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    },
+    {
+     "id": "6.0-powerstroke",
+     "name": "6.0L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40, Ford WSS-M2C171-D or API CI-4 (period spec; 15W-40 required for heavy towing above 50°F)",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 1 qt in filter",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2016 (3C3Z-6731-AA) only",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2004,
+   "engines": [
+    {
+     "id": "6.0-powerstroke",
+     "name": "6.0L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40, Ford WSS-M2C171-D or API CI-4 (period spec; 15W-40 required for heavy towing above 50°F)",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 1 qt in filter",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2016 (3C3Z-6731-AA) only",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2005,
+   "engines": [
+    {
+     "id": "6.0-powerstroke",
+     "name": "6.0L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40, Ford WSS-M2C171-D or API CI-4 (period spec; 15W-40 required for heavy towing above 50°F)",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 1 qt in filter",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2016 (3C3Z-6731-AA) only",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2006,
+   "engines": [
+    {
+     "id": "6.0-powerstroke",
+     "name": "6.0L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40, Ford WSS-M2C171-D or API CI-4 (period spec; 15W-40 required for heavy towing above 50°F)",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 1 qt in filter",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2016 (3C3Z-6731-AA) only",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2007,
+   "engines": [
+    {
+     "id": "6.0-powerstroke",
+     "name": "6.0L Power Stroke turbo diesel V8",
+     "trims": "Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "SAE 15W-40, Ford WSS-M2C171-D or API CI-4 (period spec; 15W-40 required for heavy towing above 50°F)",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L), includes 1 qt in filter",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2016 (3C3Z-6731-AA) only",
+       "source": "Ford 6.0L Power Stroke Diesel Supplement (official Ford PDF)",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": null,
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty manual",
+       "sourceUrl": "http://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/0560l6d1e.pdf",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": null,
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2017,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "165 lb-ft (224 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "165 lb-ft (224 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "165 lb-ft (224 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "150 lb-ft (204 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "150 lb-ft (204 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "13.0 qt (12.3 L)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": null,
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.mahonmotors.com/maintenance/ford/super-duty/2020/",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "150 lb-ft (204 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L) — increased 2 qt for 2023",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2124-S",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "150 lb-ft (204 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "engines": [
+    {
+     "id": "6.7-powerstroke",
+     "name": "6.7L Power Stroke turbo diesel V8",
+     "trims": "F-250/F-350 Super Duty diesel",
+     "specs": {
+      "oilType": {
+       "value": "Motorcraft SAE 10W-30 Super Duty Diesel, Ford WSS-M2C171-F1 (5W-40 severe duty/biodiesel, 0W-40 below -22°F per manual)",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithFilter": {
+       "value": "15.0 qt (14.2 L) — increased 2 qt for 2023",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "oilCapacityWithoutFilter": null,
+      "oilFilter": {
+       "value": "Motorcraft FL-2124-S",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "tireSizes": null,
+      "tirePressure": {
+       "value": "Per driver-door placard — varies by GVWR, cab, SRW/DRW and tire size",
+       "source": "Ford Super Duty manual placard instruction",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "wiperDriver": null,
+      "wiperPassenger": null,
+      "wiperRear": {
+       "value": "None — pickup, no rear wiper",
+       "source": "Ford Super Duty Owner's Manual, 6.7L Power Stroke capacities",
+       "sourceUrl": "https://www.carmanualsonline.info/ford-super-duty-2023-owners-manual/3/?srch=engine+oil",
+       "lastChecked": "2026-12-31"
+      },
+      "batteryGroup": null,
+      "bulbLowBeam": null,
+      "bulbHighBeam": null,
+      "bulbFog": null,
+      "airFilter": null,
+      "cabinFilter": null,
+      "coolantType": null,
+      "coolantCapacity": null,
+      "lugTorque": {
+       "value": "150 lb-ft (204 N·m), M14x1.5",
+       "source": "Ford Super Duty manual lug torque compilation",
+       "sourceUrl": "https://torquecounts.com/lug-nut-torque/ford/super-duty/",
+       "lastChecked": "2026-12-31"
+      },
+      "transmissionFluid": null
+     }
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Diesel round: 7.3 (1999-2003), 6.0 (2003-2007), 6.7 (2017-2024; capacity 13 qt to 2022, 15 qt 2023+). 2008-2016 6.4/early 6.7 not yet verified, not included. FL-2051-S for 2017-22 not manual-verified in this pass, left null."
+ ]
+}
