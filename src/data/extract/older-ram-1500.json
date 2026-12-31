@@ -1,0 +1,152 @@
+{
+  "model": "Ram 1500 older year (DS, US market)",
+  "years": [
+    {
+      "year": 2018,
+      "engines": [
+        {
+          "id": "3.6L-V6",
+          "name": "3.6L V6 gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "API Certified SAE 5W-20 meeting FCA MS-6395",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6 qt (5.6 L)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "H11LL base quad · 9005SL+ premium bi-halogen projector low beam",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "9005LL (base quad and premium projector high beam)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "9145 (horizontal) · 9006 (vertical), by lamp shape",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "13.7 qt (13 L)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb (176 N·m) cone seat / 129 ft-lb (175 N·m) flanged, M14 x 1.50, 22 mm socket",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "8-speed automatic: Mopar ZF 8&9 Speed ATF only · 6-speed gasoline: ATF+4 only",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.7L-V8-HEMI",
+          "name": "5.7L V8 HEMI gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "API Certified SAE 5W-20 meeting FCA MS-6395",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "7 qt (6.6 L)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": {
+              "value": "H11LL base quad · 9005SL+ premium bi-halogen projector low beam",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "9005LL (base quad and premium projector high beam)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "9145 (horizontal) · 9006 (vertical), by lamp shape",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032)",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "18.3 qt (17.3 L), 1500 models",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "130 ft-lb (176 N·m) cone seat / 129 ft-lb (175 N·m) flanged, M14 x 1.50, 22 mm socket",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "8-speed automatic: Mopar ZF 8&9 Speed ATF only · 6-speed gasoline: ATF+4 only",
+              "source": "Ram 2018 1500/2500/3500 Owner's Manual (official Mopar/Stellantis PDF), Technical Specifications (1500 values)",
+              "sourceUrl": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2018/2500/P127381_18_DSDJD2_OM_EN_USC_DIGITAL.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

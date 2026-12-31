@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { guides } from "@/data/guides";
 import { Breadcrumbs, JsonLd, breadcrumbJsonLd } from "@/components/ui";
 import { Reveal } from "@/components/interactive";
@@ -8,7 +8,7 @@ import { SITE_URL } from "@/data/cars";
 
 export const metadata: Metadata = {
   title: "Car Maintenance Guides",
-  description: "Short, plain guides to the numbers behind car maintenance specs: tire sizes, oil viscosity, battery group sizes and more.",
+  description: "Short, plain guides to the numbers behind car maintenance specs: tire sizes, oil viscosity, battery groups, wiper sizes, torque and coolant.",
   alternates: { canonical: "/guides/" },
 };
 
@@ -29,15 +29,19 @@ export default function GuidesPage() {
             <Link
               key={guide.slug}
               href={`/guides/${guide.slug}/`}
-              className="group flex flex-col rounded-lg border border-line bg-white p-6 transition duration-300 hover:border-primary/50 hover:shadow-[0_12px_28px_rgba(20,32,43,0.10)]"
+              className="card-hover group flex flex-col overflow-hidden rounded-lg border border-line bg-white transition duration-300 hover:border-primary/50 hover:shadow-[0_12px_28px_rgba(20,32,43,0.10)]"
             >
-              <BookOpen size={26} aria-hidden className="text-primary" />
-              <h2 className="mt-4 text-xl font-bold leading-snug text-ink group-hover:text-primary">{guide.title}</h2>
+              <span className="block overflow-hidden">
+                <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${guide.image}`} alt={guide.imageAlt} width={1280} height={720} loading="lazy" className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+              </span>
+              <span className="flex flex-1 flex-col p-6">
+              <h2 className="text-xl font-bold leading-snug text-ink group-hover:text-primary">{guide.title}</h2>
               <p className="mt-2 flex-1 leading-relaxed text-muted">{guide.description}</p>
               <p className="tnum mt-4 flex items-center justify-between text-sm font-semibold text-muted">
                 {guide.minutes} min read
                 <ArrowRight size={18} aria-hidden className="text-primary transition group-hover:translate-x-1" />
               </p>
+              </span>
             </Link>
           ))}
         </div>

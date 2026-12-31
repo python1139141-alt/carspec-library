@@ -122,3 +122,13 @@ Processing applied to every photo: downloaded from Wikimedia Commons as a 1920 p
 - Honda CR-V and Chevrolet Equinox photos are European-market cars (CR-V e-HEV Elegance AWD "VI"; Equinox LT "III, Facelift") but the correct generations (CR-V 6th generation; Equinox 3rd generation).
 - Ram 1500 photo is a 2019 Laramie, which is the DT (5th generation) truck, not the older DS "Classic".
 - Chevrolet Silverado photo is explicitly a Silverado **1500** High Country (2020), not a 2500HD.
+
+## New models (added 2026-12-31)
+
+- Nissan Rogue (T33): OWS Photography, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_Rogue_(T33)_Washington_DC_Metro_Area,_USA.jpg
+- Nissan Altima (L34): Dinkun Chen, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:NISSAN_ALTIMA_(L34)_China_(5).jpg
+- Honda Accord (11th gen): MercurySable99, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Honda_Accord_EX,_front_left,_03-21-2026.jpg
+- Tesla Model Y: Alexander-93, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_1X7A7391.jpg
+- Jeep Wrangler (JL): Matti Blume, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Rubicon,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1811).jpg
+
+Guide article photos: credit and licence are stored per article in `src/data/guides.ts` (`imageCredit`) and shown under each photo on the guide page.

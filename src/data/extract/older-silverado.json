@@ -1,0 +1,381 @@
+{
+  "model": "Chevrolet Silverado 1500 older years (K2XX, US market)",
+  "years": [
+    {
+      "year": 2016,
+      "engines": [
+        {
+          "id": "4.3L-V6",
+          "name": "4.3L V6 gas (LV3)",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "15.9 qt (15.1 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3L-V8",
+          "name": "5.3L V8 gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 meeting dexos1 specification",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "16.6 qt (15.7 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid (6.2L 8-speed: DEXRON-HP)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2L-V8",
+          "name": "6.2L V8 gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 meeting dexos1 specification",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "16.6 qt (15.7 L)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP Automatic Transmission Fluid (8-speed)",
+              "source": "Chevrolet 2016 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Silverado/2k16silverado1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "engines": [
+        {
+          "id": "4.3L-V6",
+          "name": "4.3L V6 gas (LV3)",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "15.9 qt (15.1 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "5.3L-V8",
+          "name": "5.3L V8 gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 meeting dexos1 specification",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "16.6 qt (15.7 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid (6.2L 8-speed: DEXRON-HP)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "6.2L-V8",
+          "name": "6.2L V8 gas",
+          "trims": "1500 (US)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 0W-20 meeting dexos1 specification",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "8.0 qt (7.6 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "P265/65R18 · P275/55R20 · P285/45R22 · P285/50R20 · LT265/70R17 · LT265/70R18 · LT275/65R18 · LT265/60R20 (by trim/wheel, 1500) — confirm on door placard; manual gives pressure on placard only",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix with clean drinkable water per manual",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "16.6 qt (15.7 L)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-HP Automatic Transmission Fluid (8-speed)",
+              "source": "Chevrolet 2018 Silverado Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Silverado/2018-chevrolet-silverado-owners-manual.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

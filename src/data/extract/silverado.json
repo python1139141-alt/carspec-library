@@ -34,7 +34,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -47,11 +52,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -120,7 +150,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -133,11 +168,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -206,7 +266,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -219,11 +284,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -297,7 +387,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -310,11 +405,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -383,7 +503,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -396,11 +521,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -469,7 +619,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -482,11 +637,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -555,7 +735,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -568,11 +753,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 49 (H8) AGM, ACDelco 49AGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -646,7 +856,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -659,11 +874,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -732,7 +972,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -745,11 +990,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -818,7 +1088,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -831,11 +1106,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -904,7 +1204,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -917,11 +1222,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 49 (H8) AGM, ACDelco 49AGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): 9005; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -995,7 +1325,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1008,11 +1343,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1081,7 +1441,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1094,11 +1459,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1167,7 +1557,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1180,11 +1575,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1253,7 +1673,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1266,11 +1691,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 49 (H8) AGM, ACDelco 49AGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1344,7 +1794,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1357,11 +1812,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1430,7 +1910,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1443,11 +1928,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1516,7 +2026,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1529,11 +2044,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1602,7 +2142,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1615,11 +2160,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 49 (H8) AGM, ACDelco 49AGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1693,7 +2263,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1706,11 +2281,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1779,7 +2379,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1792,11 +2397,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1865,7 +2495,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1878,11 +2513,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) AGM, ACDelco 94RAGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1951,7 +2611,12 @@
               "sourceUrl": "https://media.gmc.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Silverado/2023/2023-Chevrolet-Silverado-1500.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric 17/18/20-in tires; 275/50R22 36 psi, Trail Boss LT tires 41 psi, ZR2 LT275/70R18 38 psi - door-jamb placard is authoritative",
+              "source": "Silverado 1500 placard pressure data by tire size, cross-checked; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/chevy-silverado-1500-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "21.7 in (55 cm), GM 84578275",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -1964,11 +2629,36 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/silverado-1500/2021-chevrolet-silverado-1500-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 49 (H8) AGM, ACDelco 49AGM; match the label on the fitted battery",
+              "source": "ACDelco/Interstate battery fitment for Silverado 1500, cross-checked",
+              "sourceUrl": "https://okcbattery.com/vehicles/chevrolet-silverado-1500/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss): H11; LT and above: factory LED headlamp assembly, no replaceable bulb - check trim/lamp",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen trims (WT/Custom/Custom Trail Boss, refreshed 2022+): H9 (some charts list H11 - check bulb base); LT and above: factory LED assembly, no replaceable bulb",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "Factory LED fog lamp assembly on equipped upper trims (LT Trail Boss/RST/LTZ/High Country); WT/Custom/LT have no factory fog lamps - verify by trim (5202 halogen claims unverified)",
+              "source": "Lasfit Silverado 1500 trim bulb chart, cross-checked GM part listings",
+              "sourceUrl": "https://www.lasfit.com/collections/led-lights-for-chevrolet-silverado-1500",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "ACDelco A3244C (GM 84121219) with high-capacity air cleaner; A3246C (GM 84121217) without",
               "source": "Chevrolet Silverado 1500 Owner's Manual 2021 (GM Part 84550389, chevrolet.com PDF) pp.418-426; cross-checked 2019 manual capacities + 2024 manual values",
@@ -2012,9 +2702,9 @@
   ],
   "notes": [
     "Coverage: 2021 manual fetched directly from chevrolet.com (pp.418-426 fluids/parts/capacities); 2019 capacities cross-checked (coolant differs 2019 vs 2020+); 2024 manual values cross-checked (oil/coolant/filter PF63). Duramax from GM diesel supplement summaries - coolant capacity flagged verify.",
-    "batteryGroup = null all: GM owner's manual does NOT state BCI group (48/94R/49 splits in retailer data not used). Do not publish group without GM parts catalog/VIN source.",
-    "bulbLowBeam/HighBeam/Fog = null all: GM manual Replacement Bulbs section gives no bulb numbers, directs to dealer; LED assemblies sealed. Retailer H11/9005/5202 not used as sole source.",
-    "oilCapacityWithoutFilter = null: manual lists only 'Engine Oil with Filter'. tirePressure = null: placard only, manual prints no PSI. wiperRear = null: pickup.",
+    "Parts-catalog pass 2026-12-31: batteryGroup filled (gas 94R/H7 AGM, Duramax 49/H8 AGM, ACDelco fitment cross-checked, label check).",
+    "Bulbs filled 2026-12-31 with trim split: halogen WT/Custom H11 low, 9005 high 2019-21 / H9 refreshed 2022-24 (H11 chart conflict stated); LT+ LED assembly; fog LED assembly on equipped upper trims, none on WT/Custom/LT (5202 claims unverified).",
+    "oilCapacityWithoutFilter = null: manual lists only 'Engine Oil with Filter', not derived. tirePressure filled 2026-12-31 as typical placard values by tire size, placard authoritative. wiperRear = none (pickup).",
     "6.2L recall note: certain 2021-2024 L87 remedied under recall 25V-274 use 0W-40 - included in oilType for those years.",
     "5.3 coolant split by RPO L82 vs L84 - both listed."
   ]

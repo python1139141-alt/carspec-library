@@ -1,0 +1,840 @@
+{
+  "model": "Tesla Model Y (2020-2024 manual edition, US market)",
+  "years": [
+    {
+      "year": 2020,
+      "engines": [
+        {
+          "id": "electric-non-performance",
+          "name": "Electric (non-Performance)",
+          "trims": "Standard / Long Range (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "255/45R19 XL · 255/40R20 XL (by wheel) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "electric-performance",
+          "name": "Electric Performance",
+          "trims": "Performance (US)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Front 255/35R21 XL · Rear 275/35R21 XL (staggered) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "engines": [
+        {
+          "id": "electric-non-performance",
+          "name": "Electric (non-Performance)",
+          "trims": "Standard / Long Range (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "255/45R19 XL · 255/40R20 XL (by wheel) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "electric-performance",
+          "name": "Electric Performance",
+          "trims": "Performance (US)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Front 255/35R21 XL · Rear 275/35R21 XL (staggered) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "engines": [
+        {
+          "id": "electric-non-performance",
+          "name": "Electric (non-Performance)",
+          "trims": "Standard / Long Range (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "255/45R19 XL · 255/40R20 XL (by wheel) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "electric-performance",
+          "name": "Electric Performance",
+          "trims": "Performance (US)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Front 255/35R21 XL · Rear 275/35R21 XL (staggered) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "engines": [
+        {
+          "id": "electric-non-performance",
+          "name": "Electric (non-Performance)",
+          "trims": "Standard / Long Range (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "255/45R19 XL · 255/40R20 XL (by wheel) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "electric-performance",
+          "name": "Electric Performance",
+          "trims": "Performance (US)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Front 255/35R21 XL · Rear 275/35R21 XL (staggered) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "engines": [
+        {
+          "id": "electric-non-performance",
+          "name": "Electric (non-Performance)",
+          "trims": "Standard / Long Range (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "255/45R19 XL · 255/40R20 XL (by wheel) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "electric-performance",
+          "name": "Electric Performance",
+          "trims": "Performance (US)",
+          "specs": {
+            "oilType": {
+              "value": "Not applicable — electric, no engine oil; manual lists no owner engine-oil service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": null,
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": {
+              "value": "Front 255/35R21 XL · Rear 275/35R21 XL (staggered) — confirm on door label",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "Use the Tire and Loading Information label on the driver door pillar (manual gives no single PSI)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "26 in (650 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None — no rear wiper",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wiper Blades",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-197C481B-B4D4-4973-9772-2AF488442CE1.html",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Low-voltage: lead-acid 12V 45 Ah or lithium-ion 15.5V 6.9 Ah (5-seater), by build — check fitted battery",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Battery - Low Voltage",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": null,
+            "airFilter": null,
+            "cabinFilter": {
+              "value": "Cabin air filter replace every 2 years; HEPA + carbon filters (x2 each) every 3 years if equipped",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantType": {
+              "value": "Battery coolant — does not need replacement for the life of the vehicle under most circumstances; do not open reservoir",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Maintenance",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E95DAAD9-646E-4249-9930-B109ED7B1D91.html",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": null,
+            "lugTorque": {
+              "value": "129 lb-ft (175 Nm), 21 mm socket",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Wheels and Tires",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "Single-speed fixed gear (9:1); manual lists no owner transmission-fluid service",
+              "source": "Tesla Model Y Owner's Manual 2020-2024 (official Tesla), Subsystems / Transmission",
+              "sourceUrl": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

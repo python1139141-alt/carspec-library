@@ -27,7 +27,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -40,10 +45,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -62,8 +87,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -77,7 +112,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -113,7 +148,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -126,10 +166,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -148,8 +208,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -163,7 +233,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -204,7 +274,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -217,10 +292,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -239,8 +334,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -254,7 +359,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -290,7 +395,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -303,10 +413,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -325,8 +455,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -340,7 +480,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -381,7 +521,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -394,10 +539,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -416,8 +581,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -431,7 +606,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -467,7 +642,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -480,10 +660,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -502,8 +702,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -517,7 +727,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -558,7 +768,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -571,10 +786,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -593,8 +828,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -608,7 +853,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -644,7 +889,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -657,10 +907,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -679,8 +949,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -694,7 +974,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -735,7 +1015,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -748,10 +1033,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -770,8 +1075,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -785,7 +1100,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -821,7 +1136,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -834,10 +1154,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -856,8 +1196,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -871,7 +1221,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -912,7 +1262,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -925,10 +1280,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -947,8 +1322,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -962,7 +1347,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -998,7 +1383,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1011,10 +1401,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1033,8 +1443,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1048,7 +1468,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -1089,7 +1509,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1102,10 +1527,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1124,8 +1569,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1139,7 +1594,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -1175,7 +1630,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1188,10 +1648,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1210,8 +1690,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1225,7 +1715,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -1266,7 +1756,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZD1 spin-on",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1279,10 +1774,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1301,8 +1816,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-YZZ04 service element (factory fit also seen as 17801-0C040)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1316,7 +1841,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -1352,7 +1877,12 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 04152-YZZA1 cartridge element",
+              "source": "Toyota genuine oil filter application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/06_OilFilters2024_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Type A: P245/75R16 109S; Type B: 265/70R16 112T; Type C: P265/65R17 110S / P265/60R18 109H (spare P245/75R16) - manual gives types, not trim mapping",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1365,10 +1895,30 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "22 in (560 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (500 mm)",
+              "source": "Toyota genuine wiper blade application chart (Toyota Parts & Service, official PDF)",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 24F; some catalogs list 34R/35 AGM alternatives - match the label on the fitted battery",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "H11, 55 W (halogen type listed in manual)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1387,8 +1937,18 @@
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Toyota 17801-0P100",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 88508-04010 (standard element also listed 88508-01010; service replacement 87139-YZZ09)",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant (or similar ethylene glycol-based non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic acid coolant)",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
@@ -1402,7 +1962,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "83 ft\u00b7lbf [113 N\u00b7m]",
+              "value": "83 ft·lbf [113 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04047U (2023, official Toyota PDF read directly; 2016-2022 range cross-checked vs 2019 manual OM04021U excerpts)",
               "sourceUrl": "https://assets.sia.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
               "lastChecked": "2026-12-31"
@@ -1443,7 +2003,12 @@
               "sourceUrl": "https://www.manuals.ca/toyota/tacoma-2024/manual?p=618",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "17-in Type A/B: 245/70R17 110T; Type C/D: 265/70R17 115T; 18-in: 265/65R18 (manual types, trim mapping not stated)",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
@@ -1456,15 +2021,60 @@
               "sourceUrl": "https://www.manuals.ca/toyota/tacoma-2024/manual?p=618",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "wiperDriver": {
+              "value": "24 in (Toyota blade 85222-AK010)",
+              "source": "Rain-X/WiperBladesUSA + Interstate/RockAuto fitment summary for Tacoma 2024-2025",
+              "sourceUrl": "https://partsbytrim.com/toyota/tacoma-2024-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (Toyota blade 85212-AK010)",
+              "source": "Rain-X/WiperBladesUSA + Interstate/RockAuto fitment summary for Tacoma 2024-2025",
+              "sourceUrl": "https://partsbytrim.com/toyota/tacoma-2024-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) 12V battery; match the label on the fitted battery (some weak listings claim H6/H5)",
+              "source": "Battery fitment records Tacoma 2024 incl. i-FORCE MAX hybrid 12V, cross-checked Interstate/RockAuto",
+              "sourceUrl": "https://okcbattery.com/vehicles/toyota-tacoma/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-0P051",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0C010",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
@@ -1473,7 +2083,7 @@
             },
             "coolantCapacity": null,
             "lugTorque": {
-              "value": "Aluminum wheels 97 ft\u00b7lbf [131 N\u00b7m]; steel wheels 154 ft\u00b7lbf [209 N\u00b7m]",
+              "value": "Aluminum wheels 97 ft·lbf [131 N·m]; steel wheels 154 ft·lbf [209 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
               "sourceUrl": "https://www.manuals.ca/toyota/tacoma-2024/manual?p=618",
               "lastChecked": "2026-12-31"
@@ -1494,7 +2104,12 @@
             "oilType": null,
             "oilCapacityWithFilter": null,
             "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Toyota 90915-YZZN1 spin-on",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "17-in Type A/B: 245/70R17 110T; Type C/D: 265/70R17 115T; 18-in: 265/65R18 (manual types, trim mapping not stated)",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
@@ -1507,15 +2122,60 @@
               "sourceUrl": "https://www.manuals.ca/toyota/tacoma-2024/manual?p=618",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "wiperDriver": {
+              "value": "24 in (Toyota blade 85222-AK010)",
+              "source": "Rain-X/WiperBladesUSA + Interstate/RockAuto fitment summary for Tacoma 2024-2025",
+              "sourceUrl": "https://partsbytrim.com/toyota/tacoma-2024-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "20 in (Toyota blade 85212-AK010)",
+              "source": "Rain-X/WiperBladesUSA + Interstate/RockAuto fitment summary for Tacoma 2024-2025",
+              "sourceUrl": "https://partsbytrim.com/toyota/tacoma-2024-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7) 12V battery; match the label on the fitted battery (some weak listings claim H6/H5)",
+              "source": "Battery fitment records Tacoma 2024 incl. i-FORCE MAX hybrid 12V, cross-checked Interstate/RockAuto",
+              "sourceUrl": "https://okcbattery.com/vehicles/toyota-tacoma/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Toyota pressroom 2024 Tacoma: LED headlights, LED fog lamps on equipped grades",
+              "sourceUrl": "https://pressroom.toyota.com/?generate_pdf=84109",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Toyota 17801-0P051",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Toyota 87139-0C010",
+              "source": "Toyota dealer parts catalog (Ed Martin Toyota) Tacoma fitment, cross-checked Fred Haas Toyota catalog",
+              "sourceUrl": "https://parts.edmartintoyota.com/v/toyota/tacoma",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Toyota Super Long Life Coolant",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
@@ -1524,7 +2184,7 @@
             },
             "coolantCapacity": null,
             "lugTorque": {
-              "value": "Aluminum wheels 97 ft\u00b7lbf [131 N\u00b7m]; steel wheels 154 ft\u00b7lbf [209 N\u00b7m]",
+              "value": "Aluminum wheels 97 ft·lbf [131 N·m]; steel wheels 154 ft·lbf [209 N·m]",
               "source": "Toyota Tacoma Owner's Manual OM04041U (2024 manual text/excerpts cross-checked)",
               "sourceUrl": "https://www.manuals.ca/toyota/tacoma-2024/manual?p=618",
               "lastChecked": "2026-12-31"
@@ -1542,9 +2202,9 @@
   ],
   "notes": [
     "Coverage: 2023 official Toyota PDF (OM04047U) specifications read directly; 2016-2020 towing-package splits and GF-5 grade from 2019 manual (OM04021U) excerpts; 2021-2023 books drop the towing split (2023 values used). 2024 from OM04041U manual text/excerpts - direct official PDF not opened (Toyota URL returned 403 earlier, not retried).",
-    "2024 hybrid (i-FORCE MAX): separate hybrid manual not read, so engine-specific fields (oil/coolant capacity, bulbs) = null rather than copying gas values; only shared chassis fields (tires/pressure/lug torque) filled.",
-    "2024 coolantCapacity=null: manual excerpts conflicted (12.6-12.8 qt vs lower figures mixing definitions) - not entered until table read directly. 2024 bulbs=null: LED/dealer-serviced indicated but not verified in manual table.",
-    "oilFilter/airFilter/cabinFilter part numbers, wiper sizes, batteryGroup not printed in manual specifications read = null (battery section gives voltage/charge rate only). wiperRear: pickup, none listed = null.",
+    "2024 hybrid: parts fields filled in parts-catalog pass 2026-12-31 (filters, wipers, 94R/H7 12V battery, LED bulbs). Still null: hybrid oilType/oil capacities/coolantCapacity - hybrid manual figures not read, gas values not copied.",
+    "2024 coolantCapacity still null (manual excerpts conflict). 2024 bulbs filled LED assembly (Toyota pressroom).",
+    "Parts-catalog pass 2026-12-31: oil/air/cabin filter Toyota numbers, wiper sizes (official Toyota chart 2016-23 22/20; 2024 24/20), battery group (2016-23 24F, 2024 94R/H7) filled; wiperRear = none (pickup). Label/VIN checks stated where catalogs split.",
     "LED headlight/fog trims exist on later 3rd-gen years; manual bulb table lists halogen types - value wording preserves that. Tire types are manual Type A/B/C, trim mapping not stated in manual."
   ]
 }

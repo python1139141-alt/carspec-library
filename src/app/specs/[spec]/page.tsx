@@ -6,6 +6,7 @@ import { vehicles, vehicleName, vehiclePath, SITE_URL } from "@/data/cars";
 import { specDefs, specBySlug, answerLine, specStatus, wiperSizesInData, batteryGroupsInData, batteryLabel } from "@/lib/specs";
 import { Breadcrumbs, JsonLd, StatusBadge, breadcrumbJsonLd, SectionHeading } from "@/components/ui";
 import { Reveal } from "@/components/interactive";
+import { SpecIcon, SpecIconBadge } from "@/components/spec-icon";
 
 export function generateStaticParams() {
   return specDefs.map((s) => ({ spec: s.slug }));
@@ -37,9 +38,12 @@ export default async function SpecHubPage({ params }: { params: Promise<{ spec: 
     <div className="mx-auto max-w-[1200px] px-4 py-8 sm:px-6 sm:py-12">
       <JsonLd data={breadcrumbJsonLd(crumbs, SITE_URL)} />
       <Breadcrumbs items={crumbs} />
-      <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[40px]">
-        {def.titleName} by car
-      </h1>
+      <div className="flex items-center gap-4">
+        <SpecIconBadge slug={def.slug} size={26} className="h-14 w-14 rounded-lg" />
+        <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[40px]">
+          {def.titleName} by car
+        </h1>
+      </div>
       <div className="mt-4 max-w-[72ch] space-y-4 text-lg leading-relaxed text-muted">
         {def.hubIntro.map((para, i) => <p key={i}>{para}</p>)}
       </div>
@@ -52,7 +56,7 @@ export default async function SpecHubPage({ params }: { params: Promise<{ spec: 
               <Link
                 key={size}
                 href={`/wiper-size/${size}/`}
-                className="tnum inline-flex min-h-[52px] items-center rounded-md border border-line bg-white px-5 text-lg font-bold text-ink transition hover:border-primary hover:text-primary active:scale-[0.97]"
+                data-stagger className="press tnum inline-flex min-h-[52px] items-center rounded-md border border-line bg-white px-5 text-lg font-bold text-ink hover:border-primary hover:bg-primary-soft hover:text-primary"
               >
                 {size.replace("-", " ")} driver wiper
               </Link>
@@ -69,7 +73,7 @@ export default async function SpecHubPage({ params }: { params: Promise<{ spec: 
               <Link
                 key={group}
                 href={`/battery-size/${group}/`}
-                className="inline-flex min-h-[52px] items-center rounded-md border border-line bg-white px-5 text-lg font-bold text-ink transition hover:border-primary hover:text-primary active:scale-[0.97]"
+                data-stagger className="press inline-flex min-h-[52px] items-center rounded-md border border-line bg-white px-5 text-lg font-bold text-ink hover:border-primary hover:bg-primary-soft hover:text-primary"
               >
                 {batteryLabel(group)}
               </Link>

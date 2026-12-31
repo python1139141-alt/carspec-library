@@ -27,6 +27,14 @@ import ram1500Extract from "./extract/ram-1500.json";
 import corollaExtract from "./extract/corolla.json";
 import equinoxExtract from "./extract/equinox.json";
 import tacomaExtract from "./extract/tacoma.json";
+import rogueExtract from "./extract/extra-rogue.json";
+import altimaExtract from "./extract/extra-altima.json";
+import accordExtract from "./extract/extra-accord.json";
+import modelYExtract from "./extract/extra-model-y.json";
+import wranglerExtract from "./extract/extra-wrangler.json";
+import olderSilveradoExtract from "./extract/older-silverado.json";
+import olderEquinoxExtract from "./extract/older-equinox.json";
+import olderRamExtract from "./extract/older-ram-1500.json";
 
 export type SpecStatus = "verified" | "unverified";
 
@@ -104,6 +112,9 @@ export const makes: Make[] = [
   { id: "ford", name: "Ford", slug: "ford", country: "USA" },
   { id: "chevrolet", name: "Chevrolet", slug: "chevrolet", country: "USA" },
   { id: "ram", name: "Ram", slug: "ram", country: "USA" },
+  { id: "nissan", name: "Nissan", slug: "nissan", country: "Japan" },
+  { id: "tesla", name: "Tesla", slug: "tesla", country: "USA" },
+  { id: "jeep", name: "Jeep", slug: "jeep", country: "USA" },
 ];
 
 export const models: Model[] = [
@@ -118,7 +129,7 @@ export const models: Model[] = [
   },
   {
     id: "silverado", makeId: "chevrolet", name: "Silverado 1500", slug: "silverado",
-    generation: "4th generation (2019– )", yearsLabel: "2019–2024 in this library",
+    generation: "K2XX (2014–2018) & 4th (2019– )", yearsLabel: "2016, 2018–2024 in this library",
     bodyType: "Full-size pickup", image: "/images/chevrolet-silverado.jpg",
     imageAlt: "Chevrolet Silverado 1500 pickup truck", imageIsDummy: false,
     photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Silverado_1500_High_Country,_front_10.25.20.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
@@ -140,12 +151,12 @@ export const models: Model[] = [
     bodyType: "Compact SUV", image: "/images/honda-cr-v.jpg",
     imageAlt: "Honda CR-V compact SUV", imageIsDummy: false,
     photoCredit: { author: "© M 93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg", licence: "CC BY-SA 3.0 de", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
-    rivals: ["rav4", "equinox"],
+    rivals: ["rav4", "rogue"],
     blurb: "Honda's compact SUV. The 1.5 turbo, the older 2.4 and the hybrid each have their own oil capacity and transmission fluid.",
   },
   {
     id: "ram-1500", makeId: "ram", name: "1500", slug: "1500",
-    generation: "DT (2019– )", yearsLabel: "2019–2024 in this library",
+    generation: "DS (to 2018) & DT (2019– )", yearsLabel: "2018–2024 in this library",
     bodyType: "Full-size pickup", image: "/images/ram-1500.jpg",
     imageAlt: "Ram 1500 pickup truck", imageIsDummy: false,
     photoCredit: { author: "Kevauto", commonsUrl: "https://commons.wikimedia.org/wiki/File:2019_Ram_1500_Laramie,_front_2.28.20.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
@@ -158,7 +169,7 @@ export const models: Model[] = [
     bodyType: "Midsize sedan", image: "/images/toyota-camry.jpg",
     imageAlt: "Toyota Camry midsize sedan", imageIsDummy: false,
     photoCredit: { author: "EurovisionNim", commonsUrl: "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-11-02)_01.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
-    rivals: ["civic", "corolla"],
+    rivals: ["accord", "altima"],
     blurb: "Toyota's midsize sedan and America's best-selling car. The 4-cylinder takes 0W-16, the V6 takes 0W-20, and the hybrid differs again — checked engine by engine against the owner's manual.",
   },
   {
@@ -181,7 +192,7 @@ export const models: Model[] = [
   },
   {
     id: "equinox", makeId: "chevrolet", name: "Equinox", slug: "equinox",
-    generation: "3rd generation (2018–2024)", yearsLabel: "2018–2024 in this library",
+    generation: "2nd (2010–2017) & 3rd (2018–2024)", yearsLabel: "2016–2024 in this library",
     bodyType: "Compact SUV", image: "/images/chevrolet-equinox.jpg",
     imageAlt: "Chevrolet Equinox compact SUV", imageIsDummy: false,
     photoCredit: { author: "© M 93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Chevrolet_Equinox_LT_(III,_Facelift)_%E2%80%93_f_05102022.jpg", licence: "CC BY-SA 3.0 de", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en" },
@@ -196,6 +207,51 @@ export const models: Model[] = [
     photoCredit: { author: "Alexander-93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_(N300)_TRD_1X7A2438.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
     rivals: ["f-150", "silverado"],
     blurb: "Toyota's midsize pickup. The long-running 3.5 V6 gave way to a turbo four-cylinder and hybrid for 2024, with a new lug torque figure to match.",
+  },
+  {
+    id: "rogue", makeId: "nissan", name: "Rogue", slug: "rogue",
+    generation: "T33 (2021– )", yearsLabel: "2021–2025 in this library",
+    bodyType: "Compact SUV", image: "/images/nissan-rogue.jpg",
+    imageAlt: "Nissan Rogue compact SUV", imageIsDummy: false,
+    photoCredit: { author: "OWS Photography", commonsUrl: "https://commons.wikimedia.org/wiki/File:Nissan_Rogue_(T33)_Washington_DC_Metro_Area,_USA.jpg", licence: "CC BY 4.0", licenceUrl: "https://creativecommons.org/licenses/by/4.0" },
+    rivals: ["rav4", "cr-v", "equinox"],
+    blurb: "Nissan's compact SUV. The 2.5-litre engine ran for 2021 only; from 2022 a 1.5-litre VC-Turbo three-cylinder took over, with its own oil grade wording each year.",
+  },
+  {
+    id: "altima", makeId: "nissan", name: "Altima", slug: "altima",
+    generation: "L34 (2019– )", yearsLabel: "2019–2025 in this library",
+    bodyType: "Midsize sedan", image: "/images/nissan-altima.jpg",
+    imageAlt: "Nissan Altima midsize sedan", imageIsDummy: false,
+    photoCredit: { author: "Dinkun Chen", commonsUrl: "https://commons.wikimedia.org/wiki/File:NISSAN_ALTIMA_(L34)_China_(5).jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["camry", "accord"],
+    blurb: "Nissan's midsize sedan. The 2.0 VC-Turbo ran alongside the 2.5 until 2024, and the 2.5 oil capacity changed for 2025 — year matters here.",
+  },
+  {
+    id: "accord", makeId: "honda", name: "Accord", slug: "accord",
+    generation: "11th generation (2023– )", yearsLabel: "2023–2025 in this library",
+    bodyType: "Midsize sedan", image: "/images/honda-accord.jpg",
+    imageAlt: "Honda Accord midsize sedan", imageIsDummy: false,
+    photoCredit: { author: "MercurySable99", commonsUrl: "https://commons.wikimedia.org/wiki/File:2024_Honda_Accord_EX,_front_left,_03-21-2026.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["camry", "altima"],
+    blurb: "Honda's midsize sedan, sold as a 1.5 turbo and a 2.0 hybrid. The two powertrains take different oil amounts and transmission fluids.",
+  },
+  {
+    id: "model-y", makeId: "tesla", name: "Model Y", slug: "model-y",
+    generation: "2020–2024 manual edition", yearsLabel: "2020–2024 in this library",
+    bodyType: "Electric compact SUV", image: "/images/tesla-model-y.jpg",
+    imageAlt: "Tesla Model Y electric compact SUV", imageIsDummy: false,
+    photoCredit: { author: "Alexander-93", commonsUrl: "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_1X7A7391.jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["rav4", "cr-v"],
+    blurb: "Tesla's electric compact SUV. No engine oil at all — the specs that matter are tire sizes and pressure, the low-voltage battery, coolant and lug torque, straight from Tesla's manual.",
+  },
+  {
+    id: "wrangler", makeId: "jeep", name: "Wrangler", slug: "wrangler",
+    generation: "JL (2018– )", yearsLabel: "2022–2023 in this library",
+    bodyType: "Off-road SUV", image: "/images/jeep-wrangler.jpg",
+    imageAlt: "Jeep Wrangler off-road SUV", imageIsDummy: false,
+    photoCredit: { author: "Matti Blume", commonsUrl: "https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Rubicon,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1811).jpg", licence: "CC BY-SA 4.0", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+    rivals: ["tacoma"],
+    blurb: "Jeep's off-road SUV with a turbo four, a V6 and a diesel in these years — three very different oil grades and capacities under one nameplate.",
   },
 ];
 
@@ -220,17 +276,28 @@ interface Extract {
   }[];
 }
 
+function mergeExtracts(...parts: Extract[]): Extract {
+  const years = parts.flatMap((part) => part.years);
+  years.sort((a, b) => a.year - b.year);
+  return { years };
+}
+
 const extracts: Record<string, Extract> = {
   camry: camryExtract as Extract,
   rav4: rav4Extract as Extract,
   civic: civicExtract as Extract,
   "f-150": f150Extract as Extract,
-  silverado: silveradoExtract as Extract,
+  silverado: mergeExtracts(olderSilveradoExtract as Extract, silveradoExtract as Extract),
   "cr-v": crvExtract as Extract,
-  "ram-1500": ram1500Extract as Extract,
+  "ram-1500": mergeExtracts(olderRamExtract as Extract, ram1500Extract as Extract),
   corolla: corollaExtract as Extract,
-  equinox: equinoxExtract as Extract,
+  equinox: mergeExtracts(olderEquinoxExtract as Extract, equinoxExtract as Extract),
   tacoma: tacomaExtract as Extract,
+  rogue: rogueExtract as Extract,
+  altima: altimaExtract as Extract,
+  accord: accordExtract as Extract,
+  "model-y": modelYExtract as Extract,
+  wrangler: wranglerExtract as Extract,
 };
 
 const SPEC_FIELDS: (keyof EngineSpecs)[] = [

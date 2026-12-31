@@ -1,0 +1,259 @@
+{
+  "model": "Chevrolet Equinox older years (2nd generation, US market)",
+  "years": [
+    {
+      "year": 2016,
+      "engines": [
+        {
+          "id": "2.4L-L4",
+          "name": "2.4L 4-cylinder gas",
+          "trims": "LS / LT / LTZ (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.0 qt (4.7 L)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": {
+              "value": "H8LL front fog lamp (headlamp bulbs dealer-listed in manual)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix per manual",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "8.2 qt (7.8 L)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m) per manual capacities table",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.6L-V6",
+          "name": "3.6L V6 gas",
+          "trims": "LT / LTZ (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": {
+              "value": "H8LL front fog lamp (headlamp bulbs dealer-listed in manual)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix per manual",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "10.8 qt (10.2 L)",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m) per manual capacities table",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2016 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2016/Chevrolet/Equinox/2k16equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "engines": [
+        {
+          "id": "2.4L-L4",
+          "name": "2.4L 4-cylinder gas",
+          "trims": "LS / LT / LTZ (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "5.0 qt (4.7 L)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": {
+              "value": "H8LL front fog lamp (headlamp bulbs dealer-listed in manual)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix per manual",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "8.2 qt (7.8 L)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m) per manual capacities table",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "3.6L-V6",
+          "name": "3.6L V6 gas",
+          "trims": "LT / LTZ (US, by year)",
+          "specs": {
+            "oilType": {
+              "value": "SAE 5W-30 meeting dexos1 specification",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithFilter": {
+              "value": "6.0 qt (5.7 L)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "oilCapacityWithoutFilter": null,
+            "oilFilter": null,
+            "tireSizes": null,
+            "tirePressure": null,
+            "wiperDriver": null,
+            "wiperPassenger": null,
+            "wiperRear": null,
+            "batteryGroup": null,
+            "bulbLowBeam": null,
+            "bulbHighBeam": null,
+            "bulbFog": {
+              "value": "H8LL front fog lamp (headlamp bulbs dealer-listed in manual)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": null,
+            "cabinFilter": null,
+            "coolantType": {
+              "value": "DEX-COOL (silicate-free) coolant, 50/50 mix per manual",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "coolantCapacity": {
+              "value": "10.8 qt (10.2 L)",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "lugTorque": {
+              "value": "140 lb-ft (190 N·m) per manual capacities table",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "transmissionFluid": {
+              "value": "DEXRON-VI Automatic Transmission Fluid",
+              "source": "Chevrolet 2017 Equinox Owner Manual (official GM PDF), Technical Data / Capacities",
+              "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2017/Chevrolet/Equinox/2k17equinox1stPrint.pdf",
+              "lastChecked": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  Droplets, CircleDot, CloudRainWind, BatteryCharging, Lightbulb,
-  Filter, Thermometer, Wrench, ShieldCheck, FileSearch, CalendarCheck2,
-  ArrowRight, BookOpen,
+  ShieldCheck, FileSearch, CalendarCheck2, ArrowRight, BookOpen,
 } from "lucide-react";
+import { SpecIconBadge } from "@/components/spec-icon";
 import { makes, models, vehicles, makeById, vehiclesOfModel, vehicleName, vehiclePath, vehicleStatus } from "@/data/cars";
 import { specDefs } from "@/lib/specs";
 import { guides } from "@/data/guides";
@@ -14,17 +13,6 @@ import { CarImage, SectionHeading, StatusBadge } from "@/components/ui";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-};
-
-const specIcons: Record<string, typeof Droplets> = {
-  "oil-capacity": Droplets,
-  "tire-size": CircleDot,
-  "wiper-size": CloudRainWind,
-  "battery-size": BatteryCharging,
-  "bulb-type": Lightbulb,
-  filters: Filter,
-  coolant: Thermometer,
-  "lug-nut-torque": Wrench,
 };
 
 const popularIds = ["f-150", "rav4", "camry", "civic", "cr-v", "silverado"];
@@ -44,7 +32,7 @@ export default function HomePage() {
             <div className="grid items-start gap-10 lg:grid-cols-[1.25fr_1fr]">
               <div>
                 <p data-hero className="mb-4 inline-flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1.5 text-sm font-semibold text-primary">
-                  <ShieldCheck size={16} aria-hidden /> Sourced from owner manuals
+                  <ShieldCheck size={16} strokeWidth={2} absoluteStrokeWidth aria-hidden /> Sourced from owner manuals
                 </p>
                 <h1 data-hero className="max-w-xl text-[40px] font-extrabold leading-[1.08] tracking-tight text-ink sm:text-[56px]">
                   Find your car&apos;s exact maintenance specs
@@ -105,8 +93,9 @@ export default function HomePage() {
               return (
                 <Link
                   key={model.id}
+                  data-stagger
                   href={`/${make.slug}/${model.slug}/`}
-                  className={`group overflow-hidden rounded-lg border border-line bg-white transition duration-300 hover:border-primary/50 hover:shadow-[0_12px_28px_rgba(20,32,43,0.10)] ${i === 0 ? "sm:col-span-2 lg:col-span-1" : ""}`}
+                  className={`card-hover group overflow-hidden rounded-lg border border-line bg-white hover:border-primary/50 ${i === 0 ? "sm:col-span-2 lg:col-span-1" : ""}`}
                 >
                   <CarImage model={model} />
                   <div className="p-5">
@@ -138,16 +127,14 @@ export default function HomePage() {
             />
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {specDefs.map((spec) => {
-                const Icon = specIcons[spec.slug];
                 return (
                   <Link
                     key={spec.slug}
+                    data-stagger
                     href={spec.hubPath}
-                    className="group flex min-h-[76px] items-center gap-4 rounded-md border border-line bg-white px-5 py-4 transition duration-300 hover:border-primary/50 hover:shadow-[0_8px_20px_rgba(20,32,43,0.08)] active:scale-[0.99]"
+                    className="card-hover group flex min-h-[76px] items-center gap-4 rounded-md border border-line bg-white px-5 py-4 hover:border-primary/50"
                   >
-                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-md bg-primary-soft text-primary transition group-hover:bg-primary group-hover:text-white">
-                      <Icon size={22} strokeWidth={2} aria-hidden />
-                    </span>
+                    <SpecIconBadge slug={spec.slug} />
                     <span>
                       <span className="block font-bold text-ink group-hover:text-primary">{spec.titleName}</span>
                       <span className="block text-sm text-muted">By car, with sources</span>
@@ -168,7 +155,7 @@ export default function HomePage() {
             {makes.map((make) => {
               const makeModels = models.filter((m) => m.makeId === make.id);
               return (
-                <Link key={make.id} href={`/make/${make.slug}/`} className="group bg-white p-5 transition hover:bg-primary-soft/60">
+                <Link key={make.id} data-stagger href={`/make/${make.slug}/`} className="group bg-white p-5 transition-colors duration-200 hover:bg-primary-soft/60 active:bg-primary-soft">
                   <span className="flex items-center justify-between">
                     <span className="text-lg font-bold text-ink group-hover:text-primary">{make.name}</span>
                     <ArrowRight size={18} aria-hidden className="text-muted transition group-hover:translate-x-1 group-hover:text-primary" />
@@ -197,7 +184,7 @@ export default function HomePage() {
                   Ours come from owner manuals and official maker sources, and each page shows
                   where its numbers came from.
                 </p>
-                <Link href="/how-we-verify/" className="mt-5 inline-flex min-h-[48px] items-center gap-2 rounded-md bg-primary px-5 font-semibold text-white transition hover:bg-primary-dark active:scale-[0.97]">
+                <Link href="/how-we-verify/" className="press mt-5 inline-flex min-h-[48px] items-center gap-2 rounded-md bg-primary px-5 font-semibold text-white shadow-[0_8px_20px_rgba(11,95,165,0.25)] hover:bg-primary-dark">
                   Read the verification process <ArrowRight size={18} aria-hidden />
                 </Link>
               </div>
@@ -207,8 +194,8 @@ export default function HomePage() {
                   { icon: CalendarCheck2, title: "Source and date", text: "Every spec group names its source and the date it was last checked, right under the table." },
                   { icon: ShieldCheck, title: "No guessing", text: "Every number is checked against the owner's manual or official maker data. Anything the manual does not state says “Not verified yet” — never a guess dressed up as fact." },
                 ].map((item) => (
-                  <li key={item.title} className="rounded-md border border-line bg-white p-5">
-                    <item.icon size={24} strokeWidth={2} aria-hidden className="text-primary" />
+                  <li key={item.title} data-stagger className="card-hover rounded-md border border-line bg-white p-5">
+                    <item.icon size={24} strokeWidth={2} absoluteStrokeWidth aria-hidden className="text-primary" />
                     <h3 className="mt-3 font-bold text-ink">{item.title}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-muted">{item.text}</p>
                   </li>
@@ -227,8 +214,8 @@ export default function HomePage() {
               <SectionHeading title="Recently checked" sub="Latest pages added or re-verified in the library." />
               <ul className="divide-y divide-line border-y border-line">
                 {recent.map((veh) => (
-                  <li key={`${veh.modelId}-${veh.year}`}>
-                    <Link href={vehiclePath(veh)} className="group flex min-h-[56px] items-center justify-between gap-3 py-3">
+                  <li key={`${veh.modelId}-${veh.year}`} data-stagger>
+                    <Link href={vehiclePath(veh)} className="group flex min-h-[56px] items-center justify-between gap-3 px-2 py-3 transition-colors hover:bg-surface">
                       <span className="font-semibold text-ink group-hover:text-primary">{vehicleName(veh)}</span>
                       <span className="flex items-center gap-3">
                         <StatusBadge status={vehicleStatus(veh)} />
@@ -243,9 +230,9 @@ export default function HomePage() {
               <SectionHeading title="Guides" sub="Short, plain explanations of the numbers behind the specs." href="/guides/" linkLabel="All guides" />
               <ul className="space-y-3">
                 {guides.map((guide) => (
-                  <li key={guide.slug}>
-                    <Link href={`/guides/${guide.slug}/`} className="group flex gap-4 rounded-md border border-line bg-white p-5 transition hover:border-primary/50">
-                      <BookOpen size={22} aria-hidden className="mt-0.5 shrink-0 text-primary" />
+                  <li key={guide.slug} data-stagger>
+                    <Link href={`/guides/${guide.slug}/`} className="card-hover group flex gap-4 rounded-md border border-line bg-white p-5 hover:border-primary/50">
+                      <BookOpen size={22} strokeWidth={2} absoluteStrokeWidth aria-hidden className="mt-0.5 shrink-0 text-primary" />
                       <span>
                         <span className="block font-bold text-ink group-hover:text-primary">{guide.title}</span>
                         <span className="mt-1 block text-sm leading-relaxed text-muted">{guide.description}</span>

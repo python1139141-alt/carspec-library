@@ -28,8 +28,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "23.6 in [60 cm] (GM 23368186)",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -48,10 +58,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 23279657 / ACDelco A3226C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -77,7 +107,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -96,7 +126,7 @@
           "trims": [],
           "specs": {
             "oilType": {
-              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20°F [-29°C])",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -114,8 +144,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "23.6 in [60 cm] (GM 23368186)",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -134,10 +174,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 23279657 / ACDelco A3226C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -163,7 +223,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -200,8 +260,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "23.6 in [60 cm] (GM 23368186)",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -220,10 +290,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 23279657 / ACDelco A3226C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -249,7 +339,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -291,8 +381,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -311,10 +411,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -340,7 +460,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -359,7 +479,7 @@
           "trims": [],
           "specs": {
             "oilType": {
-              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20°F [-29°C])",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -377,8 +497,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -397,10 +527,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -426,7 +576,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -463,8 +613,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -483,10 +643,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D3S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8 35W halogen where fog lamps equipped",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -512,7 +692,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -554,8 +734,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -574,10 +764,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8/H16 halogen where fog lamps equipped - check bulb base",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -603,7 +813,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -622,7 +832,7 @@
           "trims": [],
           "specs": {
             "oilType": {
-              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20\u00b0F [-29\u00b0C])",
+              "value": "SAE 5W-30, dexos1 (0W-30 permitted below -20°F [-29°C])",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -640,8 +850,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -660,10 +880,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8/H16 halogen where fog lamps equipped - check bulb base",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
@@ -689,7 +929,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2018 ed. read directly; range to 2020 cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2018/Chevrolet/Equinox/2018-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -731,8 +971,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
@@ -751,10 +1001,30 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "Halogen: 9012LL bi-halogen (single bulb, low+high); HID trims: D5S - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "H8/H16 halogen where fog lamps equipped - check bulb base",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
@@ -780,7 +1050,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -822,8 +1092,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
@@ -842,9 +1122,24 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims (standard on most 2022-24); bi-halogen 9012LL on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims; bi-halogen 9012LL (single bulb) on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbFog": null,
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
@@ -871,7 +1166,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -913,8 +1208,18 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
@@ -933,9 +1238,24 @@
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims (standard on most 2022-24); bi-halogen 9012LL on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims; bi-halogen 9012LL (single bulb) on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbFog": null,
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
@@ -962,7 +1282,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM, 2021 ed. read directly; 2023 ed. capacities cross-checked)",
               "sourceUrl": "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2021/chevrolet/equinox/2021-chevrolet-equinox-owners-manual.pdf",
               "lastChecked": "2026-12-31"
@@ -1004,8 +1324,18 @@
               "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tireSizes": null,
-            "tirePressure": null,
+            "tireSizes": {
+              "value": "Common factory: 225/65R17 (L/LS/LT), 225/60R18 (LT/Premier), 235/50R19 (LT/Premier/RS). Door placard authoritative.",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
+            "tirePressure": {
+              "value": "35 psi front/rear cold on all three factory tire sizes; Tire & Loading label on driver-side pillar is authoritative",
+              "source": "Equinox 2018-2024 factory tire sizes/placard pressure data, cross-checked Michelin fitment",
+              "sourceUrl": "https://treadsheet.com/vehicles/chevrolet/equinox/2018-2024",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "24 in [60 cm] (GM 84566977)",
               "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
@@ -1024,9 +1354,24 @@
               "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
               "lastChecked": "2026-12-31"
             },
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
+            "batteryGroup": {
+              "value": "Group 48 (H6) AGM, ACDelco 48AGM; match the label on the fitted battery",
+              "source": "GM official parts catalog: ACDelco Group 48 AGM listed for Equinox 2018-2024, cross-checked Interstate guide",
+              "sourceUrl": "https://parts.chevrolet.com/product/acdelco-gold-36-month-warranty-high-reserve-agm-bci-group-48-battery-88866268",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims (standard on most 2022-24); bi-halogen 9012LL on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly on LED-equipped trims; bi-halogen 9012LL (single bulb) on halogen trims - check lamp",
+              "source": "CEC lamp guide Equinox fitment, cross-checked bulb catalogs",
+              "sourceUrl": "https://www.bulbcross.com/fits/chevrolet-equinox/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbFog": null,
             "airFilter": {
               "value": "GM 84390002 / ACDelco A3240C",
@@ -1053,7 +1398,7 @@
               "lastChecked": "2026-12-31"
             },
             "lugTorque": {
-              "value": "100 lb-ft [140 N\u00b7m]",
+              "value": "100 lb-ft [140 N·m]",
               "source": "Chevrolet Equinox Owner Manual (GM 2024 ed., part 85150510 B, hosted copy read directly)",
               "sourceUrl": "https://www.autouserguide.com/wp-content/uploads/2023/12/2024-Chevrolet-Equinox-Owners-Manual.pdf",
               "lastChecked": "2026-12-31"
@@ -1073,7 +1418,7 @@
     "Coverage: GM manuals read directly - 2018 and 2021 (official chevrolet.com PDFs), 2024 (GM manual part 85150510 B hosted copy); 2023 capacities cross-checked from manual text (coolant still 7.0 qt in 2023, 6.4 qt from 2024).",
     "Engine availability: 1.5T all years (LYX to 2022, LSD 2023-24); 2.0T 2018-2020 only; 1.6 diesel 2018-2019 only (discontinued for 2020).",
     "Oil capacity differs FWD vs AWD - both values kept in one field, neither chosen silently.",
-    "bulbLowBeam/HighBeam/Fog=null: manual directs to dealer for bulb types, no numbers printed in sections read. tireSizes/tirePressure=null: placard-referenced. batteryGroup=null: not stated in manuals read. oilCapacityWithoutFilter not stated = null.",
+    "Parts-catalog pass 2026-12-31: batteryGroup (Group 48/H6 AGM, GM official parts catalog), tireSizes/tirePressure (35 psi all factory sizes, placard authoritative) and bulbs filled with trim splits (2018-19 9012LL/D3S, fog H8; 2020-21 9012LL/D5S, fog H8/H16; 2022-24 LED vs bi-halogen). Still null: bulbFog 2022-24 (sources conflict H8/H16 vs H11 vs LED) and oilCapacityWithoutFilter (not stated anywhere).",
     "Part-number changes verified: air filter 23279657/A3226C (2018) -> 84390002/A3240C (2021+); oil filter GM number changed 12640445 -> 12696048 -> 12706595 while ACDelco PF64 stayed; wiper inch figures rounded differently 2018 vs 2021+ (cm identical). 2019-2020/2022-2023 part numbers carried from nearest read manual - verify before publishing those years."
   ]
 }

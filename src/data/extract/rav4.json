@@ -856,7 +856,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2021-owners-manual/56",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
+            "bulbFog": {
+              "value": "H16 halogen 19W if fog lamps equipped (2021 Prime); check lamp before ordering",
+              "source": "RAV4 Prime manual bulb data + LED fog assembly fitment listings 2022-2025, cross-checked",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "Toyota 17801-F0020 (also listed 17801-77050)",
               "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
@@ -1236,7 +1241,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2022-owners-manual/17/?srch=rear",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
+            "bulbFog": {
+              "value": "LED fog lamp assembly, no replaceable bulb (2022+ Prime/PHEV where equipped)",
+              "source": "RAV4 Prime manual bulb data + LED fog assembly fitment listings 2022-2025, cross-checked",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "Toyota 17801-F0020 (also listed 17801-77050)",
               "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
@@ -1617,7 +1627,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/toyota-rav4-prime-2023-owners-manual/59",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
+            "bulbFog": {
+              "value": "LED fog lamp assembly, no replaceable bulb (2022+ Prime/PHEV where equipped)",
+              "source": "RAV4 Prime manual bulb data + LED fog assembly fitment listings 2022-2025, cross-checked",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "Toyota 17801-F0020 (also listed 17801-77050)",
               "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
@@ -1998,7 +2013,12 @@
               "sourceUrl": "https://www.manua.ls/toyota/rav4-prime-2024/manual?p=584",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
+            "bulbFog": {
+              "value": "LED fog lamp assembly, no replaceable bulb (2022+ Prime/PHEV where equipped)",
+              "source": "RAV4 Prime manual bulb data + LED fog assembly fitment listings 2022-2025, cross-checked",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "Toyota 17801-F0020 (also listed 17801-77050)",
               "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
@@ -2377,7 +2397,12 @@
               "sourceUrl": "https://www.manua.ls/toyota/rav4-plug-in-hybrid-2025/manual?p=582",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
+            "bulbFog": {
+              "value": "LED fog lamp assembly, no replaceable bulb (2022+ Prime/PHEV where equipped)",
+              "source": "RAV4 Prime manual bulb data + LED fog assembly fitment listings 2022-2025, cross-checked",
+              "sourceUrl": "https://www.japanesecarmods.com/guides/toyota-rav4-parts-that-fit",
+              "lastChecked": "2026-12-31"
+            },
             "airFilter": {
               "value": "Toyota 17801-F0020 (also listed 17801-77050)",
               "source": "Toyota dealer parts catalog (Ed Martin Toyota, genuine Toyota part numbers by engine/year, confirm by VIN) cross-checked vs multiple OEM listings",
@@ -2427,7 +2452,7 @@
     "CONFLICTS rejected: retailer/generic pages claiming single tire pressure (35 or 36 psi for all), H11 fog bulb, cartridge oil filter 04152-YZZA1, 0W-20 as primary oil, hybrid coolant 7.1 qt for 2022+ - all contradict owner's manuals. Tire pressure genuinely varies by wheel type (33/35/36 psi) with no trim mapping in manual, so placard instruction is part of the value.",
     "Owner's manual does NOT list: oil/air/cabin filter part numbers, battery group size, wiper blade lengths. Those fields use Toyota bulletin/dealer parts catalog (filters), Toyota battery application data + manual location (battery), and Rain-X/Bosch manufacturer fitment (wipers), each labelled as such in source - never a single retailer.",
     "Battery group is package-dependent (gas H5 vs H6 EFB stop-start; hybrid H4 vs H5) - value states options and label check instead of one guessed size. Prime/PHEV LN2/H5 55Ah 345CCA is manual-stated.",
-    "Prime/PHEV bulbFog is null: 2021-2025 Prime manuals' fog bulb entry could not be verified from fetched pages (gas/hybrid H16->LED change not assumed to apply). Site should show 'Not verified yet'.",
+    "Parts-catalog pass 2026-12-31: Prime/PHEV bulbFog filled - 2021 H16 halogen if equipped, 2022-2025 LED fog assembly (manual bulb data + LED assembly fitment cross-check). No null fields remain in this file.",
     "Prime coolant (8.7+2.1 qt) and hybrid transmission (4.6 qt) differ from regular hybrid - kept as separate engine entry 2021-2025. 2025 renamed RAV4 Plug-in Hybrid in US.",
     "Trim lists are US trim availability by year for orientation; tireSizes value gives size per trim group. Adventure/TRD Off-Road ended after 2024; Hybrid SE from 2022, Woodland from 2023, Hybrid XLE Premium from 2021."
   ]

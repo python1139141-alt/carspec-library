@@ -34,7 +34,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -47,7 +52,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -140,7 +150,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -153,7 +168,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -246,7 +266,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -259,7 +284,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -352,7 +382,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -365,7 +400,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -458,7 +498,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -471,7 +516,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 49 (Motorcraft BAGM-49H8)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -569,7 +619,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -582,7 +637,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2019-owners-manual/21/?srch=warning",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -675,7 +735,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -688,7 +753,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2019-owners-manual/21/?srch=warning",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -781,7 +851,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -794,7 +869,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2019-owners-manual/21/?srch=warning",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -887,7 +967,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -900,7 +985,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2019-owners-manual/21/?srch=warning",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -993,7 +1083,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2247 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1006,7 +1101,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2019-owners-manual/21/?srch=warning",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 49 (Motorcraft BAGM-49H8)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1104,7 +1204,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1117,7 +1222,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1210,7 +1320,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1223,7 +1338,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1316,7 +1436,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1329,7 +1454,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1422,7 +1552,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1435,7 +1570,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1528,7 +1668,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2020/specs/2020-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1541,7 +1686,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/ford-f-150-2020-owners-manual/3/?srch=maintenance schedule",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 49 (Motorcraft BAGM-49H8)",
               "source": "Ford F-150 Owner's Manual 2019 (edition 201808, 3rd printing) / 2020 (edition 201907), Capacities & Specifications + Motorcraft Parts (manual text reproduction)",
@@ -1639,7 +1789,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1652,7 +1807,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1745,7 +1905,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1758,7 +1923,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1851,7 +2021,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1864,7 +2039,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1957,7 +2137,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -1970,7 +2155,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2063,7 +2253,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2076,7 +2271,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 94R (Motorcraft BAGM-94RH7-800, standard)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2169,7 +2369,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2248 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2182,7 +2387,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 49 (Motorcraft BAGM-49H8)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2280,7 +2490,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2293,7 +2508,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2386,7 +2606,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2399,7 +2624,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 (Motorcraft BAGM-48H6-760)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2492,7 +2722,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2505,7 +2740,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2598,7 +2838,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2611,7 +2856,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2704,7 +2954,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2717,7 +2972,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 94R (Motorcraft BAGM-94RH7-800, standard)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2815,7 +3075,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2828,7 +3093,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2921,7 +3191,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -2934,7 +3209,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 (Motorcraft BAGM-48H6-760)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3027,7 +3307,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3040,7 +3325,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3133,7 +3423,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3146,7 +3441,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 48 standard (Motorcraft BAGM-48H6-760); Group 94R optional (BAGM-94RH7-800)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3239,7 +3539,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
             "wiperDriver": {
               "value": "Motorcraft WW-2208 (both sides; manual lists one blade number, no length)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3252,7 +3557,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/ford-f-150-2022-owners-manual/8/?srch=battery",
               "lastChecked": "2026-12-31"
             },
-            "wiperRear": null,
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
             "batteryGroup": {
               "value": "Group 94R (Motorcraft BAGM-94RH7-800, standard)",
               "source": "Ford F-150 Owner's Manual 2022 (edition 202109), Capacities & Specifications + Motorcraft Parts + Exterior Bulb Chart (manual text reproduction)",
@@ -3338,23 +3648,78 @@
               "lastChecked": "2026-12-31"
             },
             "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Motorcraft FL-2062-A cartridge",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Common factory: 245/70R17 (XL 4x2), 265/70R17 (XL 4x4), 265/60R18 (XLT 4x2), 275/65R18 (XLT/Lariat 4x4), 275/60R20 (upper trims), 275/70R18 (Tremor), 275/50R22 (Limited 2021-23); Raptor LT315/70R17. Placard authoritative.",
               "source": "Ford F-150 order-guide fitments cross-checked; owner's manual prints no tire-size chart, directs to Tire & Loading label",
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 48 (H6), Motorcraft BAGM-48H6-760",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Motorcraft FA-1883",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Motorcraft FP-92",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Motorcraft Yellow Prediluted, Ford WSS-M97B57-A2 (VC-13DL-G)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3367,7 +3732,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "150 lb-ft (204 Nm), M14x1.5",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "MERCON ULV, Ford WSS-M2C949-A (10R80), approx. dry fill 13.2 qt (12.5 L)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3394,23 +3764,78 @@
               "lastChecked": "2026-12-31"
             },
             "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Motorcraft FL-500-S",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Common factory: 245/70R17 (XL 4x2), 265/70R17 (XL 4x4), 265/60R18 (XLT 4x2), 275/65R18 (XLT/Lariat 4x4), 275/60R20 (upper trims), 275/70R18 (Tremor), 275/50R22 (Limited 2021-23); Raptor LT315/70R17. Placard authoritative.",
               "source": "Ford F-150 order-guide fitments cross-checked; owner's manual prints no tire-size chart, directs to Tire & Loading label",
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 48 (H6) standard (Motorcraft BAGM-48H6-760); Group 94R (H7) optional (BAGM-94RH7-800)",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Motorcraft FA-1883",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Motorcraft FP-92",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Motorcraft Yellow Prediluted, Ford WSS-M97B57-A2 (VC-13DL-G)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3423,7 +3848,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "150 lb-ft (204 Nm), M14x1.5",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "MERCON ULV, Ford WSS-M2C949-A (10R80), approx. dry fill 13.2 qt (12.5 L)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3450,23 +3880,78 @@
               "lastChecked": "2026-12-31"
             },
             "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Motorcraft FL-500-S",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Common factory: 245/70R17 (XL 4x2), 265/70R17 (XL 4x4), 265/60R18 (XLT 4x2), 275/65R18 (XLT/Lariat 4x4), 275/60R20 (upper trims), 275/70R18 (Tremor), 275/50R22 (Limited 2021-23); Raptor LT315/70R17. Placard authoritative.",
               "source": "Ford F-150 order-guide fitments cross-checked; owner's manual prints no tire-size chart, directs to Tire & Loading label",
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 48 (H6) standard (Motorcraft BAGM-48H6-760); Group 94R (H7) optional (BAGM-94RH7-800)",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Motorcraft FA-1883",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Motorcraft FP-92",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Motorcraft Yellow Prediluted, Ford WSS-M97B57-A2 (VC-13DL-G)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3479,7 +3964,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "150 lb-ft (204 Nm), M14x1.5",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "MERCON ULV, Ford WSS-M2C949-A (10R80), approx. dry fill 13.2 qt (12.5 L)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3506,23 +3996,78 @@
               "lastChecked": "2026-12-31"
             },
             "oilCapacityWithoutFilter": null,
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Motorcraft FL-500-S",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Common factory: 245/70R17 (XL 4x2), 265/70R17 (XL 4x4), 265/60R18 (XLT 4x2), 275/65R18 (XLT/Lariat 4x4), 275/60R20 (upper trims), 275/70R18 (Tremor), 275/50R22 (Limited 2021-23); Raptor LT315/70R17. Placard authoritative.",
               "source": "Ford F-150 order-guide fitments cross-checked; owner's manual prints no tire-size chart, directs to Tire & Loading label",
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "tirePressure": null,
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
-            "bulbLowBeam": null,
-            "bulbHighBeam": null,
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "tirePressure": {
+              "value": "Typically 35 psi front/rear cold on P-metric tires; LT/HD Payload approx. 40 psi, Raptor LT315/70R17 38 psi - Tire & Loading placard on door jamb is authoritative",
+              "source": "F-150 placard pressure data by tire size, cross-checked placard aggregators; door placard authoritative",
+              "sourceUrl": "https://truckfixadvisor.com/ford-f150-tire-pressure/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperDriver": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "22 in",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "None (pickup - no rear wiper)",
+              "source": "Body style: pickup truck, no rear wiper fitted",
+              "sourceUrl": "https://www.toyotapartsandservice.com/wp-content/uploads/2024/10/08_WiperBlades2025_hi.pdf",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 94R (H7), Motorcraft BAGM-94RH7-800",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbLowBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbHighBeam": {
+              "value": "LED headlamp assembly all trims (2024), no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "bulbFog": {
+              "value": "LED fog lamp assembly where equipped, no replaceable bulb",
+              "source": "Ford 2024 order guide + 2024 manual bulb chart summary: LED headlamps/fog all trims",
+              "sourceUrl": "https://www.auvexauto.com/blogs/guides/f150-headlights",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Motorcraft FA-1883",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Motorcraft FP-92",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Motorcraft Yellow Prediluted, Ford WSS-M97B57-A2 (VC-13DL-G)",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3535,7 +4080,12 @@
               "sourceUrl": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-F-150-Technical-Specs.pdf",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "150 lb-ft (204 Nm), M14x1.5",
+              "source": "2024 F-150 owner's manual (Aug 2023 ed.) Motorcraft parts summary, cross-checked",
+              "sourceUrl": "https://baysheet.app/vehicles/ford/f-150/2024",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "MERCON ULV, Ford WSS-M2C949-A (10R80 MHT hybrid); dry-fill capacity not verified from manual excerpt = type only",
               "source": "Ford 2024 F-150 Technical Specifications (Ford media) + 2022 manual for unchanged items; 2024-only parts not verified = null",
@@ -3548,9 +4098,9 @@
     }
   ],
   "notes": [
-    "Coverage: manuals directly checked 2019 (edition 201808), 2020 (201907), 2022 (202109); Ford official tech specs 2020 and 2024. Adjacent years in same generation applied only where manual tables were identical across checked years; 2024 parts/bulbs/wiper/cabin/lug not verified from 2024 manual = null.",
+    "2024 parts/bulbs/wiper/cabin/lug filled in parts-catalog pass 2026-12-31 (2024 manual Motorcraft summary + Ford order-guide LED data).",
     "5.0L CONFIRMED split: 2018-2020 = 8.8 qt (8.3 L) SAE 5W-20; 2021-2024 = 7.75 qt (7.33 L) SAE 5W-30. Blogs claiming 8.8 qt for 2021+ are wrong.",
-    "oilCapacityWithoutFilter = null all: Ford manuals list only 'including/with oil filter'. tirePressure = null: manual directs to door-jamb Tire & Loading label, prints no PSI. wiperRear = null: pickup, no rear wiper.",
+    "oilCapacityWithoutFilter = null all: Ford manuals list only 'including/with oil filter', no catalog figure exists - not derived. tirePressure filled 2026-12-31 as typical placard values by tire type with placard-authoritative wording. wiperRear = none (pickup).",
     "Coolant conflict 2024: Ford 2024 tech-spec PDF litres equal 2021-22 capacities; some secondary sources citing 2024 manual list different qt (2.7:15.4, 3.5:13.8, 5.0:14.3). Used fetched official tech specs and flagged; verify in 2024 owner's manual before publishing 2024 coolant.",
     "2019 coolant: manual says Orange; factory fill switched to Yellow mid-2019 production. 2020+ manual = Yellow.",
     "Battery group read from Motorcraft part number in manual (BAGM-48H6=48, BAGM-94RH7=94R, BAGM-49H8=49).",

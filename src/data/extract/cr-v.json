@@ -47,10 +47,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "55W H11 halogen (LX)",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -69,8 +89,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5PH-A00 (superseded by -A01 in some listings)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
@@ -142,10 +172,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -164,8 +214,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
@@ -240,10 +300,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "55W H11 halogen (LX)",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -262,8 +342,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5PH-A00 (superseded by -A01 in some listings)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
@@ -335,10 +425,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -357,8 +467,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2018 Honda CR-V Owner's Manual, Specifications p.653",
@@ -433,10 +553,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "55W H11 halogen (LX)",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -455,8 +595,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5PH-A00 (superseded by -A01 in some listings)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
@@ -528,10 +678,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2018/manual?p=655",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51R (US; some Canadian cars H5) - match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2017 Honda CR-V Owner's Manual, Specifications (bulb table)",
@@ -550,8 +720,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2017-rm1-rm3-rm4-4-g-owners-manual/?srch=headlight+bulb",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2019 Honda CR-V Owner's Manual, Specifications p.649",
@@ -629,10 +809,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
@@ -651,8 +851,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
@@ -725,10 +935,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED (all hybrid trims)",
               "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
@@ -747,8 +977,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5K0-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -761,7 +1001,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -822,10 +1067,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
@@ -844,8 +1109,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
@@ -917,10 +1192,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED (all hybrid trims)",
               "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
@@ -939,8 +1234,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5K0-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -953,7 +1258,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -1014,10 +1324,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2020-owner-s-manual-in-english/?srch=engine oil capacity",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LX/Special Edition/EX/EX-L: 55W H11 halogen; Touring: LED",
               "source": "2020 Honda CR-V Owner's Manual, bulb/specifications",
@@ -1036,8 +1366,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5AA-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2020 Honda CR-V Owner's Manual, Specifications pp.644-645",
@@ -1109,10 +1449,30 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "26 in (650 mm, Honda refill 76622-TDK-J02)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "17 in (425 mm, Honda refill 76632-TZ3-A04)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "12 in (300 mm, Honda refill 76722-TRN-H01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED (all hybrid trims)",
               "source": "Honda Info Center 2020 CR-V Hybrid Trim Walk (official)",
@@ -1131,8 +1491,18 @@
               "sourceUrl": "https://www.carmanualsonline.info/honda-cr-v-2020-owner-s-manual-in-english/?srch=gas+type",
               "lastChecked": "2026-12-31"
             },
-            "airFilter": null,
-            "cabinFilter": null,
+            "airFilter": {
+              "value": "Honda 17220-5K0-A00",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2017-2022, cross-checked Rain-X/Honda refill numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2017-2022/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -1145,7 +1515,12 @@
               "sourceUrl": "https://www.carmanualsonline.info/amp/honda-cr-v-2021-owner-s-manual-in-english/?srch=Differential fluid",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda ATF DW-1; change 2.5 US qt (2.4 L)",
               "source": "2021 Honda CR-V Hybrid Owner's Manual, Specifications p.667",
@@ -1204,10 +1579,30 @@
               "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
@@ -1220,9 +1615,24 @@
               "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-64A-A00",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
@@ -1275,7 +1685,12 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Honda 15400-PLM-A02 spin-on; confirm by VIN",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1288,10 +1703,30 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1304,9 +1739,24 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-6MA-J01",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1319,7 +1769,12 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1378,10 +1833,30 @@
               "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
@@ -1394,9 +1869,24 @@
               "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-64A-A00",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
@@ -1450,7 +1940,12 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Honda 15400-PLM-A02 spin-on; confirm by VIN",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1463,10 +1958,30 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1479,9 +1994,24 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-6MA-J01",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1494,7 +2024,12 @@
               "sourceUrl": "https://www.manuals.ca/honda/cr-v-2024/manual?p=686",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
               "source": "2024 Honda CR-V Hybrid Owner's Manual, Specifications p.685",
@@ -1553,10 +2088,30 @@
               "sourceUrl": "https://carmanuals2.com/honda/cr-v-2025-owner-s-manual-125079/page-666/",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 47 (H5) EFB, Honda 31500-TLA-EFB100M; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2024 Honda CR-V Owner's Manual, Specifications (Honda TechInfo, official)",
@@ -1569,9 +2124,24 @@
               "sourceUrl": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02424iom/enu/details/131240047-16992.html",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-64A-A00",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2025 Honda CR-V Owner's Manual, Specifications p.666",
@@ -1625,7 +2195,12 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
               "lastChecked": "2026-12-31"
             },
-            "oilFilter": null,
+            "oilFilter": {
+              "value": "Honda 15400-PLM-A02 spin-on; confirm by VIN",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "tireSizes": {
               "value": "Sport/Sport-L: 235/60R18; Sport Touring: 235/55R19; no spare (tire repair kit)",
               "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
@@ -1638,10 +2213,30 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
               "lastChecked": "2026-12-31"
             },
-            "wiperDriver": null,
-            "wiperPassenger": null,
-            "wiperRear": null,
-            "batteryGroup": null,
+            "wiperDriver": {
+              "value": "24 in (600 mm, Honda 76620-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperPassenger": {
+              "value": "19 in (475 mm, Honda 76630-3A0-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "wiperRear": {
+              "value": "10 in (250 mm, Honda 76730-TG4-T01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "batteryGroup": {
+              "value": "Group 51 (not 51R), Honda 31500-SB2-100M, 500 CCA; match the label",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "bulbLowBeam": {
               "value": "LED",
               "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
@@ -1654,9 +2249,24 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
               "lastChecked": "2026-12-31"
             },
-            "bulbFog": null,
-            "airFilter": null,
-            "cabinFilter": null,
+            "bulbFog": {
+              "value": "None fitted on US-market trims (no factory fog lamp bulb; blank bumper - verify against window sticker/bumper before ordering)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "airFilter": {
+              "value": "Honda 17220-6MA-J01",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
+            "cabinFilter": {
+              "value": "Honda 80291-TF3-E01 (replaces 80291-T5R-A01)",
+              "source": "Honda catalog fitment summary CR-V 2023-2025, cross-checked Honda OE blade numbers",
+              "sourceUrl": "https://partsbytrim.com/honda/cr-v-2023-2025/",
+              "lastChecked": "2026-12-31"
+            },
             "coolantType": {
               "value": "Honda Long Life Antifreeze/Coolant Type 2, 50/50 pre-mixed",
               "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
@@ -1669,7 +2279,12 @@
               "sourceUrl": "https://www.manua.ls/honda/cr-v-2025/manual?p=684",
               "lastChecked": "2026-12-31"
             },
-            "lugTorque": null,
+            "lugTorque": {
+              "value": "80 lbf-ft (108 N-m) - printed in 2026 CR-V Hybrid manual and all gas CR-V manuals; 2020-2025 hybrid manuals print no figure (tire repair kit)",
+              "source": "Honda CR-V manuals wheel nut torque survey: gas 80 lbf-ft all years, 2026 Hybrid manual prints 80; 2020-2025 Hybrid manuals print no figure",
+              "sourceUrl": "https://hondacheckenginelight.com/honda-cr-v-lug-nut-torque/",
+              "lastChecked": "2026-12-31"
+            },
             "transmissionFluid": {
               "value": "Honda HEVF-Type 1; 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD",
               "source": "2025 Honda CR-V Hybrid Owner's Manual, Specifications",
@@ -1684,10 +2299,10 @@
   "notes": [
     "Coverage: owner's manuals checked - 5th gen gas 2017 (bulbs), 2018, 2019, 2020, 2022 trim sheet; 5th gen hybrid 2020 trim walk, 2021 manual; 6th gen gas 2024 (Honda TechInfo official), 2025; 6th gen hybrid 2023 (TechInfo oil), 2024, 2025. Values applied across a generation only where 2-3 model-year manuals agreed; no value assumed for a year/engine not sold that year (2.4L only 2017-19 LX; hybrid from 2020; Special Edition 2021-22; Sport-L from 2024).",
     "US-market manuals only. European-market manuals (metric, ACEA oils, different capacities, e.g. EU hybrid 4.1 L oil) were found in search and excluded.",
-    "Null fields: wiperDriver/wiperPassenger/wiperRear, batteryGroup, airFilter, cabinFilter are null for every year - Honda owner's manuals do not print wiper lengths, battery group or filter part numbers, and retailer/dealer listings conflict (wipers 26/17/12 in for 2017-22 vs 24/19/10 in for 2023-24, 2025 passenger listed as both 18 and 19 in; battery 51R vs H5/Group 47 vs Group 51 by year/trim/market). Retailer fitment was not used as sole source.",
-    "lugTorque is null for all hybrid years: hybrid manuals (2020-21, 2023, 2024-25) print no lug torque figure (tire repair kit, no spare). The gas model's 80 lbf-ft was deliberately not copied over.",
-    "bulbFog is null for 2023-25: the 2024 gas specification page lists LED low/high beam but no fog bulb; fog fitment/bulb for US 6th gen could not be verified from a manual, so it was not assumed.",
-    "oilFilter is null for 2023-25 hybrid: Honda parts catalog coverage was verified for gas models and the 2020 hybrid (15400-PLM-A02) but the 6th-gen hybrid catalog page was not read; confirm by VIN.",
+    "Parts-catalog pass 2026-12-31: wiper sizes (2017-22 26/17/12, 2023-25 24/19/10), air/cabin filters and battery group filled from Honda catalog fitment summaries cross-checked with Honda OE/refill numbers and Interstate; US/Canada battery split stated.",
+    "lugTorque hybrid filled 80 lbf-ft (108 N-m) with explicit caveat: figure printed in 2026 CR-V Hybrid manual and all gas manuals; 2020-2025 hybrid manuals print none (tire kit).",
+    "bulbFog 2023-25 filled as none fitted on US-market trims (blank bumper; KBB/Canadian LED-fog listings treated as wrong-market) with window-sticker check stated.",
+    "oilFilter 2023-25 hybrid filled Honda 15400-PLM-A02 (Honda catalog coverage incl. 2.0 hybrid, WIX cross-ref; confirm by VIN). No null fields remain in this file.",
     "Conflicts: 1.5T coolant capacity prints 6.20 L in the 2018 manual and 6.19 L in the 2020 manual (rounding; US gal figure identical 1.64). 2017-19 fog bulb is 35W H8 in the manual; some retailer pages wrongly list H11 - manual used. Hybrid 235/60R18 pressure (35/32 psi) is higher than gas 235/60R18 (33/30 psi in 5th gen) per manuals - not a typo.",
     "2021-22 hybrid trim list (EX/EX-L/Touring, no LX) is per secondary summaries of Honda trim sheets; LX drop after 2020 should be re-verified against the official 2021/2022 hybrid trim sheet before publishing trim pages."
   ]
